@@ -1,9 +1,9 @@
 {
   "version": 1,
-  "updated": "2026-12-03T06:30:00+01:00",
-  "updatedBy": "Claude",
+  "updated": "2026-12-03T10:40:16+01:00",
+  "updatedBy": "Ifeanyi",
   "settings": {
-    "channelName": "PlayMode 24",
+    "channelName": "PlayMode24",
     "siteUrl": "https://playmodeafrica-tv.streamguysng.workers.dev",
     "timezone": "Africa/Lagos",
     "pollSeconds": 60,
@@ -161,9 +161,9 @@
   "ads": [
     {
       "id": "a-house-lb",
-      "name": "House ad: advertise with us",
+      "name": "Ad: Heard of FlockOffice?",
       "img": "ads/house-leaderboard.jpg",
-      "link": "#advertise",
+      "link": "Flockoffice.com",
       "placement": "leaderboard",
       "start": "2026-12-01T00:00:00+01:00",
       "end": null,
@@ -181,7 +181,7 @@
     }
   ],
   "ticker": [
-    "PlayMode 24 is on air: non-stop culture, music and specials",
+    "PlayMode 24 is on air:  welcome to non-stop culture, music and specials",
     "Ofala: The King Comes Out, tonight at 19:00 on PlayMode",
     "Highlife Hour returns weekdays at 14:00",
     "Nollywood Premiere every Friday night",
@@ -189,6 +189,31 @@
   ],
   "requests": [],
   "log": [
+    {
+      "t": "2026-12-03T12:20:43+01:00",
+      "who": "Ifeanyi",
+      "action": "Published to the live site"
+    },
+    {
+      "t": "2026-12-03T10:40:16+01:00",
+      "who": "Ifeanyi",
+      "action": "Edited ad \"Ad: Heard of FlockOffice?\""
+    },
+    {
+      "t": "2026-12-03T10:39:00+01:00",
+      "who": "Ifeanyi",
+      "action": "Updated channel settings"
+    },
+    {
+      "t": "2026-12-03T10:38:58+01:00",
+      "who": "Ifeanyi",
+      "action": "Updated channel settings"
+    },
+    {
+      "t": "2026-12-03T10:38:34+01:00",
+      "who": "Ifeanyi",
+      "action": "Updated the ticker"
+    },
     {
       "t": "2026-12-03T06:40:00+01:00",
       "who": "Claude",
@@ -276,5 +301,7 @@
     },
     "teaserSeconds": 15,
     "log": []
-  }
+  },
+  "publishedAt": "2026-12-03T12:20:43+01:00",
+  "publishedBy": "Ifeanyi"
 }
