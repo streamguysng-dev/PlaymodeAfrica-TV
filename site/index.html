@@ -131,6 +131,13 @@ header.top .wrap{display:flex;align-items:center;gap:22px;min-height:72px}
 .pick .tx b{display:block;font-size:13px;line-height:1.25;display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden}
 .pick .tx span{font-size:12px;color:var(--ash);display:block;margin-top:3px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
 .pick.on{border-color:var(--red);box-shadow:0 0 0 1px var(--red)}
+.p3ctl{display:flex;gap:8px}
+.p3pick{margin-top:4px}
+.sharepop{position:absolute;right:12px;bottom:76px;z-index:20;background:rgba(14,14,16,.96);border:1px solid var(--line);border-radius:12px;padding:10px;display:grid;grid-template-columns:repeat(5,auto);gap:6px;box-shadow:0 10px 30px rgba(0,0,0,.6)}
+.sharepop a,.sharepop button{min-width:44px;height:44px;padding:0 12px;border-radius:999px;border:1px solid var(--line);background:#1d1d20;color:#fff;font:700 13px Montserrat,sans-serif;display:inline-flex;align-items:center;justify-content:center;text-decoration:none}
+.sharepop .wa{background:#1fa855;border-color:#1fa855}.sharepop .fb{background:#1877f2;border-color:#1877f2}.sharepop .x{background:#000}.sharepop .tg{background:#2aa0da;border-color:#2aa0da}
+#p3 .sharepop{top:60px;bottom:auto}
+
 .adslot{display:grid;place-items:center}
 .adslot img{border-radius:8px}
 .adslot.lb{margin:6px auto 0;max-width:970px}
@@ -138,7 +145,7 @@ header.top .wrap{display:flex;align-items:center;gap:22px;min-height:72px}
 .adslot.side{align-self:start}
 .adslot small{display:block;color:var(--ash2);font-size:12px;margin-top:4px;text-align:center}
 .adslot:empty{display:none}
-@media(max-width:980px){.main24{grid-template-columns:minmax(0,1fr)}.players{grid-template-columns:minmax(0,1fr)}.below{grid-template-columns:minmax(0,1fr)}.adslot.side{justify-self:center}}
+@media(max-width:980px){.main24{grid-template-columns:minmax(0,1fr)}.players{gap:10px}.below{grid-template-columns:minmax(0,1fr)}.adslot.side{justify-self:center}}
 /* sections */
 section.band{padding:38px 0}
 .sec-h{display:flex;align-items:end;justify-content:space-between;gap:16px;margin-bottom:18px;flex-wrap:wrap}
@@ -256,6 +263,34 @@ footer a:hover{color:#fff}
 @media(max-width:980px){.hero .grid,.news,.music{grid-template-columns:minmax(0,1fr)}.most{order:3}.mainnav{display:none}.mainnav.open{display:flex;position:absolute;top:72px;left:0;right:0;flex-direction:column;background:#0b0b0c;padding:10px 16px;border-bottom:1px solid var(--line)}.menu-btn{display:grid}footer .cols{grid-template-columns:minmax(0,1fr) minmax(0,1fr)}.adband .wrap{grid-template-columns:minmax(0,1fr)}}
 @media(max-width:640px){.util nav{display:none}.brand img{height:38px}.live-btn span.t{display:none}.mosaic{grid-template-columns:repeat(2,minmax(0,1fr));grid-auto-rows:130px}.duo{grid-template-columns:minmax(0,1fr)}.artists{grid-template-columns:repeat(2,minmax(0,1fr))}.epg-row{grid-template-columns:72px minmax(0,1fr);gap:12px}.epg-row .hh{font-size:26px}.epg-row .remind{grid-column:2;justify-self:start}.story{grid-template-columns:96px minmax(0,1fr)}.adband .stats{grid-template-columns:minmax(0,1fr) minmax(0,1fr) minmax(0,1fr)}.lower3 .pctl{position:absolute;top:-38px;right:12px}}
 @media(prefers-reduced-motion:reduce){.ticker .track{animation:none;overflow-x:auto}.dot{animation:none}html{scroll-behavior:auto}.promo img{transition:none}}
+/* phones and small tablets: keep the hero compact */
+@media(max-width:980px){
+  .hero{padding:14px 0 20px}
+  .main24 .phead h2{font-size:22px}
+  .side24{gap:10px}
+  .side24 .guide h2{padding:10px 14px;font-size:18px}
+  .side24 .slot-row{padding:8px 14px;gap:10px}
+  .side24 .slot-row:nth-child(n+3){display:none}
+  .side24 .slot-row .g{white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+  .side24 .guide .foot{padding:8px 14px}
+  .side24 .guide .foot .tagline{display:none}
+  .upnext{margin-top:8px}.upnext .un{width:210px;padding:6px}
+  .duo2{margin-top:16px;padding-top:14px}
+  .duo2 .phead{margin-bottom:6px}.duo2 .phead h2{font-size:18px}.duo2 .phead .src{display:none}
+  .duo2 .offair p{font-size:12px}.duo2 .offair img{width:min(120px,50%)}
+  .duo2 .slot,.duo2 .player{border-radius:10px}
+  .p3ctl{top:6px;right:6px}.p3ctl button{width:34px;height:34px}
+  .picks{grid-auto-columns:minmax(150px,160px)}
+}
+@media(max-width:640px){.upnext{display:none}.adslot.side{display:none}.lower3{padding:36px 12px 10px}.lower3 .meta{font-size:12px}}
+/* landscape phones: player and guide side by side so the hero fits the screen */
+@media(orientation:landscape) and (max-height:540px){
+  .util{display:none}
+  .main24{grid-template-columns:minmax(0,1.7fr) minmax(0,1fr)}
+  .side24 .slot-row:nth-child(n+3){display:grid}
+  .upnext{display:none}
+}
+.p3ctl button[hidden]{display:none}
 </style>
 </head>
 <body>
@@ -300,6 +335,7 @@ footer a:hover{color:#fff}
             <div class="prog"><i id="nowProg" style="width:0"></i></div>
           </div>
           <div class="pctl">
+            <button id="shareBtn" aria-label="Share what's playing"><svg width="18" height="18" viewBox="0 0 24 24"><circle cx="18" cy="5" r="3" fill="#fff"/><circle cx="6" cy="12" r="3" fill="#fff"/><circle cx="18" cy="19" r="3" fill="#fff"/><path d="M8.6 10.6l6.8-4M8.6 13.4l6.8 4" stroke="#fff" stroke-width="2"/></svg></button>
             <button id="muteBtn" aria-label="Unmute"><svg width="20" height="20" viewBox="0 0 20 20"><path d="M3 7h4l5-4v14l-5-4H3z" fill="#fff"/><path id="muteX" d="M14 7l5 6M19 7l-5 6" stroke="#fff" stroke-width="2"/></svg></button>
             <button id="fsBtn" aria-label="Full screen"><svg width="18" height="18" viewBox="0 0 18 18"><path d="M1 6V1h5M12 1h5v5M17 12v5h-5M6 17H1v-5" stroke="#fff" stroke-width="2" fill="none"/></svg></button>
           </div>
@@ -331,12 +367,14 @@ footer a:hover{color:#fff}
         <div class="offair" id="p3Idle"><img src="assets/logo.png" alt="" width="510" height="261"><p>Pick anything below to watch it now.</p></div>
         <iframe id="p3yt" title="PlayMode On Demand" allow="autoplay; encrypted-media; picture-in-picture; fullscreen" allowfullscreen hidden></iframe>
         <video id="p3vid" playsinline controls hidden></video>
-        <div class="p3ctl"><button id="p3Fs" aria-label="Full screen"><svg width="16" height="16" viewBox="0 0 18 18"><path d="M1 6V1h5M12 1h5v5M17 12v5h-5M6 17H1v-5" stroke="#fff" stroke-width="2" fill="none"/></svg></button></div>
+        <div class="p3ctl"><button id="p3Share" aria-label="Share" hidden><svg width="18" height="18" viewBox="0 0 24 24"><circle cx="18" cy="5" r="3" fill="#fff"/><circle cx="6" cy="12" r="3" fill="#fff"/><circle cx="18" cy="19" r="3" fill="#fff"/><path d="M8.6 10.6l6.8-4M8.6 13.4l6.8 4" stroke="#fff" stroke-width="2"/></svg></button><button id="p3Fs" aria-label="Full screen"><svg width="16" height="16" viewBox="0 0 18 18"><path d="M1 6V1h5M12 1h5v5M17 12v5h-5M6 17H1v-5" stroke="#fff" stroke-width="2" fill="none"/></svg></button></div>
       </div></div>
+    </div>
+  </div>
+  <div class="p3pick">
       <div class="p3now" id="p3Now"><span>Nothing playing yet</span></div>
       <div class="tabs3" id="p3Tabs" role="tablist" aria-label="On Demand categories"></div>
       <div class="picks" id="p3Picks" aria-label="Choose something to watch"></div>
-    </div>
   </div>
 </div></section>
 <div class="wrap"><div class="adslot lb" id="ad-leaderboard" aria-label="Advertisement"></div></div>
@@ -637,7 +675,7 @@ function tune(){
       else if (Math.abs(vid.currentTime - r.offset) > 2.5) vid.currentTime = r.offset;
       vid.play().catch(()=>{});
     }
-    curKey = key;
+    curKey = key; curMedia = m;
     $('#shareNow').href = 'watch.html?v=' + encodeURIComponent(m.id);
     const label = r.interrupt ? 'Special broadcast' : 'On now';
     $('#nowLabel').textContent = label;
@@ -667,6 +705,23 @@ const dockObs = new IntersectionObserver(([en]) => { player.classList.toggle('do
 dockObs.observe($('#slot'));
 $('#undock').addEventListener('click', () => { dockOff = true; player.classList.remove('docked'); });
 
+// ---------- share from the players ----------
+let curMedia = null;
+function shareLink(m){ const base = ((station && station.settings && station.settings.siteUrl) || location.origin).replace(/\/$/, ''); return base + '/watch.html?v=' + encodeURIComponent(m.id); }
+function openShare(m, host){
+  if (!m) return;
+  const url = shareLink(m), text = `Watching "${m.title}"${m.artist ? ' by ' + m.artist : ''} on PlayMode TV`;
+  if (navigator.share && matchMedia('(pointer:coarse)').matches) { navigator.share({title: m.title, text, url}).catch(() => {}); return; }
+  const old = host.querySelector('.sharepop'); if (old) { old.remove(); return; }
+  const pop = document.createElement('div'); pop.className = 'sharepop'; pop.setAttribute('role', 'dialog'); pop.setAttribute('aria-label', 'Share');
+  const u = encodeURIComponent(url), t = encodeURIComponent(text);
+  pop.innerHTML = `<a class="wa" target="_blank" rel="noopener" href="https://wa.me/?text=${t}%20${u}">WhatsApp</a><a class="fb" target="_blank" rel="noopener" href="https://www.facebook.com/sharer/sharer.php?u=${u}">Facebook</a><a class="x" target="_blank" rel="noopener" href="https://twitter.com/intent/tweet?text=${t}&url=${u}">X</a><a class="tg" target="_blank" rel="noopener" href="https://t.me/share/url?url=${u}&text=${t}">Telegram</a><button type="button">Copy link</button>`;
+  pop.querySelector('button').addEventListener('click', e => { navigator.clipboard.writeText(url).then(() => { e.target.textContent = 'Copied'; }).catch(() => { e.target.textContent = 'Copy failed'; }); });
+  pop.addEventListener('click', e => { if (e.target.tagName === 'A') setTimeout(() => pop.remove(), 300); });
+  host.appendChild(pop); setTimeout(() => { const off = ev => { if (!pop.contains(ev.target)) { pop.remove(); document.removeEventListener('click', off, true); } }; document.addEventListener('click', off, true); }, 0);
+}
+$('#shareBtn').addEventListener('click', e => { e.stopPropagation(); openShare(curMedia, player); });
+
 // ---------- Player 3: PlayMode On Demand (viewer's choice) ----------
 const p3 = $('#p3'), p3yt = $('#p3yt'), p3vid = $('#p3vid');
 const P3TABS = [['live','Live & events'],['gospel','PlayMode Gospel'],['vibe','The Vibe HQ'],['music','Music'],['news','News'],['shows','PlayMode originals']];
@@ -691,7 +746,7 @@ function renderP3(){
   $('#p3Picks').innerHTML = items.map(m => `<button class="pick ${p3cur && p3cur.id===m.id?'on':''}" data-id="${esc(m.id)}"><div class="im"><img src="${esc(m.thumb || 'assets/live-poster.jpg')}" alt="" loading="lazy">${m.live ? '<span class="lv">LIVE</span>' : `<span class="du">${dur(m.dur)}</span>`}</div><div class="tx"><b>${esc(m.title)}</b><span>${esc(m.live && m.airs ? m.airs : (m.artist || m.category || ''))}</span></div></button>`).join('') || '<p style="color:var(--ash)">Nothing here yet.</p>';
 }
 function playP3(m){
-  p3cur = m; $('#p3Idle').hidden = true;
+  p3cur = m; $('#p3Idle').hidden = true; $('#p3Share').hidden = false;
   if (m.type === 'youtube') {
     p3vid.pause(); p3vid.hidden = true; p3yt.hidden = false;
     p3yt.src = ytEmbed(m, {start: 0, mute: false, controls: 1});
@@ -708,6 +763,7 @@ function playP3(m){
 $('#p3Tabs').addEventListener('click', e => { const b = e.target.closest('[data-t]'); if (b) { p3tab = b.dataset.t; renderP3(); $('#p3Picks').scrollLeft = 0; } });
 $('#p3Picks').addEventListener('click', e => { const b = e.target.closest('[data-id]'); if (!b) return; const m = station.library.find(x => x.id === b.dataset.id); if (m) playP3(m); });
 $('#p3Fs').addEventListener('click', () => TV3.toggle());
+$('#p3Share').addEventListener('click', e => { e.stopPropagation(); openShare(p3cur, p3); });
 p3vid.addEventListener('ended', () => { const list = p3items(p3tab), i = list.findIndex(x => p3cur && x.id === p3cur.id); if (i >= 0 && list[i + 1]) playP3(list[i + 1]); });
 
 loadStation();
