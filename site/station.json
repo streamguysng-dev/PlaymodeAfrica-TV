@@ -3862,7 +3862,7 @@
       "order": "listed",
       "loop": true,
       "seed": 12031200,
-      "note": "News at Noon"
+      "note": "News Jollof at 12"
     },
     {
       "id": "b-1203-1230-laugh-break",
@@ -4016,7 +4016,7 @@
       "order": "listed",
       "loop": true,
       "seed": 12041200,
-      "note": "News at Noon"
+      "note": "News Jollof at 12"
     },
     {
       "id": "b-1204-1230-laugh-break",
@@ -4104,7 +4104,7 @@
       "order": "listed",
       "loop": true,
       "seed": 12051200,
-      "note": "News at Noon"
+      "note": "News Jollof at 12"
     },
     {
       "id": "b-1205-1230-vibe",
@@ -4236,7 +4236,7 @@
       "order": "listed",
       "loop": true,
       "seed": 12061200,
-      "note": "News at Noon"
+      "note": "News Jollof at 12"
     },
     {
       "id": "b-1206-1230-laugh-break",
@@ -4390,7 +4390,7 @@
       "order": "listed",
       "loop": true,
       "seed": 12071200,
-      "note": "News at Noon"
+      "note": "News Jollof at 12"
     },
     {
       "id": "b-1207-1230-laugh-break",
@@ -4544,7 +4544,7 @@
       "order": "listed",
       "loop": true,
       "seed": 12081200,
-      "note": "News at Noon"
+      "note": "News Jollof at 12"
     },
     {
       "id": "b-1208-1230-laugh-break",
@@ -4698,7 +4698,7 @@
       "order": "listed",
       "loop": true,
       "seed": 12091200,
-      "note": "News at Noon"
+      "note": "News Jollof at 12"
     },
     {
       "id": "b-1209-1230-laugh-break",
@@ -5021,9 +5021,9 @@
     },
     {
       "id": "news-noon",
-      "title": "News at Noon",
+      "title": "News Jollof at 12",
       "genre": "News",
-      "desc": "Weather and headlines at midday.",
+      "desc": "Midday news in Pidgin: the gist wey matter, weather and headlines.",
       "img": "media/weather-today.jpg",
       "big": "media/weather-today.jpg",
       "featured": false

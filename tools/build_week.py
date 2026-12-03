@@ -84,7 +84,7 @@ def build(start, days, from_hour):
      'nsppd': ('NSPPD Live', 'PlayMode Gospel', 'New Season Prophetic Prayers and Declarations with Pastor Jerry Eze, live every weekday at 7am.', nsppd_r[0]),
      'news-hour': ('PlayMode News Hour', 'News', 'Weather across Nigeria, Gospel Gist and the day\'s stories from Channels, Arise and Al Jazeera.', own['m-weather-today']),
      'hits': ('PlayMode Hits', 'Music', 'Asake, Rema, Ayra Starr, Burna Boy, Tems and the hits of the moment.', afro[5]),
-     'news-noon': ('News at Noon', 'News', 'Weather and headlines at midday.', own['m-weather-today']),
+     'news-noon': ('News Jollof at 12', 'News', 'Midday news in Pidgin: the gist wey matter, weather and headlines.', own['m-weather-today']),
      'laugh-break': ('The Vibe HQ: Laugh Break', 'The Vibe HQ', 'Mark Angel, Taaooma, Brain Jotter and Sabinus.', comedy[0]),
      'gospel-afternoon': ('PlayMode Gospel Afternoon', 'PlayMode Gospel', 'Gospel hits and the Gospel Gist.', gospel[19]),
      'vibe': ('The Vibe HQ', 'The Vibe HQ', 'Music and comedy for the Gen Z crowd.', afro[10]),
@@ -163,7 +163,7 @@ def build(start, days, from_hour):
                     'NSPPD with Pastor Jerry Eze, live every weekday at 7am',
                     'Hallelujah Challenge Encore every night at midnight',
                     'The Vibe HQ: Mark Angel, Taaooma, Brain Jotter and Sabinus, daily at 12:30',
-                    'PlayMode News with weather across Nigeria at 9am, noon and 6pm',
+                    'PlayMode News at 9am and 6pm, News Jollof in Pidgin at 12 noon',
                     'Pick your own show any time on PlayMode On Demand',
                     'Switch to your PlayMode']
     st['updated'] = NOW; st['updatedBy'] = 'Claude'
