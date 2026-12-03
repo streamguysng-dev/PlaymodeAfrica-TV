@@ -30,8 +30,12 @@
       "en-NG-AbeoNeural",
       "en-NG-EzinneNeural"
     ],
-    "rate": "+14%",
+    "rate": "+30%",
     "pitch": "+4Hz",
-    "volume": "+5%"
+    "volume": "+5%",
+    "respell": {
+      "na": "nah",
+      "o": "oh"
+    }
   }
 }
