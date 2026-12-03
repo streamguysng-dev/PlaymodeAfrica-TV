@@ -1,11 +1,11 @@
 #!/usr/bin/env python3
-"""Motion version of the hourly 'Coming up next' card: 1080x1350, 8 s, 30 fps MP4 with subtle slides and fades.
+"""Motion version of the hourly 'Coming up next' card: 1080x1350, 10 s, 30 fps MP4: entrance, hold, outro, loop.
 usage: python3 tools/upnext_motion.py /tmp/u.json [out.mp4]   (default: site/<file with .mp4>)"""
 import json, math, os, subprocess, sys
 from PIL import Image, ImageDraw, ImageFilter
 sys.path.insert(0, os.path.dirname(__file__))
 from teaser import mont, anton, fit, logo, RED, CRIM, ORG, CREAM
-W, H, FPS, DUR = 1080, 1350, 30, 8.0
+W, H, FPS, DUR = 1080, 1350, 30, 10.0
 ASH = (176, 176, 184)
 
 def ease(x): x = max(0.0, min(1.0, x)); return 1 - (1 - x) ** 3
@@ -57,47 +57,20 @@ def build(d0):
     cta = layer(); d = ImageDraw.Draw(cta); d.text((125, H - 43), 'WATCH FREE', font=anton(34), fill=(255, 255, 255), anchor='mm'); L['masks']['cta'] = cta.getchannel('A')
     return L
 
-def put(base, lay, dx=0, dy=0, alpha=1.0):
-    if alpha <= 0: return
-    if alpha < 1:
-        lay = lay.copy(); lay.putalpha(lay.getchannel('A').point(lambda v: int(v * alpha)))
-    base.alpha_composite(lay, (int(dx), int(dy)))
-
-def frame(L, t):
-    im = L['bg'].copy()
-    k = prog(t, 0.0, 0.7); drift = 6 * math.sin(t * 0.9)
-    put(im, L['bars'], (1 - k) * 380 + drift, -(1 - k) * 200, k)
-    k = prog(t, 0.2, 0.8); put(im, L['logo'], 0, (1 - k) * -30, k)
-    k = prog(t, 0.3, 0.95); put(im, L['coming'], (1 - k) * -520, 0, k)
-    k = prog(t, 0.45, 1.1); put(im, L['next'], (1 - k) * -520, 0, k)
-    k = prog(t, 0.85, 1.35); put(im, L['pill'], 0, (1 - k) * 24, k)
-    for i, (r, _) in enumerate(L['rows']):
-        k = prog(t, 1.05 + 0.16 * i, 1.6 + 0.16 * i); put(im, r, (1 - k) * 160, 0, k)
-    for i, h in enumerate(L['hour']):
-        k = prog(t, 1.75 + 0.12 * i, 2.25 + 0.12 * i); put(im, h, 0, (1 - k) * 14, k)
-    k = prog(t, 0.5, 1.0); put(im, L['foot'], 0, (1 - k) * 90, 1)
-    # a soft light sweep across the headline, then across the first row, then the CTA
-    for start, key in ((2.6, 'head'), (4.0, 'cta')):
-        if start <= t <= start + 0.9 and key in L['masks']:
-            x = int(-220 + (W + 220) * (t - start) / 0.9)
-            strip = Image.new('L', (W, H), 0); strip.paste(L['sweep'], (x, 0))
-            from PIL import ImageChops
-            a = ImageChops.multiply(strip, L['masks'][key]).point(lambda v: min(255, v * 2))
-            glow = Image.new('RGBA', (W, H), (255, 255, 255, 0)); glow.putalpha(a); im.alpha_composite(glow)
-    # gentle pulse on the first row's border
-    if t > 1.6:
-        a = 0.5 + 0.5 * math.sin((t - 1.6) * 3.2)
-        d = ImageDraw.Draw(im); y = L['rows'][0][1] if L['rows'] else 660
-        d.rounded_rectangle([58, y - 2, W - 58, y + 106], 20, outline=(255, int(60 + 80 * a), int(40 + 40 * a)), width=2)
-    # fade to black over the last 0.4 s so the loop is clean
-    if t > DUR - 0.4: im = Image.blend(im, Image.new('RGBA', (W, H), (0, 0, 0, 255)), (t - (DUR - 0.4)) / 0.4)
-    return im.convert('RGB')
-
 if __name__ == '__main__':
     d0 = json.load(open(sys.argv[1]))
     out = sys.argv[2] if len(sys.argv) > 2 else os.path.join(os.path.dirname(__file__), '..', 'site', d0['file'][:-4] + '.mp4')
     os.makedirs(os.path.dirname(os.path.abspath(out)), exist_ok=True)
-    L = build(d0); tmp = out[:-4] + '.part.mp4'
+    L = build(d0)
+    from motion import Layer, render
+    lay = [Layer(L['bars'], 0.0, 380, -200, 0.7), Layer(L['foot'], 0.3, 0, 90, 0.5), Layer(L['logo'], 0.2, 0, -30),
+           Layer(L['coming'], 0.3, -520, 0, 0.65), Layer(L['next'], 0.45, -520, 0, 0.65), Layer(L['pill'], 0.85, 0, 24, 0.5)]
+    lay += [Layer(r, 1.05 + 0.16 * i, 160, 0, 0.55) for i, (r, _) in enumerate(L['rows'])]
+    lay += [Layer(h, 1.75 + 0.12 * i, 0, 14, 0.5) for i, h in enumerate(L['hour'])]
+    y0 = L['rows'][0][1] if L['rows'] else 660
+    render((W, H), L['bg'], lay, out, dur=DUR, out_at=DUR - 1.3, glints=[(3.0, L['masks']['head']), (5.2, L['masks']['cta'])],
+           pulse=([58, y0 - 2, W - 58, y0 + 106], 20))
+    print(out); raise SystemExit
     cmd = ['ffmpeg', '-y', '-loglevel', 'error', '-f', 'rawvideo', '-pix_fmt', 'rgb24', '-s', f'{W}x{H}', '-r', str(FPS), '-i', '-',
            '-f', 'lavfi', '-i', 'anullsrc=r=44100:cl=stereo', '-map', '0:v', '-map', '1:a', '-shortest',
            '-c:v', 'libx264', '-preset', 'veryfast', '-crf', '20', '-pix_fmt', 'yuv420p', '-c:a', 'aac', '-b:a', '64k', '-movflags', '+faststart', tmp]
