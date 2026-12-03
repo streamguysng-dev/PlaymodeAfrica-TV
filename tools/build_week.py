@@ -86,7 +86,18 @@ def build(start, days, from_hour):
             'dur': 7200, 'category': 'Talk', 'section': 'podcasts', 'source': 'youtube', 'channel': pd['name'], 'status': 'ready', 'added': NOW, 'rights': 'link', 'social': 'off',
             'airs': pd['genre'] + ' · ' + pd['country'], 'show': pd['key']})
         pod_eps[pd['key']] = [y2(r, 'Talk', 'podcasts', {'show': pd['key'], 'artist': pd['name']}) for r in pd['episodes']]
+    # afternoon films in parts of about an hour, so a working audience can follow a film across the week
+    parts = []
+    afternoon = [x for pair in zip(gmovies, movies) for x in pair]
+    for f in afternoon:
+        k = -(-f['dur'] // 3600)
+        if k <= 1: parts.append(f); continue
+        L = f['dur'] / k
+        for i in range(k):
+            parts.append(dict(f, id=f"{f['id']}-p{i + 1}", title=f"{f['title']} (Part {i + 1} of {k})", dur=round(L), clipStart=round(i * L), social='off' if i else f['social']))
     seen = {m['id'] for m in lib}
+    for m in parts:
+        if m['id'] not in seen: lib.append(m); seen.add(m['id'])
     for m in movies + movies_new + gmovies + culture + skits + talks + s_news + s_hl + football + tbt + pastor + pod_live + [e for v in pod_eps.values() for e in v]:
         if m['id'] not in seen: lib.append(m); seen.add(m['id'])
     # live events found by the morning run (official free streams only), each gets its own slot
@@ -149,6 +160,8 @@ def build(start, days, from_hour):
      'podcast-night': ('PlayMode Podcasts', 'Talk', 'KaaTruths, With Chude and Africa\'s best podcasts, one full episode a night.', pod_eps.get('kaatruths', talks)[0]),
      'conversations': ('PlayMode Conversations', 'Talk', 'Interviews with Africa\'s stars and newsmakers.', talks[0]),
      'sports-weekend': ('PlayMode Sports Weekend', 'Sports', 'Fixtures, results and match highlights from Nigeria and across Africa.', (s_hl or s_news)[0]),
+     'afternoon-movie': ('Afternoon Movie, in parts', 'Movies', 'Family films with good lessons, faith-based or contemporary, one part each weekday afternoon.', parts[0]),
+     'afternoon-podcast': ('With Chude', 'Talk', 'Inspiring conversations with Chude Jideonwo, every weekday at 2:30pm.', pod_eps.get('withchude', talks)[0]),
      'prime': ('PlayMode Prime', 'PlayMode', 'The best of PlayMode in one fast-moving mix: music, skits, football, gospel, heritage and conversations.', afro[2]),
      'tbt-prime': ('Throwback Thursday Prime', 'Throwback', 'Old but gold mixed with today\'s best: classic videos, comedy, football and more.', tbt[0]),
      'daytime': ('PlayMode Daytime', 'PlayMode', 'Music, skits, sport, gospel and heritage, always switching.', afro[4]),
@@ -210,11 +223,15 @@ def build(start, days, from_hour):
             add(d, '09:00', '10:00', 'news-hour', 'p-news', 'listed')
             add(d, '10:00', '12:00', 'daytime', weave(d, '10:00', 'daytime', DAY, 120), 'listed')
         add(d, '12:00', '12:30', 'news-noon', jol, 'listed')
-        noon = [e for v in pod_eps.values() for e in v] + talks
+        noon = [e for k_, v in pod_eps.items() if k_ != 'withchude' for e in v] + talks
         add(d, '12:30', '13:00', 'podcast-noon', one('podcast-noon', fit(noon, 2700) and sorted(fit(noon, 2700), key=lambda e: zlib.crc32(e['id'].encode()))), 'listed')
         if dow < 5:
             add(d, '13:00', '13:30', 'daytime', weave(d, '13:00', 'daytime', DAY, 30), 'listed')
-            add(d, '13:30', '16:00', 'gospel-cinema', one('gospel-cinema', fit(gmovies, 8400), gospel[:15]), 'listed')
+            wd = sum(1 for x in range((d - dt.date(2026, 12, 4)).days) if (dt.date(2026, 12, 4) + dt.timedelta(days=x)).weekday() < 5)
+            add(d, '13:30', '14:30', 'afternoon-movie', pl(f'p-afternoon-movie-{d:%m%d}', shows['afternoon-movie'][0], [parts[wd % len(parts)]] + gospel[:3]), 'listed')
+            ch = pod_eps.get('withchude') or talks
+            add(d, '14:30', '15:15', 'afternoon-podcast', pl(f'p-afternoon-podcast-{d:%m%d}', 'With Chude', [ch[(n * 2 + i) % len(ch)] for i in range(4)]), 'listed')
+            add(d, '15:15', '16:00', 'daytime', weave(d, '15:15', 'daytime', DAY, 45), 'listed')
             add(d, '16:00', '17:00', 'sports-desk', weave(d, '16:00', 'sports-desk', DESK, 60, sp), 'listed')
         elif dow == 5:
             if d == SPECIAL_EXP + dt.timedelta(days=1):

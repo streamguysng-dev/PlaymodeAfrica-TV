@@ -97,7 +97,7 @@ let st = null, item = null;
 const TV = TVMode.attach($('#stage'), {bug: false, exit: true, label: 'PLAYMODE TV', onChange: on => { const v = $('#v'); if ($('#tap').hidden && !v.hidden) v.controls = !on; }});
 TV.setTicker(['Switch to your PlayMode', 'PlayMode 24 is live on playmodeafrica.tv']);
 const thumb = m => m.thumb || (m.type === 'youtube' && E.ytId(m.src) ? `https://i.ytimg.com/vi/${E.ytId(m.src)}/hqdefault.jpg` : 'assets/live-poster.jpg');
-const ytSrc = (m, muted) => `https://www.youtube.com/embed/${encodeURIComponent(E.ytId(m.src))}?autoplay=1&mute=${muted ? 1 : 0}&playsinline=1&rel=0&modestbranding=1`;
+const ytSrc = (m, muted) => `https://www.youtube.com/embed/${encodeURIComponent(E.ytId(m.src))}?start=${m.clipStart || 0}${m.clipStart != null ? '&end=' + Math.round(m.clipStart + m.dur) : ''}&autoplay=1&mute=${muted ? 1 : 0}&playsinline=1&rel=0&modestbranding=1`;
 function show(m){
   item = m; document.title = m.title + ' · PlayMode TV';
   $('#title').textContent = m.title;

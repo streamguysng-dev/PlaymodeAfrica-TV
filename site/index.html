@@ -653,7 +653,8 @@ function ytEmbed(m, o){
   const q = `autoplay=1&mute=${o.mute ? 1 : 0}&controls=${o.controls}&rel=0&modestbranding=1&playsinline=1`;
   if (m.live && m.channelId) return `https://www.youtube.com/embed/live_stream?channel=${encodeURIComponent(m.channelId)}&${q}`;
   if (m.live) return `https://www.youtube.com/embed/${encodeURIComponent(E.ytId(m.src))}?${q}`;
-  return `https://www.youtube.com/embed/${encodeURIComponent(E.ytId(m.src))}?start=${o.start || 0}&${q}`;
+  const cs = m.clipStart || 0, ce = m.clipStart != null ? `&end=${Math.round(cs + m.dur)}` : '';
+  return `https://www.youtube.com/embed/${encodeURIComponent(E.ytId(m.src))}?start=${Math.round(cs + (o.start || 0))}${ce}&${q}`;
 }
 function setMeta(title, meta, pct){
   $('#nowTitle').textContent = title; $('#nowMeta').textContent = meta;
