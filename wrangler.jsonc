@@ -1,0 +1,7 @@
+// Website (playmodeafrica-tv). The controller has its own config in controller/.
+{
+  "name": "playmodeafrica-tv",
+  "compatibility_date": "2026-12-01",
+  "workers_dev": true,
+  "assets": { "directory": "./site" }
+}
