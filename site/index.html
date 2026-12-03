@@ -109,6 +109,28 @@ header.top .wrap{display:flex;align-items:center;gap:22px;min-height:72px}
 .upnext b{display:block;font-size:13px;color:var(--orange)}
 .upnext span{font-size:14px;font-weight:600;line-height:1.25;display:block}
 .below{display:grid;grid-template-columns:minmax(0,1fr) 300px;gap:22px;margin-top:22px}
+.main24{display:grid;grid-template-columns:minmax(0,1fr) 340px;gap:22px;align-items:start}
+.side24{display:flex;flex-direction:column;gap:18px}
+.side24 .guide{max-height:none}
+.duo2{margin-top:30px;padding-top:26px;border-top:1px solid var(--line)}
+.p3ctl{position:absolute;top:12px;right:12px;z-index:3}
+.p3ctl button{width:40px;height:40px;border-radius:50%;background:rgba(0,0,0,.6);border:1px solid rgba(255,255,255,.25);display:grid;place-items:center}
+.p3now{display:flex;justify-content:space-between;gap:12px;align-items:center;margin-top:10px;min-height:24px;font-size:14px;color:var(--ash)}
+.p3now b{color:#fff}
+.tabs3{display:flex;gap:6px;overflow-x:auto;margin-top:12px;padding-bottom:2px}
+.tabs3 button{flex:none;padding:8px 14px;border-radius:999px;border:1px solid var(--line);background:var(--panel);color:var(--ink);font-weight:700;font-size:13px}
+.tabs3 button[aria-selected="true"]{background:var(--red);border-color:var(--red);color:#fff}
+.picks{display:grid;grid-auto-flow:column;grid-auto-columns:minmax(170px,190px);gap:12px;overflow-x:auto;margin-top:12px;padding-bottom:6px}
+.pick{background:var(--panel);border:1px solid var(--line);border-radius:10px;overflow:hidden;text-align:left;padding:0;color:inherit}
+.pick:hover,.pick:focus-visible{border-color:var(--orange)}
+.pick .im{position:relative;aspect-ratio:16/9;background:#000}
+.pick img{width:100%;height:100%;object-fit:cover;display:block}
+.pick .du{position:absolute;right:6px;bottom:6px;background:rgba(0,0,0,.8);font-size:11px;font-weight:700;padding:2px 6px;border-radius:4px}
+.pick .lv{position:absolute;left:6px;top:6px;background:var(--red);font-size:11px;font-weight:800;padding:2px 7px;border-radius:4px;letter-spacing:.04em}
+.pick .tx{padding:8px 10px 10px}
+.pick .tx b{display:block;font-size:13px;line-height:1.25;display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden}
+.pick .tx span{font-size:12px;color:var(--ash);display:block;margin-top:3px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.pick.on{border-color:var(--red);box-shadow:0 0 0 1px var(--red)}
 .adslot{display:grid;place-items:center}
 .adslot img{border-radius:8px}
 .adslot.lb{margin:6px auto 0;max-width:970px}
@@ -116,7 +138,7 @@ header.top .wrap{display:flex;align-items:center;gap:22px;min-height:72px}
 .adslot.side{align-self:start}
 .adslot small{display:block;color:var(--ash2);font-size:12px;margin-top:4px;text-align:center}
 .adslot:empty{display:none}
-@media(max-width:980px){.players{grid-template-columns:minmax(0,1fr)}.below{grid-template-columns:minmax(0,1fr)}.adslot.side{justify-self:center}}
+@media(max-width:980px){.main24{grid-template-columns:minmax(0,1fr)}.players{grid-template-columns:minmax(0,1fr)}.below{grid-template-columns:minmax(0,1fr)}.adslot.side{justify-self:center}}
 /* sections */
 section.band{padding:38px 0}
 .sec-h{display:flex;align-items:end;justify-content:space-between;gap:16px;margin-bottom:18px;flex-wrap:wrap}
@@ -262,13 +284,7 @@ footer a:hover{color:#fff}
 
 <main id="top">
 <section class="hero" id="live"><div class="wrap">
-  <div class="players">
-    <div class="pcol">
-      <div class="phead"><h2 class="on-air">PlayMode Live</h2><span class="src">From our YouTube channel</span></div>
-      <div class="slot"><div class="player" id="yt">
-        <div class="offair" id="ytOff"><img src="assets/logo.png" alt="" width="510" height="261"><p>PlayMode Live is between broadcasts. PlayMode 24 is on now.</p></div>
-      </div></div>
-    </div>
+  <div class="main24">
     <div class="pcol">
       <div class="phead"><h2 class="on-air">PlayMode 24</h2><span class="src">Non-stop on playmodeafrica.tv</span></div>
       <div class="slot" id="slot"><div class="player" id="player">
@@ -293,14 +309,34 @@ footer a:hover{color:#fff}
       <div class="upnext" id="p2next" aria-label="Up next on PlayMode 24"></div>
       <div class="row" style="margin-top:10px;display:flex;gap:12px;flex-wrap:wrap"><a class="link" id="shareNow" href="watch.html">Share what’s playing</a></div>
     </div>
-  </div>
-  <div class="below">
+    <div class="side24">
     <aside class="guide" aria-label="TV guide today">
       <h2 class="on-air">TV guide today <small id="today"></small></h2>
       <div id="rail"></div>
       <div class="foot"><span class="tagline on-air">Switch to your <span>PlayMode</span></span><a class="link" href="#schedule">Full TV guide</a></div>
     </aside>
-    <div class="adslot side" id="ad-sidebar" aria-label="Advertisement"></div>
+      <div class="adslot side" id="ad-sidebar" aria-label="Advertisement"></div>
+    </div>
+  </div>
+  <div class="players duo2">
+    <div class="pcol">
+      <div class="phead"><h2 class="on-air">PlayMode Live</h2><span class="src">From our YouTube channel</span></div>
+      <div class="slot"><div class="player" id="yt">
+        <div class="offair" id="ytOff"><img src="assets/logo.png" alt="" width="510" height="261"><p>PlayMode Live is between broadcasts. PlayMode 24 is on now.</p></div>
+      </div></div>
+    </div>
+    <div class="pcol" id="p3col">
+      <div class="phead"><h2 class="on-air">PlayMode On Demand</h2><span class="src">You choose what to watch</span></div>
+      <div class="slot"><div class="player" id="p3">
+        <div class="offair" id="p3Idle"><img src="assets/logo.png" alt="" width="510" height="261"><p>Pick anything below to watch it now.</p></div>
+        <iframe id="p3yt" title="PlayMode On Demand" allow="autoplay; encrypted-media; picture-in-picture; fullscreen" allowfullscreen hidden></iframe>
+        <video id="p3vid" playsinline controls hidden></video>
+        <div class="p3ctl"><button id="p3Fs" aria-label="Full screen"><svg width="16" height="16" viewBox="0 0 18 18"><path d="M1 6V1h5M12 1h5v5M17 12v5h-5M6 17H1v-5" stroke="#fff" stroke-width="2" fill="none"/></svg></button></div>
+      </div></div>
+      <div class="p3now" id="p3Now"><span>Nothing playing yet</span></div>
+      <div class="tabs3" id="p3Tabs" role="tablist" aria-label="On Demand categories"></div>
+      <div class="picks" id="p3Picks" aria-label="Choose something to watch"></div>
+    </div>
   </div>
 </div></section>
 <div class="wrap"><div class="adslot lb" id="ad-leaderboard" aria-label="Advertisement"></div></div>
@@ -318,11 +354,11 @@ footer a:hover{color:#fff}
 <section class="band" id="news" style="background:#101012"><div class="wrap">
   <div class="sec-h"><div><h2 class="on-air">PlayMode News</h2><p>Culture, entertainment and the stories shaping the continent.</p></div><a class="link" href="#news">All stories</a></div>
   <div class="news">
-    <article class="lead">
+    <article class="lead" data-play="m-ofala-loop" style="cursor:pointer">
       <img src="assets/ofala01.jpg" alt="Feather-crowned dancers line up at the Ofala festival" loading="lazy">
       <span class="kicker">Culture</span> <span class="time">· 2 hours ago</span>
       <h3>Ofala in Onitsha: colour, royalty and a city out in force</h3>
-      <p>Feather crowns, coral beads and the thunder of drums as chiefs, dancers and women's guilds gather for the royal festival. Watch the full special tonight at 19:00.</p>
+      <p>Feather crowns, coral beads and the thunder of drums as chiefs, dancers and women's guilds gather for the royal festival. Tap to watch the PlayMode special.</p>
     </article>
     <div class="stories" id="stories"></div>
     <aside class="most"><h3 class="on-air">Most watched</h3><ol id="most"></ol></aside>
@@ -392,7 +428,7 @@ footer a:hover{color:#fff}
 const $ = s => document.querySelector(s);
 const esc = s => String(s).replace(/[&<>"']/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
 
-const SHOWS = [
+let SHOWS = [
   {id:'ofala', t:'Ofala: The King Comes Out', g:'Culture', d:'Documentary special from the royal festival in Onitsha.', img:'assets/ofala01-s.jpg', big:'assets/ofala01.jpg'},
   {id:'royal', t:'Royal Courts', g:'Culture', d:'Inside the palaces, titles and traditions of the east.', img:'assets/ofala02-s.jpg', big:'assets/brand03.jpg'},
   {id:'highlife', t:'Highlife Hour', g:'Music', d:'Guitars, horns and the classics that never left.', img:'assets/show-highlife.jpg', big:'assets/show-highlife-clean.jpg'},
@@ -405,8 +441,8 @@ const SHOWS = [
   {id:'market', t:'Market Day', g:'Lifestyle', d:'Fashion, food and the business of everyday life.', img:'assets/ofala04-s.jpg', big:'assets/ofala04.jpg'},
   {id:'afterdark', t:'PlayMode After Dark', g:'Music', d:'Non-stop music videos through the night.', img:'assets/show-afterdark.jpg', big:'assets/show-afterdark-clean.jpg'}
 ];
-const PROMOS = ['ofala','movies','highlife','royal','faith','heritage'];
-const S = id => SHOWS.find(s => s.id === id);
+let PROMOS = ['ofala','movies','highlife','royal','faith','heritage'];
+const S = id => SHOWS.find(s => s.id === id) || {id, t: 'PlayMode', g: 'PlayMode', d: '', img: 'assets/live-poster.jpg', big: 'assets/live-poster.jpg'};
 
 // weekday schedules (0=Sunday). Times in WAT.
 const WEEK = [['06:00','morning'],['09:00','market'],['11:00','royal'],['13:00','news'],['14:00','highlife'],['16:00','sounds'],['18:00','heritage'],['19:00','ofala'],['20:30','movies'],['21:00','news'],['22:30','highlife'],['00:00','afterdark']];
@@ -433,24 +469,19 @@ function lagosNow(){
   const p = Object.fromEntries(new Intl.DateTimeFormat('en-GB',{timeZone:'Africa/Lagos',weekday:'short',hour:'2-digit',minute:'2-digit',second:'2-digit',hourCycle:'h23',day:'numeric',month:'long',year:'numeric'}).formatToParts(new Date()).map(x=>[x.type,x.value]));
   return {dow: DNAME.indexOf(p.weekday), min: (+p.hour)*60 + (+p.minute), str: `${p.weekday} ${p.day} ${p.month} ${p.year} · ${p.hour}:${p.minute} WAT`, date:`${p.day} ${p.month}`};
 }
-const toMin = t => { const [h,m] = t.split(':').map(Number); return h === 0 ? 24*60 : h*60 + m; };
-function slots(dow){
-  const d = DAYS[dow];
-  return d.map((r,i) => ({start: toMin(r[0]), end: i < d.length-1 ? toMin(d[i+1][0]) : 24*60 + 360, time: r[0], show: S(r[1])}));
-}
-function current(){
-  const n = lagosNow(); let list = slots(n.dow); let m = n.min;
-  if (m < list[0].start) { list = slots((n.dow+6)%7).map(s => ({...s})); m += 24*60; }
-  const i = Math.max(0, list.findIndex(s => m >= s.start && m < s.end));
-  return {n, list, i, m};
+const lagosParts = ms => { const p = Object.fromEntries(new Intl.DateTimeFormat('en-GB',{timeZone:'Africa/Lagos',year:'numeric',month:'2-digit',day:'2-digit',weekday:'short',hour:'2-digit',minute:'2-digit',hourCycle:'h23'}).formatToParts(new Date(ms)).map(x=>[x.type,x.value])); return {date:`${p.year}-${p.month}-${p.day}`, dow: DNAME.indexOf(p.weekday), hm:`${p.hour}:${p.minute}`, dm: +p.day}; };
+// programmes = schedule blocks that name a show (the fallback mix is left out of the guide)
+function programmes(){
+  if (!station) return [];
+  return (station.schedule || []).filter(b => !b.disabled && b.showId && b.end).map(b => ({b, s: Date.parse(b.start), e: Date.parse(b.end), show: S(b.showId)})).sort((x, y) => x.s - y.s);
 }
 function renderLive(){
-  const {n, list, i} = current();
-  $('#clock').textContent = n.str; $('#today').textContent = n.date;
-  const rows = list.slice(i, i+5).map((s,k) => `<div class="slot-row ${k===0?'now':k===1?'next':''}"><span class="t">${esc(s.time)}</span><div>${k===0?'<span class="tag">ON NOW</span>':k===1?'<span class="tag o">UP NEXT</span>':''}<span class="n">${esc(s.show.t)}</span><div class="g">${esc(s.show.d)}</div></div></div>`).join('');
-  $('#rail').innerHTML = rows;
+  const n = lagosNow(); $('#clock').textContent = n.str; $('#today').textContent = n.date;
+  const now = Date.now(), list = programmes();
+  let i = list.findIndex(p => p.s <= now && now < p.e); if (i < 0) i = list.findIndex(p => p.s > now);
+  if (i < 0) { $('#rail').innerHTML = '<div class="slot-row"><span class="t">—</span><div><span class="n">PlayMode Mix</span><div class="g">Gospel and Afrobeats non-stop</div></div></div>'; return; }
+  $('#rail').innerHTML = list.slice(i, i + 5).map((p, k) => { const on = p.s <= now && now < p.e; return `<div class="slot-row ${on?'now':k===(list[i].s<=now?1:0)?'next':''}"><span class="t">${esc(lagosParts(p.s).hm)}</span><div>${on?'<span class="tag">ON NOW</span>':k===(list[i].s<=now?1:0)?'<span class="tag o">UP NEXT</span>':''}<span class="n">${esc(p.show.t)}</span><div class="g">${esc(p.show.g)} · ${esc(p.show.d)}</div></div></div>`; }).join('');
 }
-
 // ---------- ticker ----------
 const TV = TVMode.attach(document.getElementById('player'), {bug: true, label: 'PLAYMODE 24', onChange: on => { if (on) document.getElementById('player').classList.remove('docked'); const b = document.getElementById('fsBtn'); if (b) b.setAttribute('aria-label', on ? 'Exit full screen' : 'Full screen'); }});
 function renderTicker(items){
@@ -461,16 +492,18 @@ function renderTicker(items){
 renderTicker();
 
 // ---------- promos ----------
-$('#promos').innerHTML = PROMOS.map(id => { const s = S(id); return `<a class="promo" href="#schedule" data-id="${s.id}"><img src="${s.big}" alt="${esc(s.t)}" loading="lazy"><div class="cap"><span class="tag">${esc(s.g)}</span><h3 class="on-air">${esc(s.t)}</h3><p>${esc(s.d)}</p></div></a>`; }).join('');
+function renderPromos(){ $('#promos').innerHTML = PROMOS.map(id => { const s = S(id); return `<a class="promo" href="#schedule" data-id="${s.id}"><img src="${esc(s.big)}" alt="${esc(s.t)}" loading="lazy" onerror="this.onerror=null;this.src='${esc(s.img)}'"><div class="cap"><span class="tag">${esc(s.g)}</span><h3 class="on-air">${esc(s.t)}</h3><p>${esc(s.d)}</p></div></a>`; }).join(''); }
+renderPromos();
 const promos = $('#promos');
 const step = dir => promos.scrollBy({left: dir * (promos.firstElementChild.offsetWidth + 16), behavior:'smooth'});
 $('#prevP').addEventListener('click', () => step(-1)); $('#nextP').addEventListener('click', () => step(1));
 promos.addEventListener('keydown', e => { if (e.key === 'ArrowRight') step(1); if (e.key === 'ArrowLeft') step(-1); });
 
 // ---------- shows grid with genre filter ----------
-const GENRES = ['All', ...new Set(SHOWS.map(s => s.g))];
+let GENRES = ['All', ...new Set(SHOWS.map(s => s.g))];
 let genre = 'All';
 function renderShows(){
+  GENRES = ['All', ...new Set(SHOWS.map(s => s.g))]; if (!GENRES.includes(genre)) genre = 'All';
   $('#filters').innerHTML = GENRES.map(g => `<button class="chip" aria-pressed="${g===genre}" data-g="${esc(g)}">${esc(g)}</button>`).join('');
   $('#showGrid').innerHTML = SHOWS.filter(s => genre === 'All' || s.g === genre).map(s => `<a class="card" id="show-${s.id}" href="#schedule"><img src="${s.img}" alt="${esc(s.t)}" loading="lazy"><div class="b"><h3>${esc(s.t)}</h3><p>${esc(s.g)} · ${esc(s.d)}</p></div></a>`).join('');
 }
@@ -488,17 +521,18 @@ $('#mosaic').innerHTML = MOS.map(m => `<figure class="${m[2]||''}"><img src="ass
 // ---------- TV guide with reminders ----------
 let reminders = {};
 try { reminders = JSON.parse(localStorage.getItem('pm-remind') || '{}'); } catch (e) { reminders = {}; }
-let day = lagosNow().dow;
+let day = lagosParts(Date.now()).date;
 function renderEPG(){
-  const n = lagosNow();
-  $('#days').innerHTML = [0,1,2,3,4,5,6].map(k => { const d = (n.dow + k) % 7; return `<button role="tab" aria-selected="${d===day}" data-d="${d}">${k===0?'Today':k===1?'Tomorrow':DNAME[d]}</button>`; }).join('');
-  const list = slots(day); const isToday = day === n.dow;
-  $('#epg').innerHTML = list.map(s => {
-    const key = `${day}-${s.time}`; const now = isToday && n.min >= s.start && n.min < s.end; const past = isToday && n.min >= s.end;
-    return `<div class="epg-row ${now?'now':''} ${past?'past':''}"><span class="hh">${esc(s.time)}</span><div><h4>${now?'<span class="tag">ON NOW</span>':''}${esc(s.show.t)}</h4><p>${esc(s.show.g)} · ${esc(s.show.d)}</p></div>${past?'<span></span>':`<button class="remind" data-k="${key}" aria-pressed="${!!reminders[key]}">${reminders[key]?'Reminder set':'Remind me'}</button>`}</div>`;
-  }).join('');
+  const now = Date.now(), dates = [0,1,2,3,4,5,6].map(k => lagosParts(now + k * 864e5));
+  if (!dates.some(d => d.date === day)) day = dates[0].date;
+  $('#days').innerHTML = dates.map((d, k) => `<button role="tab" aria-selected="${d.date===day}" data-d="${d.date}">${k===0?'Today':k===1?'Tomorrow':DNAME[d.dow] + ' ' + d.dm}</button>`).join('');
+  const list = programmes().filter(p => lagosParts(p.s).date === day);
+  $('#epg').innerHTML = list.length ? list.map(p => {
+    const key = p.b.id, on = p.s <= now && now < p.e, past = now >= p.e;
+    return `<div class="epg-row ${on?'now':''} ${past?'past':''}"><span class="hh">${esc(lagosParts(p.s).hm)}</span><div><h4>${on?'<span class="tag">ON NOW</span>':''}${esc(p.show.t)}</h4><p>${esc(p.show.g)} · ${esc(p.show.d)}</p></div>${past?'<span></span>':`<button class="remind" data-k="${key}" aria-pressed="${!!reminders[key]}">${reminders[key]?'Reminder set':'Remind me'}</button>`}</div>`;
+  }).join('') : '<p style="color:var(--ash)">The guide for this day is being finalised. PlayMode Mix plays gospel and Afrobeats non-stop.</p>';
 }
-$('#days').addEventListener('click', e => { const b = e.target.closest('[data-d]'); if (b) { day = +b.dataset.d; renderEPG(); } });
+$('#days').addEventListener('click', e => { const b = e.target.closest('[data-d]'); if (b) { day = b.dataset.d; renderEPG(); } });
 $('#epg').addEventListener('click', e => {
   const b = e.target.closest('.remind'); if (!b) return;
   const k = b.dataset.k; if (reminders[k]) delete reminders[k]; else reminders[k] = 1;
@@ -520,9 +554,30 @@ async function loadStation(){
     const next = await r.json();
     const changed = !station || next.updated !== station.updated;
     station = next;
-    if (changed) { renderTicker(station.ticker); renderAds(); renderYouTube(); tune(); }
+    if (changed) { applyShows(); renderTicker(station.ticker); renderAds(); renderYouTube(); tune(); renderLive(); renderEPG(); renderP3(); }
   } catch (e) { if (!station) { $('#nowTitle').textContent = 'PlayMode 24'; $('#nowMeta').textContent = 'Reconnecting to the station…'; } }
 }
+
+function applyShows(){
+  if (!station.shows || !station.shows.length) return;
+  SHOWS = station.shows.map(x => ({id: x.id, t: x.title, g: x.genre, d: x.desc, img: x.img, big: x.big || x.img}));
+  PROMOS = station.shows.filter(x => x.featured).map(x => x.id);
+  renderPromos(); renderShows(); renderFromLibrary();
+}
+// music, news and trending panels fill from the real library; each item plays in On Demand
+function renderFromLibrary(){
+  const lib = station.library || [], by = sec => lib.filter(m => m.section === sec && m.type === 'youtube' && !m.live);
+  const seen = new Set(), music = by('music').filter(m => { const a = m.artist.split(/[ ,&]/)[0]; if (seen.has(a)) return false; seen.add(a); return true; });
+  $('#chart').innerHTML = music.slice(0, 10).map((m, i) => `<button class="chart-row" data-play="${esc(m.id)}" style="background:none;border:0;border-bottom:1px solid rgba(255,255,255,.12);color:inherit;font:inherit;width:100%;text-align:left;cursor:pointer"><span class="pos">${i+1}</span><div><div class="s">${esc(m.title)}</div><div class="a">${esc(m.artist)}</div></div><span class="mv new">PLAY</span></button>`).join('');
+  $('#artists').innerHTML = music.slice(10, 18).concat(music.slice(0, 8)).slice(0, 8).map(m => `<button data-play="${esc(m.id)}" style="all:unset;cursor:pointer;position:relative;display:block"><img src="${esc(m.thumb.replace('mqdefault','hqdefault'))}" alt="${esc(m.artist)}" loading="lazy" width="600" height="760" style="object-fit:cover"><span style="position:absolute;left:10px;bottom:10px;font:700 14px Montserrat,sans-serif;text-shadow:0 1px 6px #000">${esc(m.artist.split(/ ft\.|,| &/)[0])}</span></button>`).join('');
+  const note = document.querySelector('#music .note'); if (note) note.textContent = 'Tap any song to watch it in PlayMode On Demand. Official videos from the artists’ YouTube channels.';
+  $('#chart').closest('.chart').querySelector('h3').textContent = 'Now playing on PlayMode';
+  const news = by('news').filter(m => !m.expires || Date.parse(m.expires) > Date.now());
+  if (news.length) $('#stories').innerHTML = news.slice(0, 4).map(n => `<article class="story" data-play="${esc(n.id)}" style="cursor:pointer"><img src="${esc(n.thumb)}" alt="" loading="lazy"><div><span class="kicker">${esc(n.artist)}</span><h4>${esc(n.title)}</h4><span class="time">Watch now</span></div></article>`).join('');
+  const most = document.querySelector('#news .most h3'); if (most) most.textContent = 'Trending on PlayMode';
+  $('#most').innerHTML = by('vibe').slice(0, 3).concat(by('gospel').slice(0, 2)).map(m => `<li data-play="${esc(m.id)}" style="cursor:pointer">${esc(m.title)}</li>`).join('');
+}
+document.addEventListener('click', e => { const el = e.target.closest('[data-play]'); if (!el || !station) return; const m = station.library.find(x => x.id === el.dataset.play); if (!m) return; playP3(m); document.getElementById('p3col').scrollIntoView({behavior: 'smooth', block: 'center'}); });
 
 function renderYouTube(){
   const y = (station.settings || {}).youtube || {};
@@ -553,6 +608,12 @@ function renderAds(){
   }
 }
 
+function ytEmbed(m, o){
+  const q = `autoplay=1&mute=${o.mute ? 1 : 0}&controls=${o.controls}&rel=0&modestbranding=1&playsinline=1`;
+  if (m.live && m.channelId) return `https://www.youtube.com/embed/live_stream?channel=${encodeURIComponent(m.channelId)}&${q}`;
+  if (m.live) return `https://www.youtube.com/embed/${encodeURIComponent(E.ytId(m.src))}?${q}`;
+  return `https://www.youtube.com/embed/${encodeURIComponent(E.ytId(m.src))}?start=${o.start || 0}&${q}`;
+}
 function setMeta(title, meta, pct){
   $('#nowTitle').textContent = title; $('#nowMeta').textContent = meta;
   $('#nowProg').style.width = Math.max(0, Math.min(100, pct)).toFixed(1) + '%';
@@ -568,7 +629,7 @@ function tune(){
     const key = m.id + '|' + (r.interrupt ? r.interrupt.id : r.block.id) + '|' + (r.cycle || 0) + '|' + (r.index || 0);
     if (m.type === 'youtube') {
       vid.pause(); vid.hidden = true; ifr.hidden = false;
-      if (key !== curKey) ifr.src = `https://www.youtube.com/embed/${encodeURIComponent(E.ytId(m.src))}?start=${Math.floor(r.offset)}&autoplay=1&mute=${p2Muted ? 1 : 0}&controls=0&rel=0&modestbranding=1&playsinline=1`;
+      if (key !== curKey) ifr.src = ytEmbed(m, {start: Math.floor(r.offset), mute: p2Muted, controls: 0});
     } else {
       ifr.hidden = true; if (ifr.src) ifr.removeAttribute('src'); vid.hidden = false;
       const want = new URL(abs(m.src), location.href).href;
@@ -580,7 +641,8 @@ function tune(){
     $('#shareNow').href = 'watch.html?v=' + encodeURIComponent(m.id);
     const label = r.interrupt ? 'Special broadcast' : 'On now';
     $('#nowLabel').textContent = label;
-    setMeta(m.title, `${m.category || 'PlayMode'} · until ${lagos(r.endsAt)} WAT`, r.offset / m.dur * 100);
+    if (r.block && r.block.showId) $('#nowLabel').textContent = (m.live ? 'LIVE · ' : 'On now · ') + S(r.block.showId).t;
+    setMeta(m.title, `${m.artist ? m.artist + ' · ' : ''}until ${lagos(r.endsAt)} WAT`, m.live ? 100 : r.offset / m.dur * 100);
   } else {
     vid.pause(); vid.hidden = true; ifr.hidden = true; curKey = '';
     $('#slateText').textContent = r.kind === 'slate' ? r.text : 'PlayMode 24 returns shortly';
@@ -601,9 +663,52 @@ $('#muteBtn').addEventListener('click', () => {
 });
 $('#fsBtn').addEventListener('click', () => TV.toggle());
 let dockOff = false;
-const dockObs = new IntersectionObserver(([en]) => { player.classList.toggle('docked', !en.isIntersecting && !dockOff && !(vid.hidden && ifr.hidden)); }, {threshold: 0.25});
+const dockObs = new IntersectionObserver(([en]) => { player.classList.toggle('docked', !en.isIntersecting && !dockOff && !p3cur && !(vid.hidden && ifr.hidden)); }, {threshold: 0.25});
 dockObs.observe($('#slot'));
 $('#undock').addEventListener('click', () => { dockOff = true; player.classList.remove('docked'); });
+
+// ---------- Player 3: PlayMode On Demand (viewer's choice) ----------
+const p3 = $('#p3'), p3yt = $('#p3yt'), p3vid = $('#p3vid');
+const P3TABS = [['live','Live & events'],['gospel','PlayMode Gospel'],['vibe','The Vibe HQ'],['music','Music'],['news','News'],['shows','PlayMode originals']];
+let p3tab = 'live', p3cur = null;
+const TV3 = TVMode.attach(p3, {bug: true, label: 'ON DEMAND'});
+const dur = s => { s = Math.round(s); const h = Math.floor(s / 3600), m = Math.floor(s % 3600 / 60), x = s % 60; return h ? `${h}:${String(m).padStart(2,'0')}:${String(x).padStart(2,'0')}` : `${m}:${String(x).padStart(2,'0')}`; };
+function p3items(tab){
+  const lib = (station && station.library || []).filter(m => m.status !== 'pending' && m.status !== 'rejected' && m.dur > 0 && (!m.expires || Date.parse(m.expires) > Date.now()));
+  if (tab === 'live') {
+    // live channels first, then what is live on PlayMode 24 right now, then the big events
+    const now = E.resolve(station, Date.now());
+    const on24 = now.kind === 'media' ? [now.media] : [];
+    return [...new Set([...lib.filter(m => m.section === 'live'), ...on24])];
+  }
+  if (tab === 'vibe') return lib.filter(m => m.section === 'vibe' || m.section === 'music').sort((a, b) => (a.section === 'vibe') - (b.section === 'vibe')).reverse();
+  return lib.filter(m => m.section === tab);
+}
+function renderP3(){
+  if (!station) return;
+  $('#p3Tabs').innerHTML = P3TABS.map(([k, n]) => `<button role="tab" data-t="${k}" aria-selected="${k===p3tab}">${n}</button>`).join('');
+  const items = p3items(p3tab);
+  $('#p3Picks').innerHTML = items.map(m => `<button class="pick ${p3cur && p3cur.id===m.id?'on':''}" data-id="${esc(m.id)}"><div class="im"><img src="${esc(m.thumb || 'assets/live-poster.jpg')}" alt="" loading="lazy">${m.live ? '<span class="lv">LIVE</span>' : `<span class="du">${dur(m.dur)}</span>`}</div><div class="tx"><b>${esc(m.title)}</b><span>${esc(m.live && m.airs ? m.airs : (m.artist || m.category || ''))}</span></div></button>`).join('') || '<p style="color:var(--ash)">Nothing here yet.</p>';
+}
+function playP3(m){
+  p3cur = m; $('#p3Idle').hidden = true;
+  if (m.type === 'youtube') {
+    p3vid.pause(); p3vid.hidden = true; p3yt.hidden = false;
+    p3yt.src = ytEmbed(m, {start: 0, mute: false, controls: 1});
+  } else {
+    p3yt.hidden = true; p3yt.removeAttribute('src'); p3vid.hidden = false;
+    p3vid.src = new URL(m.src, location.href).href; p3vid.muted = false; p3vid.play().catch(() => {});
+  }
+  // keep PlayMode 24 quiet (and out of the way) while the viewer watches their pick
+  player.classList.remove('docked');
+  if (!p2Muted) $('#muteBtn').click();
+  $('#p3Now').innerHTML = `<span>Now playing: <b>${esc(m.title)}</b>${m.artist ? ' · ' + esc(m.artist) : ''}</span><a class="link" href="watch.html?v=${encodeURIComponent(m.id)}">Share</a>`;
+  renderP3();
+}
+$('#p3Tabs').addEventListener('click', e => { const b = e.target.closest('[data-t]'); if (b) { p3tab = b.dataset.t; renderP3(); $('#p3Picks').scrollLeft = 0; } });
+$('#p3Picks').addEventListener('click', e => { const b = e.target.closest('[data-id]'); if (!b) return; const m = station.library.find(x => x.id === b.dataset.id); if (m) playP3(m); });
+$('#p3Fs').addEventListener('click', () => TV3.toggle());
+p3vid.addEventListener('ended', () => { const list = p3items(p3tab), i = list.findIndex(x => p3cur && x.id === p3cur.id); if (i >= 0 && list[i + 1]) playP3(list[i + 1]); });
 
 loadStation();
 const pollTimer = setInterval(loadStation, 60000);
@@ -614,11 +719,11 @@ $('#menuBtn').addEventListener('click', () => { const o = $('#mainnav').classLis
 $('#mainnav').addEventListener('click', e => { if (e.target.closest('a')) $('#mainnav').classList.remove('open'); });
 
 // ---------- search ----------
-const INDEX = [...SHOWS.map(s => ({t:s.t, k:'Show · ' + s.g, h:'#shows'})), ...NEWS.map(n => ({t:n.t, k:'News · ' + n.k, h:'#news'})), ...CHART.map(c => ({t:`${c[0]} by ${c[1]}`, k:'Hot 10', h:'#music'}))];
+const INDEX = () => [...SHOWS.map(s => ({t:s.t, k:'Show · ' + s.g, h:'#shows'})), ...NEWS.map(n => ({t:n.t, k:'News · ' + n.k, h:'#news'})), ...CHART.map(c => ({t:`${c[0]} by ${c[1]}`, k:'Hot 10', h:'#music'}))];
 function openSearch(){ $('#search').classList.add('open'); $('#q').value = ''; renderResults(''); $('#q').focus(); }
 function closeSearch(){ $('#search').classList.remove('open'); }
 function renderResults(q){
-  const r = q ? INDEX.filter(x => x.t.toLowerCase().includes(q.toLowerCase())) : INDEX.slice(0, 8);
+  const r = q ? INDEX().filter(x => x.t.toLowerCase().includes(q.toLowerCase())) : INDEX().slice(0, 8);
   $('#results').innerHTML = r.length ? r.map(x => `<li><a href="${x.h}">${esc(x.t)}<small>${esc(x.k)}</small></a></li>`).join('') : '<li style="color:var(--ash);padding:12px 4px">No matches. Try a show name or a genre.</li>';
 }
 $('#searchBtn').addEventListener('click', openSearch);
