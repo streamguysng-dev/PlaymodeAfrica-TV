@@ -5,6 +5,7 @@ The brief (written by Claude each morning) holds:
   date, weather {city: [[code today, tomorrow], [max], [min], [rain %]]},
   news_clips [[youtube_id, seconds, channel, title], ...],
   headlines / gospel_gist / vibe_gist: bulletin specs (cards with kicker, title, when, body, cta, source),
+  sports_clips [[youtube_id, seconds, official channel, title], ...] fresh football highlights from official league/club/UEFA channels,
   sports: PlayMode Sports bulletin spec (fixtures, results, transfer news), airs right after the weather,
   live_events: [{video_id or channel_id, title, channel, start, end (ISO, +01:00), airs, category, section}] official free live streams,
   news_jollof: Pidgin bulletin spec for News Jollof at 12,
@@ -78,6 +79,10 @@ def main():
         lib['yt-' + vid] = {'id': 'yt-' + vid, 'title': title, 'artist': chan, 'type': 'youtube', 'src': 'https://youtu.be/' + vid,
             'thumb': f'https://i.ytimg.com/vi/{vid}/mqdefault.jpg', 'dur': secs, 'category': 'News', 'section': 'news', 'source': 'youtube',
             'channel': chan, 'status': 'ready', 'added': now, 'rights': 'link', 'social': 'auto', 'expires': exp, 'daily': True}
+    for vid, secs, chan, title in b.get('sports_clips', []):
+        lib['yt-' + vid] = {'id': 'yt-' + vid, 'title': title, 'artist': chan, 'type': 'youtube', 'src': 'https://youtu.be/' + vid,
+            'thumb': f'https://i.ytimg.com/vi/{vid}/mqdefault.jpg', 'dur': secs, 'category': 'Sports', 'section': 'sports', 'source': 'youtube',
+            'channel': chan, 'status': 'ready', 'added': now, 'rights': 'link', 'social': 'auto', 'expires': (day + dt.timedelta(days=4)).isoformat(), 'daily': True}
     st['library'] = list(lib.values()); json.dump(st, open(ST, 'w'), indent=2, ensure_ascii=False)
 
     import build_week
