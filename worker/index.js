@@ -17,7 +17,7 @@ export default {
     const abs = u => /^https?:/.test(u) ? u : new URL(u, url.origin).href;
     const image = m.thumb ? abs(String(m.thumb).replace('/mqdefault.jpg', '/hqdefault.jpg')) : abs('/assets/ofala01.jpg');
     const title = `${m.title}${m.artist ? ' · ' + m.artist : ''}`;
-    const desc = m.live ? `Live on PlayMode 24${m.airs ? ': ' + m.airs : ''}. Watch free on PlayMode TV.` : `Watch now on PlayMode TV${m.category ? ' · ' + m.category : ''}. Switch to your PlayMode.`;
+    const desc = m.live ? `Live on PlayMode 24${m.airs ? ': ' + m.airs : ''}. WATCH NOW free on PlayMode TV.` : `▶ WATCH NOW on PlayMode TV${m.category ? ' · ' + m.category : ''}. Switch to your PlayMode.`;
     const set = v => ({ element(e) { e.setAttribute('content', esc(v)); } });
     return new HTMLRewriter()
       .on('title', { element(e) { e.setInnerContent(title + ' | PlayMode TV'); } })

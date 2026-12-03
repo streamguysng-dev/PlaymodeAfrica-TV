@@ -611,7 +611,7 @@ function renderFromLibrary(){
   const note = document.querySelector('#music .note'); if (note) note.textContent = 'Tap any song to watch it in PlayMode On Demand. Official videos from the artists’ YouTube channels.';
   $('#chart').closest('.chart').querySelector('h3').textContent = 'Now playing on PlayMode';
   const news = by('news').filter(m => !m.expires || Date.parse(m.expires) > Date.now());
-  if (news.length) $('#stories').innerHTML = news.slice(0, 4).map(n => `<article class="story" data-play="${esc(n.id)}" style="cursor:pointer"><img src="${esc(n.thumb)}" alt="" loading="lazy"><div><span class="kicker">${esc(n.artist)}</span><h4>${esc(n.title)}</h4><span class="time">Watch now</span></div></article>`).join('');
+  if (news.length) $('#stories').innerHTML = news.slice(0, 4).map(n => `<article class="story" data-play="${esc(n.id)}" style="cursor:pointer"><img src="${esc(n.thumb)}" alt="" loading="lazy"><div><span class="kicker">${esc(n.artist)}</span><h4>${esc(n.title)}</h4><span class="time">WATCH NOW</span></div></article>`).join('');
   const most = document.querySelector('#news .most h3'); if (most) most.textContent = 'Trending on PlayMode';
   $('#most').innerHTML = by('vibe').slice(0, 3).concat(by('gospel').slice(0, 2)).map(m => `<li data-play="${esc(m.id)}" style="cursor:pointer">${esc(m.title)}</li>`).join('');
 }
