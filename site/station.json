@@ -4876,9 +4876,9 @@
       },
       {
         "id": "instagram",
-        "name": "Instagram",
-        "handle": "",
-        "on": false
+        "name": "Instagram: @playmodeafrica",
+        "handle": "29951886861070295",
+        "on": true
       },
       {
         "id": "tiktok",
@@ -4950,6 +4950,18 @@
           "Faith"
         ]
       }
+    },
+    "instagram": {
+      "id": "29951886861070295",
+      "handle": "playmodeafrica",
+      "composioAccount": "instagram_pily-alif",
+      "cardHours": [
+        "09:00",
+        "12:00",
+        "15:00",
+        "18:00",
+        "21:00"
+      ]
     }
   },
   "shows": [
