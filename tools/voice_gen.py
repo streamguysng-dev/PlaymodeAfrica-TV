@@ -11,7 +11,7 @@ RAW = 'https://raw.githubusercontent.com/streamguysng-dev/PlaymodeAfrica-TV/main
 def scene_lines(brief):
     out = {}
     if brief.get('weather_say'): out['weather'] = list(brief['weather_say'])
-    for key in ('headlines', 'gospel_gist', 'vibe_gist', 'news_jollof'):
+    for key in ('headlines', 'sports', 'gospel_gist', 'vibe_gist', 'news_jollof'):
         sp = brief.get(key)
         if not sp: continue
         lines = [sp.get('say_intro')] + [c.get('say') for c in sp.get('cards', [])] + [sp.get('say_outro')]

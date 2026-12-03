@@ -120,6 +120,8 @@ header.top .wrap{display:flex;align-items:center;gap:22px;min-height:72px}
 .tabs3{display:flex;gap:6px;overflow-x:auto;margin-top:12px;padding-bottom:2px}
 .tabs3 button{flex:none;padding:8px 14px;border-radius:999px;border:1px solid var(--line);background:var(--panel);color:var(--ink);font-weight:700;font-size:13px}
 .tabs3 button[aria-selected="true"]{background:var(--red);border-color:var(--red);color:#fff}
+.p3search{width:100%;margin-top:10px;padding:10px 14px;border-radius:999px;border:1px solid var(--line);background:var(--panel);color:var(--ink);font:500 14px Montserrat,sans-serif}
+.pick .lv.nw{left:auto;right:6px;background:#f7941d}
 .picks{display:grid;grid-auto-flow:column;grid-auto-columns:minmax(170px,190px);gap:12px;overflow-x:auto;margin-top:12px;padding-bottom:6px}
 .pick{background:var(--panel);border:1px solid var(--line);border-radius:10px;overflow:hidden;text-align:left;padding:0;color:inherit}
 .pick:hover,.pick:focus-visible{border-color:var(--orange)}
@@ -374,6 +376,7 @@ footer a:hover{color:#fff}
   <div class="p3pick">
       <div class="p3now" id="p3Now"><span>Nothing playing yet</span></div>
       <div class="tabs3" id="p3Tabs" role="tablist" aria-label="On Demand categories"></div>
+      <input id="p3Search" class="p3search" type="search" placeholder="Search movies, podcasts, sermons, artists…" aria-label="Search On Demand">
       <div class="picks" id="p3Picks" aria-label="Choose something to watch"></div>
   </div>
 </div></section>
@@ -623,7 +626,7 @@ function renderYouTube(){
   let src = '';
   if (y.liveVideoId) src = `https://www.youtube.com/embed/${encodeURIComponent(y.liveVideoId)}?autoplay=1&mute=1&rel=0`;
   else if (y.channelId && y.mode === 'live') src = `https://www.youtube.com/embed/live_stream?channel=${encodeURIComponent(y.channelId)}&autoplay=1&mute=1`;
-  else if (y.channelId) src = `https://www.youtube.com/embed/videoseries?list=${encodeURIComponent('UU' + y.channelId.slice(2))}&autoplay=1&mute=1&rel=0`;
+  else if (y.channelId) { const up = y.uploadsChannelId || y.channelId; src = `https://www.youtube.com/embed/videoseries?list=${encodeURIComponent('UU' + up.slice(2))}&autoplay=1&mute=1&rel=0`; }
   if (!src) { if (old) old.remove(); $('#ytOff').hidden = false; return; }
   $('#ytOff').hidden = true;
   if (old && old.dataset.src === src) return;
@@ -724,7 +727,8 @@ $('#shareBtn').addEventListener('click', e => { e.stopPropagation(); openShare(c
 
 // ---------- Player 3: PlayMode On Demand (viewer's choice) ----------
 const p3 = $('#p3'), p3yt = $('#p3yt'), p3vid = $('#p3vid');
-const P3TABS = [['live','Live & events'],['gospel','PlayMode Gospel'],['vibe','The Vibe HQ'],['music','Music'],['news','News'],['shows','PlayMode originals']];
+const P3TABS = [['live','Live & events'],['movies','Movies'],['gospel','PlayMode Gospel'],['podcasts','Podcasts & interviews'],['vibe','The Vibe HQ'],['culture','Heritage'],['sports','Sports'],['throwback','Throwback'],['music','Music'],['news','News'],['shows','PlayMode originals']];
+let p3q = '';
 let p3tab = 'live', p3cur = null;
 const TV3 = TVMode.attach(p3, {bug: true, label: 'ON DEMAND'});
 const dur = s => { s = Math.round(s); const h = Math.floor(s / 3600), m = Math.floor(s % 3600 / 60), x = s % 60; return h ? `${h}:${String(m).padStart(2,'0')}:${String(x).padStart(2,'0')}` : `${m}:${String(x).padStart(2,'0')}`; };
@@ -736,14 +740,18 @@ function p3items(tab){
     const on24 = now.kind === 'media' ? [now.media] : [];
     return [...new Set([...lib.filter(m => m.section === 'live'), ...on24])];
   }
+  if (p3q) { const q = p3q.toLowerCase(); return lib.filter(m => !m.live && ((m.title || '') + ' ' + (m.artist || '') + ' ' + (m.channel || '')).toLowerCase().includes(q)).slice(0, 80); }
   if (tab === 'vibe') return lib.filter(m => m.section === 'vibe' || m.section === 'music').sort((a, b) => (a.section === 'vibe') - (b.section === 'vibe')).reverse();
+  if (tab === 'movies') return lib.filter(m => m.section === 'movies').sort((a, b) => !!b.isNew - !!a.isNew);
+  if (tab === 'gospel') return lib.filter(m => m.section === 'gospel').sort((a, b) => (b.artist === 'Pastor Sam Obiorah') - (a.artist === 'Pastor Sam Obiorah'));
+  if (tab === 'podcasts') { const order = [...new Set(lib.filter(m => m.section === 'podcasts').map(m => m.show))]; return lib.filter(m => m.section === 'podcasts').sort((a, b) => (!!b.live - !!a.live) || (order.indexOf(a.show) - order.indexOf(b.show)) || ((b.published || '') > (a.published || '') ? 1 : -1)); }
   return lib.filter(m => m.section === tab);
 }
 function renderP3(){
   if (!station) return;
-  $('#p3Tabs').innerHTML = P3TABS.map(([k, n]) => `<button role="tab" data-t="${k}" aria-selected="${k===p3tab}">${n}</button>`).join('');
+  $('#p3Tabs').innerHTML = P3TABS.map(([k, n]) => `<button role="tab" data-t="${k}" aria-selected="${!p3q && k===p3tab}">${n}</button>`).join('');
   const items = p3items(p3tab);
-  $('#p3Picks').innerHTML = items.map(m => `<button class="pick ${p3cur && p3cur.id===m.id?'on':''}" data-id="${esc(m.id)}"><div class="im"><img src="${esc(m.thumb || 'assets/live-poster.jpg')}" alt="" loading="lazy">${m.live ? '<span class="lv">LIVE</span>' : `<span class="du">${dur(m.dur)}</span>`}</div><div class="tx"><b>${esc(m.title)}</b><span>${esc(m.live && m.airs ? m.airs : (m.artist || m.category || ''))}</span></div></button>`).join('') || '<p style="color:var(--ash)">Nothing here yet.</p>';
+  $('#p3Picks').innerHTML = items.map(m => `<button class="pick ${p3cur && p3cur.id===m.id?'on':''}" data-id="${esc(m.id)}"><div class="im"><img src="${esc(m.thumb || 'assets/live-poster.jpg')}" alt="" loading="lazy">${m.live ? '<span class="lv">LIVE</span>' : `<span class="du">${dur(m.dur)}</span>`}${m.isNew ? '<span class="lv nw">NEW</span>' : ''}</div><div class="tx"><b>${esc(m.title)}</b><span>${esc(m.live && m.airs ? m.airs : (m.artist || m.category || ''))}</span></div></button>`).join('') || '<p style="color:var(--ash)">Nothing here yet.</p>';
 }
 function playP3(m){
   p3cur = m; $('#p3Idle').hidden = true; $('#p3Share').hidden = false;
@@ -760,7 +768,8 @@ function playP3(m){
   $('#p3Now').innerHTML = `<span>Now playing: <b>${esc(m.title)}</b>${m.artist ? ' · ' + esc(m.artist) : ''}</span><a class="link" href="watch.html?v=${encodeURIComponent(m.id)}">Share</a>`;
   renderP3();
 }
-$('#p3Tabs').addEventListener('click', e => { const b = e.target.closest('[data-t]'); if (b) { p3tab = b.dataset.t; renderP3(); $('#p3Picks').scrollLeft = 0; } });
+$('#p3Tabs').addEventListener('click', e => { const b = e.target.closest('[data-t]'); if (b) { p3tab = b.dataset.t; p3q = ''; $('#p3Search').value = ''; renderP3(); $('#p3Picks').scrollLeft = 0; } });
+$('#p3Search').addEventListener('input', e => { p3q = e.target.value.trim(); renderP3(); $('#p3Picks').scrollLeft = 0; });
 $('#p3Picks').addEventListener('click', e => { const b = e.target.closest('[data-id]'); if (!b) return; const m = station.library.find(x => x.id === b.dataset.id); if (m) playP3(m); });
 $('#p3Fs').addEventListener('click', () => TV3.toggle());
 $('#p3Share').addEventListener('click', e => { e.stopPropagation(); openShare(p3cur, p3); });

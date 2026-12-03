@@ -5,6 +5,8 @@ The brief (written by Claude each morning) holds:
   date, weather {city: [[code today, tomorrow], [max], [min], [rain %]]},
   news_clips [[youtube_id, seconds, channel, title], ...],
   headlines / gospel_gist / vibe_gist: bulletin specs (cards with kicker, title, when, body, cta, source),
+  sports: PlayMode Sports bulletin spec (fixtures, results, transfer news), airs right after the weather,
+  live_events: [{video_id or channel_id, title, channel, start, end (ISO, +01:00), airs, category, section}] official free live streams,
   news_jollof: Pidgin bulletin spec for News Jollof at 12,
   weather_say: [intro, today, tomorrow, outro] lines; any spec may carry say_intro, say_outro and a say per card,
   ticker [lines]
@@ -32,7 +34,7 @@ def main():
     def vd(key):
         d = os.path.join(VD, key); return {'voicedir': d} if os.path.isdir(d) else {}
     durs = {'weather': render('weather', os.path.join(SITE, 'media', 'weather-today.mp4'), date=b['date'], data=os.path.join(tmp, 'wx.json'), **vd('weather'))}
-    for key, fname in (('headlines', 'headlines-today'), ('gospel_gist', 'gospel-gist'), ('vibe_gist', 'vibe-gist'), ('news_jollof', 'news-jollof')):
+    for key, fname in (('headlines', 'headlines-today'), ('sports', 'sports-today'), ('gospel_gist', 'gospel-gist'), ('vibe_gist', 'vibe-gist'), ('news_jollof', 'news-jollof')):
         if b.get(key):
             sp = os.path.join(tmp, key + '.json'); json.dump(b[key], open(sp, 'w'))
             durs[key] = render('gist', os.path.join(SITE, 'media', fname + '.mp4'), spec=sp, **vd(key))
@@ -55,7 +57,20 @@ def main():
     if 'vibe_gist' in durs:
         own('m-vibe-gist', title=f"The Vibe HQ Gist: {day:%-d %B}", artist='The Vibe HQ', src=f'media/vibe-gist.mp4?d={tag}', thumb=f'media/vibe-gist.jpg?d={tag}',
             dur=durs['vibe_gist'], category='Talk', section='vibe', added=now, daily=True, social='auto')
-    if 'news_jollof' in durs:
+    if 'sports' in durs:
+        own('m-sports-today', title=f"PlayMode Sports: {day:%A %-d %B}", artist='PlayMode Sports', src=f'media/sports-today.mp4?d={tag}', thumb=f'media/sports-today.jpg?d={tag}',
+            dur=durs['sports'], category='Sports', section='sports', added=now, daily=True, social='auto')
+    # live events: official free streams found this morning, each gets its own slot on PlayMode 24
+    for ev in b.get('live_events', []):
+        vid, ch = ev.get('video_id'), ev.get('channel_id')
+        eid = 'live-ev-' + (vid or ch[-11:])
+        lib[eid] = {'id': eid, 'title': ev['title'], 'artist': ev.get('channel', ''), 'type': 'youtube', 'live': True,
+            'src': ('https://youtu.be/' + vid) if vid else f'https://www.youtube.com/channel/{ch}/live', **({'channelId': ch} if ch and not vid else {}),
+            'thumb': f'https://i.ytimg.com/vi/{vid}/hqdefault.jpg' if vid else 'assets/live-poster.jpg', 'dur': 7200,
+            'category': ev.get('category', 'Live'), 'section': ev.get('section', 'live'), 'source': 'youtube', 'channel': ev.get('channel', ''),
+            'status': 'ready', 'added': now, 'rights': 'link', 'social': 'always', 'airs': ev.get('airs', ''),
+            'event': {'start': ev['start'], 'end': ev['end']}, 'expires': ev['end']}
+
         own('m-news-jollof', title=f"News Jollof at 12: {day:%A %-d %B}", artist='PlayMode News', src=f'media/news-jollof.mp4?d={tag}', thumb=f'media/news-jollof.jpg?d={tag}',
             dur=durs['news_jollof'], category='News', section='news', added=now, daily=True, social='auto')
     exp = (day + dt.timedelta(days=2)).isoformat()

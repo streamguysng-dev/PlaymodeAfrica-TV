@@ -2,9 +2,11 @@
 """Builds PlayMode 24's week: library, playlists, shows and the day-by-day schedule.
 usage: build_week.py --start 2026-12-03 --days 7 [--from-hour 12]
 Writes site/station.json (keeps settings, ads, social, relay, requests and log)."""
-import argparse, datetime as dt, json, os, re, sys
+import argparse, datetime as dt, json, os, re, sys, zlib
 sys.path.insert(0, os.path.dirname(__file__))
 import content_week1 as C
+C2 = json.load(open(os.path.join(os.path.dirname(os.path.abspath(__file__)), 'content_week2.json')))
+OLD_CHANNEL, NEW_CHANNEL = 'UCbsUC9yk1uepbRvpggknkog', C2['new_channel']
 
 ROOT = os.path.join(os.path.dirname(__file__), '..')
 ST = os.path.join(ROOT, 'site', 'station.json')
@@ -60,6 +62,36 @@ def build(start, days, from_hour):
         'section': 'live', 'source': 'youtube', 'status': 'ready', 'added': NOW, 'rights': 'link', 'social': 'always', 'airs': 'Fri 4 Dec, 6pm till dawn', 'expires': '2026-12-05T08:00:00+01:00'}
     lib += [nsppd_live, exp21]
 
+    # ---- week 2 sections (curated in content_week2.json) ----
+    y2 = lambda r, cat, sec, extra=None: yt((r[0], r[1], r[2], r[3]), cat, sec, dict({'published': r[4]}, **(extra or {})))
+    movies = [y2(r, 'Movies', 'movies') for r in C2['movies']]
+    have = {m['id'] for m in movies}
+    movies_new = [y2(r, 'Movies', 'movies', {'isNew': True}) for r in C2['movies_new'] if 'yt-' + r[0] not in have]
+    for m in movies:
+        if m['id'] in {'yt-' + r[0] for r in C2['movies_new']}: m['isNew'] = True
+    gmovies = [y2(r, 'Movies', 'gospel', {'genre': 'Gospel movie'}) for r in C2['gospel_movies']]
+    culture = [y2(r, 'Culture', 'culture') for r in C2['culture']]
+    skits = [y2(r, 'Comedy', 'vibe') for r in C2['skits']]
+    talks = [y2(r, 'Talk', 'podcasts', {'show': 'interviews'}) for r in C2['interviews']]
+    s_news = [y2(r, 'Sports', 'sports', {'expires': (start + dt.timedelta(days=10)).isoformat()}) for r in C2['sports_news']]
+    s_hl = [y2(r, 'Sports', 'sports') for r in C2['sports_hl']]
+    tbt = [y2(r, 'Music', 'throwback') for r in C2['tbt_mv']] + [y2(r, 'Throwback', 'throwback') for r in C2['tbt_other']]
+    pastor = [y2(r, 'Faith', 'gospel', {'artist': 'Pastor Sam Obiorah', 'channel': r[2]}) for r in C2['pastor']]
+    pod_live, pod_eps = [], {}
+    for pd in C2['podcasts']:
+        if not pd['episodes']: continue
+        pod_live.append({'id': 'live-pod-' + pd['key'], 'title': pd['name'] + ' (live when they go live)', 'artist': pd['name'], 'type': 'youtube', 'live': True,
+            'channelId': pd['channelId'], 'src': 'https://www.youtube.com/channel/' + pd['channelId'] + '/live', 'thumb': 'https://i.ytimg.com/vi/' + pd['episodes'][0][0] + '/mqdefault.jpg',
+            'dur': 7200, 'category': 'Talk', 'section': 'podcasts', 'source': 'youtube', 'channel': pd['name'], 'status': 'ready', 'added': NOW, 'rights': 'link', 'social': 'off',
+            'airs': pd['genre'] + ' · ' + pd['country'], 'show': pd['key']})
+        pod_eps[pd['key']] = [y2(r, 'Talk', 'podcasts', {'show': pd['key'], 'artist': pd['name']}) for r in pd['episodes']]
+    seen = {m['id'] for m in lib}
+    for m in movies + movies_new + gmovies + culture + skits + talks + s_news + s_hl + tbt + pastor + pod_live + [e for v in pod_eps.values() for e in v]:
+        if m['id'] not in seen: lib.append(m); seen.add(m['id'])
+    # live events found by the morning run (official free streams only), each gets its own slot
+    events = [m for m in st['library'] if m.get('event') and m['event'].get('end', '') > start.isoformat()]
+    lib += [m for m in events if m['id'] not in seen]
+
     P = {}
     def pl(pid, name, items): P[pid] = {'id': pid, 'name': name, 'items': [m['id'] for m in items], 'gen': True}; return pid
     pl('p-gospel', 'PlayMode Gospel: songs back to back', [own['m-gospel-gist']] + gospel)
@@ -73,6 +105,14 @@ def build(start, days, from_hour):
     pl('p-news', 'PlayMode News', [own['m-weather-today']] + lead[:1] + [own['m-gospel-gist']] + (fresh or news))
     jol = pl('p-jollof', 'News Jollof at 12', [daily_ids['m-news-jollof'], own['m-weather-today']] + (fresh or news)) if 'm-news-jollof' in daily_ids else 'p-news'
     if 'm-vibe-gist' in daily_ids: lib_vibe_gist = daily_ids['m-vibe-gist']
+    sp = [daily_ids[i] for i in ('m-sports-today',) if i in daily_ids]
+    P['p-news']['items'] = P['p-news']['items'][:1] + [m['id'] for m in sp] + P['p-news']['items'][1:]
+    if jol != 'p-news': P[jol]['items'] = P[jol]['items'][:2] + [m['id'] for m in sp] + P[jol]['items'][2:]
+    pl('p-culture', 'Heritage: Africa\'s culture, history and stories', culture)
+    pl('p-skits', 'The Vibe HQ: skits', skits + comedy)
+    pl('p-talk', 'PlayMode Conversations', talks)
+    pl('p-sports', 'PlayMode Sports Weekend', sp + s_hl + s_news)
+    pl('p-tbt', 'Throwback Thursday', [x for pair in zip(tbt[:len(C2['tbt_mv'])], tbt[len(C2['tbt_mv']):] + tbt[len(C2['tbt_mv']):]) for x in pair] + tbt[:len(C2['tbt_mv'])])
     pl('p-nsppd-live', 'NSPPD Live', [nsppd_live])
     pl('p-exp21', 'The Experience 21 Live', [exp21])
     pl('p-exp-classic', 'The Experience Classics', exp[::-1])
@@ -98,10 +138,22 @@ def build(start, days, from_hour):
      'sunday-service': ('Sunday Service', 'PlayMode Gospel', 'A full Sunday service from House On The Rock, Lagos.', sermons[4]),
      'gospel-gist-worship': ('Gist & Worship', 'PlayMode Gospel', 'Gospel Gist and worship songs.', gospel[7]),
      'mix': ('PlayMode Mix', 'Music', 'Gospel and Afrobeats non-stop.', gospel[1]),
+     'gospel-cinema': ('PlayMode Gospel Cinema', 'PlayMode Gospel', 'Afternoon Christian films: Mount Zion classics, EVOM and the best new gospel movies.', gmovies[0]),
+     'heritage': ('Heritage', 'Culture', 'Africa\'s culture, history, festivals, dance and stories.', culture[0]),
+     'movie-night': ('PlayMode Movie Night', 'Movies', 'The very best African films, back to back on Movie Night.', movies[0]),
+     'premiere-night': ('PlayMode Premiere', 'Movies', 'Brand new Nollywood and African films, fresh from release.', (movies_new or movies)[0]),
+     'tbt': ('Throwback Thursday', 'Throwback', 'Old but gold: classic music videos, comedy, films and interviews. Every Thursday, 7pm.', tbt[0]),
+     'podcast-night': ('PlayMode Podcasts', 'Talk', 'KaaTruths, With Chude and Africa\'s best podcasts, one full episode a night.', pod_eps.get('kaatruths', talks)[0]),
+     'conversations': ('PlayMode Conversations', 'Talk', 'Interviews with Africa\'s stars and newsmakers.', talks[0]),
+     'sports-weekend': ('PlayMode Sports Weekend', 'Sports', 'Fixtures, results and match highlights from Nigeria and across Africa.', (s_hl or s_news)[0]),
+     'pastor-sam': ('Sunday Word with Pastor Sam Obiorah', 'PlayMode Gospel', 'Pastor Sam Obiorah of Life of Faith Gospel Assembly. Every Sunday at 5pm.', pastor[0]),
+     'pastor-premiere': ('Pastor Sam Obiorah: Finishing Well', 'PlayMode Gospel', 'The first sermon ever aired on PlayMode TV: Pastor Sam Obiorah of Life of Faith Gospel Assembly.', pastor[0]),
     }
+    for ev in events:
+        shows['ev-' + ev['id']] = (ev['title'], 'Live event', ev.get('airs', 'Live on PlayMode 24'), ev)
     big = lambda m: m['thumb'].replace('mqdefault', 'maxresdefault') if m['type'] == 'youtube' else m['thumb']
     SH = [{'id': k, 'title': v[0], 'genre': v[1], 'desc': v[2], 'img': v[3]['thumb'], 'big': big(v[3]),
-           'featured': k in ('exp21', 'nsppd', 'hits', 'laugh-break', 'hallelujah', 'zero-conditions')} for k, v in shows.items()]
+           'featured': k in ('exp21', 'pastor-sam', 'movie-night', 'tbt', 'podcast-night', 'gospel-cinema', 'heritage', 'nsppd')} for k, v in shows.items()]
 
     blocks = []
     def at(d, hm): h, m = map(int, hm.split(':')); return dt.datetime(d.year, d.month, d.day, h, m, tzinfo=TZ) if h < 24 else dt.datetime(d.year, d.month, d.day, tzinfo=TZ) + dt.timedelta(days=1)
@@ -111,12 +163,15 @@ def build(start, days, from_hour):
         blocks.append({'id': f'b-{d:%m%d}-{a.replace(":", "")}-{show}', 'showId': show, 'playlistId': pid, 'start': s.isoformat(), 'end': e.isoformat(),
                        'order': order, 'loop': True, 'seed': seed or int(f'{d:%m%d}{a.replace(":", "")}'), 'note': shows[show][0], 'gen': True})
     start_dt = dt.datetime(start.year, start.month, start.day, from_hour, tzinfo=TZ)
+    SPECIAL_EXP = dt.date(2026, 12, 4)
     for k in range(days):
-        d = start + dt.timedelta(days=k); dow = d.weekday()  # Mon=0
-        one = lambda name, arr: pl(f'p-{name}-{d:%m%d}', shows[name][0], [arr[k % len(arr)]])
-        if not (dow == 5):  # Saturday 00-06 belongs to The Experience (from Friday night)
+        d = start + dt.timedelta(days=k); dow = d.weekday(); n = d.toordinal()  # Mon=0
+        one = lambda name, arr, fill=(): pl(f'p-{name}-{d:%m%d}', shows[name][0], [arr[n % len(arr)]] + list(fill))
+        fit = lambda arr, mx: [m for m in arr if m['dur'] <= mx] or arr
+        if d != SPECIAL_EXP + dt.timedelta(days=1):  # Sat 5 Dec 00-06 belongs to The Experience
             add(d, '00:00', '02:00', 'hallelujah', one('hallelujah', hc[:5]), 'listed')
-            add(d, '02:00', '06:00', 'gospel-night', 'p-gospel')
+            add(d, '02:00', '04:00', 'gospel-night', 'p-gospel')
+            add(d, '04:00', '06:00', 'word-worship', one('word-worship', sermons[:4] + nsppd_r, gospel[:12]), 'listed')
         if dow < 5:
             add(d, '06:00', '07:00', 'morning-worship', 'p-gospel')
             add(d, '07:00', '09:00', 'nsppd', 'p-nsppd-live', 'listed')
@@ -128,27 +183,52 @@ def build(start, days, from_hour):
             add(d, '10:15', '12:00', 'gospel-gist-worship', 'p-gospel')
         if dow != 6:
             add(d, '09:00', '10:00', 'news-hour', 'p-news', 'listed')
-        if dow == 5:
-            add(d, '10:00', '12:00', 'vibe', 'p-vibe')
-            add(d, '12:30', '14:00', 'vibe', 'p-vibe')
-            add(d, '14:00', '18:00', 'exp-classics', 'p-exp-classic', 'listed')
-        elif dow != 6:
-            add(d, '10:00', '12:00', 'hits', 'p-hits')
+        add(d, '10:00', '12:00', 'vibe' if dow == 5 else 'hits', 'p-vibe' if dow == 5 else 'p-hits') if dow != 6 else None
         add(d, '12:00', '12:30', 'news-noon', jol, 'listed')
-        if dow != 5:
-            add(d, '12:30', '14:00', 'laugh-break', 'p-comedy')
-            add(d, '14:00', '16:00', 'gospel-afternoon', 'p-gospel')
-            add(d, '16:00', '18:00', 'vibe', 'p-vibe')
-        if d == dt.date(2026, 12, 4):
+        if dow < 5:
+            add(d, '12:30', '13:30', 'laugh-break', 'p-skits')
+            add(d, '13:30', '16:00', 'gospel-cinema', one('gospel-cinema', fit(gmovies, 8400), gospel[:15]), 'listed')
+            add(d, '16:00', '17:00', 'heritage', 'p-culture')
+            add(d, '17:00', '18:00', 'vibe', 'p-vibe')
+        elif dow == 5:
+            if d == SPECIAL_EXP + dt.timedelta(days=1):
+                add(d, '12:30', '14:00', 'vibe', 'p-vibe')
+                add(d, '14:00', '18:00', 'exp-classics', 'p-exp-classic', 'listed')
+            else:
+                add(d, '12:30', '14:00', 'laugh-break', 'p-skits')
+                add(d, '14:00', '16:00', 'sports-weekend', 'p-sports', 'listed')
+                add(d, '16:00', '18:00', 'conversations', 'p-talk')
+        else:
+            add(d, '12:30', '14:00', 'laugh-break', 'p-skits')
+            add(d, '14:00', '16:00', 'sports-weekend', 'p-sports', 'listed')
+            add(d, '16:00', '17:00', 'heritage', 'p-culture')
+            ps = fit(pastor, 3700); add(d, '17:00', '18:00', 'pastor-sam', pl(f'p-pastor-sam-{d:%m%d}', shows['pastor-sam'][0], [ps[(n // 7 + 1) % len(ps)]] + gospel[:6]), 'listed')
+        if d == SPECIAL_EXP:
             add(d, '18:00', '24:00', 'exp21', 'p-exp21', 'listed')
             add(d + dt.timedelta(days=1), '00:00', '06:00', 'exp21', 'p-exp21', 'listed')
             blocks[-1]['start'] = at(d, '18:00').isoformat()  # one continuous broadcast
             blocks.pop(-2)
             continue
         add(d, '18:00', '19:00', 'news-six', 'p-news', 'listed')
-        add(d, '19:00', '21:00', 'word-worship', one('word-worship', sermons[:4] + nsppd_r), 'listed')
-        add(d, '21:00', '23:00', 'zero-conditions', one('zero-conditions', pods), 'listed')
-        add(d, '23:00', '24:00', 'late-vibes', 'p-hits')
+        eps = [e for v in pod_eps.values() for e in v[:6]]
+        eps = sorted(eps, key=lambda e: (e['published'] < '2026-11-01', zlib.crc32(e['id'].encode()) % 97))
+        if dow == 3:
+            add(d, '19:00', '21:00', 'tbt', 'p-tbt', 'listed', seed=n)
+            if d == dt.date(2026, 12, 3):  # PlayMode's first sermon, an honour for Pastor Sam Obiorah
+                add(d, '21:00', '22:00', 'pastor-premiere', pl('p-pastor-premiere', shows['pastor-premiere'][0], [pastor[0]] + gospel[:4]), 'listed')
+                add(d, '22:00', '23:30', 'podcast-night', one('podcast-night', eps, talks[:4]), 'listed')
+            else:
+                add(d, '21:00', '23:30', 'podcast-night', one('podcast-night', eps, talks[:4]), 'listed')
+        else:
+            prem = dow in (1, 4, 6)
+            add(d, '19:00', '21:30', 'premiere-night' if prem else 'movie-night', one('premiere-night' if prem else 'movie-night', fit((movies_new or movies) if prem else movies, 9000), afro[:6]), 'listed')
+            add(d, '21:30', '23:30', 'podcast-night', one('podcast-night', eps, talks[:4]), 'listed')
+        add(d, '23:30', '24:00', 'late-vibes', 'p-hits')
+    for ev in events:  # live events sit on top of whatever is scheduled
+        s_, e_ = dt.datetime.fromisoformat(ev['event']['start']), dt.datetime.fromisoformat(ev['event']['end'])
+        if e_ <= start_dt: continue
+        blocks.append({'id': f"b-{s_:%m%d-%H%M}-ev-{ev['id'][-11:]}", 'showId': 'ev-' + ev['id'], 'playlistId': pl('p-ev-' + ev['id'][-11:], ev['title'], [ev]),
+                       'start': s_.isoformat(), 'end': e_.isoformat(), 'order': 'listed', 'loop': True, 'seed': 1, 'note': ev['title'], 'gen': True})
     # fallback underneath everything, so the channel never goes dark after the week
     blocks.insert(0, {'id': 'b-mix', 'showId': 'mix', 'playlistId': 'p-mix', 'start': (start_dt - dt.timedelta(hours=12)).isoformat(), 'end': None, 'order': 'shuffle', 'loop': True, 'seed': 777, 'note': 'Fallback when nothing else is scheduled', 'gen': True})
     blocks.sort(key=lambda b: (b['start'] if b['id'] != 'b-mix' else ''))
@@ -156,15 +236,28 @@ def build(start, days, from_hour):
     for m in lib: m['gen'] = True
     st['library'] = lib + daily + keep_lib; st['playlists'] = list(P.values()) + keep_pl; st['schedule'] = blocks + keep_sched; st['shows'] = SH
     st.setdefault('interrupts', [])
-    s = st['settings']; s['youtube'] = {'channelId': 'UCbsUC9yk1uepbRvpggknkog', 'mode': 'uploads', 'liveVideoId': ''}
-    for cat in ('Faith', 'Comedy', 'Live', 'Weather'):
+    s = st['settings']; yo = s.get('youtube', {})
+    s['youtube'] = {'channelId': NEW_CHANNEL, 'mode': 'uploads', 'liveVideoId': yo.get('liveVideoId', ''),
+                    'uploadsChannelId': yo.get('uploadsChannelId', OLD_CHANNEL) if 'uploadsChannelId' in yo or yo.get('channelId') != NEW_CHANNEL else yo.get('uploadsChannelId', '')}
+    for cat in ('Faith', 'Comedy', 'Live', 'Weather', 'Movies', 'Culture', 'Sports', 'Throwback'):
         if cat not in s['autoAir']: s['autoAir'].append(cat)
-    st['social']['rules'].update({'Music': 'first', 'Faith': 'first', 'Comedy': 'first', 'News': 'off', 'Weather': 'daily', 'Talk': 'off', 'Live': 'first', 'Culture': 'first'})
+    R = st['social']['rules']
+    for cat in ('Music', 'Culture', 'News', 'Weather', 'Sports', 'Movies', 'Talk', 'Faith', 'Comedy', 'Live', 'Throwback'): R.setdefault(cat, 'each')
+    T = st['social'].setdefault('templates', {})
+    T.setdefault('Movies', '🎬 Now showing on PlayMode 24: {title}\nWatch the full movie free: {link}\n#PlayModeMovies {hashtags}')
+    T.setdefault('Culture', '🌍 Heritage on PlayMode 24: {title}\nWatch now: {link}\n#PlayModeHeritage {hashtags}')
+    T.setdefault('Throwback', '⏪ Throwback Thursday on PlayMode 24: {title}\nOld but gold, watch now: {link}\n#ThrowbackThursday {hashtags}')
+    T.setdefault('Talk', '🎙️ On PlayMode Podcasts: {title}\nWatch the full episode: {link}\n{hashtags}')
     st['ticker'] = ['LIVE TOMORROW: The Experience 21, Friday from 6pm, only on PlayMode 24',
+                    'Tonight at 9pm: Pastor Sam Obiorah, Finishing Well. And every Sunday at 5pm',
+                    'Throwback Thursday, every Thursday at 7pm: old but gold',
+                    'Movie Night and PlayMode Premiere, every night at 7pm',
+                    'PlayMode Gospel Cinema, weekday afternoons from 1:30pm',
+                    'KaaTruths and Africa\'s best podcasts, nightly on PlayMode Podcasts',
                     'NSPPD with Pastor Jerry Eze, live every weekday at 7am',
                     'Hallelujah Challenge Encore every night at midnight',
                     'The Vibe HQ: Mark Angel, Taaooma, Brain Jotter and Sabinus, daily at 12:30',
-                    'PlayMode News at 9am and 6pm, News Jollof in Pidgin at 12 noon',
+                    'PlayMode News at 9am and 6pm with weather and sports, News Jollof in Pidgin at 12 noon',
                     'Pick your own show any time on PlayMode On Demand',
                     'Switch to your PlayMode']
     st['updated'] = NOW; st['updatedBy'] = 'Claude'

@@ -38,5 +38,11 @@
       "am": "amm",
       "o": "oh"
     }
+  },
+  "sports": {
+    "voices": [
+      "en-GB-RyanNeural"
+    ],
+    "rate": "+2%"
   }
 }
