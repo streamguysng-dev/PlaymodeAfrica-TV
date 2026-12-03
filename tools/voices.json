@@ -34,7 +34,8 @@
     "pitch": "+4Hz",
     "volume": "+5%",
     "respell": {
-      "na": "nah",
+      "na": "nuh",
+      "am": "amm",
       "o": "oh"
     }
   }
