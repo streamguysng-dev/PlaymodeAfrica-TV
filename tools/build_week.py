@@ -43,17 +43,17 @@ def build(start, days, from_hour):
     gospel = [yt(v, 'Faith', 'gospel') for v in C.GOSPEL]
     afro = [yt(v, 'Music', 'music') for v in C.AFRO]
     comedy = [yt(v, 'Comedy', 'vibe') for v in C.COMEDY]
-    news = [] if any(m.get('section') == 'news' and m['type'] == 'youtube' for m in daily) else [yt(v, 'News', 'news', {'social': 'never', 'expires': (start + dt.timedelta(days=2)).isoformat()}) for v in C.NEWS]
-    sermons = [yt(v, 'Faith', 'gospel', {'social': 'never'}) for v in C.SERMONS]
-    nsppd_r = [yt(v, 'Faith', 'gospel', {'social': 'never'}) for v in C.NSPPD_REPLAY]
-    hc = [yt(v, 'Faith', 'gospel', {'social': 'never'}) for v in C.HALLELUJAH]
-    exp = [yt(v, 'Faith', 'live', {'social': 'never'}) for v in C.EXPERIENCE]
-    pods = [yt(v, 'Talk', 'vibe', {'social': 'never'}) for v in C.PODCASTS]
+    news = [] if any(m.get('section') == 'news' and m['type'] == 'youtube' for m in daily) else [yt(v, 'News', 'news', {'expires': (start + dt.timedelta(days=2)).isoformat()}) for v in C.NEWS]
+    sermons = [yt(v, 'Faith', 'gospel') for v in C.SERMONS]
+    nsppd_r = [yt(v, 'Faith', 'gospel') for v in C.NSPPD_REPLAY]
+    hc = [yt(v, 'Faith', 'gospel') for v in C.HALLELUJAH]
+    exp = [yt(v, 'Faith', 'live') for v in C.EXPERIENCE]
+    pods = [yt(v, 'Talk', 'vibe') for v in C.PODCASTS]
     lib += gospel + afro + comedy + news + sermons + nsppd_r + hc + exp + pods
     ch, t = C.LIVE['nsppd']
     nsppd_live = {'id': 'live-nsppd', 'title': t, 'artist': 'Pastor Jerry Eze', 'type': 'youtube', 'live': True, 'channelId': ch,
         'src': 'live:' + ch, 'thumb': nsppd_r[0]['thumb'], 'dur': 7200, 'category': 'Live', 'section': 'live', 'source': 'youtube',
-        'status': 'ready', 'added': NOW, 'rights': 'link', 'social': 'never', 'airs': 'Weekdays 7am WAT'}
+        'status': 'ready', 'added': NOW, 'rights': 'link', 'airs': 'Weekdays 7am WAT'}
     vid, t = C.LIVE['experience21']
     exp21 = {'id': 'live-experience21', 'title': t, 'artist': 'The Experience', 'type': 'youtube', 'live': True,
         'src': 'https://youtu.be/' + vid, 'thumb': f'https://i.ytimg.com/vi/{vid}/mqdefault.jpg', 'dur': 43200, 'category': 'Live',

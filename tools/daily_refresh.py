@@ -51,7 +51,7 @@ def main():
     for vid, secs, chan, title in b.get('news_clips', []):
         lib['yt-' + vid] = {'id': 'yt-' + vid, 'title': title, 'artist': chan, 'type': 'youtube', 'src': 'https://youtu.be/' + vid,
             'thumb': f'https://i.ytimg.com/vi/{vid}/mqdefault.jpg', 'dur': secs, 'category': 'News', 'section': 'news', 'source': 'youtube',
-            'channel': chan, 'status': 'ready', 'added': now, 'rights': 'link', 'social': 'never', 'expires': exp, 'daily': True}
+            'channel': chan, 'status': 'ready', 'added': now, 'rights': 'link', 'social': 'auto', 'expires': exp, 'daily': True}
     st['library'] = list(lib.values()); json.dump(st, open(ST, 'w'), indent=2, ensure_ascii=False)
 
     import build_week

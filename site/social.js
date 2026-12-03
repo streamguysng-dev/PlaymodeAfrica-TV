@@ -50,6 +50,7 @@
       if (mode === 'first' && posted.has(m.id)) continue;
       if (mode === 'daily' && lastSeen !== undefined && a.at - lastSeen < 20 * 3600e3) continue;
       if (mode === 'every' && lastSeen !== undefined && a.at - lastSeen < 6 * 3600e3) continue;
+      if (mode === 'each' && m.live && lastSeen !== undefined) continue;
       seen.set(m.id, a.at);
       const clipOk = (m.rights === 'own' || m.rights === 'licensed') && m.type === 'mp4';
       cands.push({ id: `${m.id}@${a.at}`, at: a.at, media: m, kind: clipOk ? 'clip' : 'card', pri: PRIORITY[m.category] ?? 5, group: mode === 'first' ? m.id : null });
