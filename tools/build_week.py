@@ -71,6 +71,7 @@ def build(start, days, from_hour):
     lead = [daily_ids[i] for i in ('m-headlines-today', 'm-vibe-gist') if i in daily_ids]
     fresh = [m for m in daily if m.get('section') == 'news' and m['type'] == 'youtube']
     pl('p-news', 'PlayMode News', [own['m-weather-today']] + lead[:1] + [own['m-gospel-gist']] + (fresh or news))
+    jol = pl('p-jollof', 'News Jollof at 12', [daily_ids['m-news-jollof'], own['m-weather-today']] + (fresh or news)) if 'm-news-jollof' in daily_ids else 'p-news'
     if 'm-vibe-gist' in daily_ids: lib_vibe_gist = daily_ids['m-vibe-gist']
     pl('p-nsppd-live', 'NSPPD Live', [nsppd_live])
     pl('p-exp21', 'The Experience 21 Live', [exp21])
@@ -133,7 +134,7 @@ def build(start, days, from_hour):
             add(d, '14:00', '18:00', 'exp-classics', 'p-exp-classic', 'listed')
         elif dow != 6:
             add(d, '10:00', '12:00', 'hits', 'p-hits')
-        add(d, '12:00', '12:30', 'news-noon', 'p-news', 'listed')
+        add(d, '12:00', '12:30', 'news-noon', jol, 'listed')
         if dow != 5:
             add(d, '12:30', '14:00', 'laugh-break', 'p-comedy')
             add(d, '14:00', '16:00', 'gospel-afternoon', 'p-gospel')

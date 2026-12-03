@@ -5,7 +5,11 @@ The brief (written by Claude each morning) holds:
   date, weather {city: [[code today, tomorrow], [max], [min], [rain %]]},
   news_clips [[youtube_id, seconds, channel, title], ...],
   headlines / gospel_gist / vibe_gist: bulletin specs (cards with kicker, title, when, body, cta, source),
+  news_jollof: Pidgin bulletin spec for News Jollof at 12,
+  weather_say: [intro, today, tomorrow, outro] lines; any spec may carry say_intro, say_outro and a say per card,
   ticker [lines]
+Voice lines are read by tools/voice_gen.py in the cloud and committed to tools/daily/voice/<date>/<key>/NN.mp3;
+when those files are there the bulletins are cut to fit them, otherwise they render with music only.
 It renders the four bulletins, swaps in today's news clips, rebuilds the next 7 days of the
 schedule (keeping anything staff added in the controller) and updates the ticker."""
 import argparse, datetime as dt, json, os, subprocess, sys
@@ -24,11 +28,15 @@ def main():
     tmp = os.path.join(HERE, 'daily', '.tmp'); os.makedirs(tmp, exist_ok=True)
     TZ = dt.timezone(dt.timedelta(hours=1)); now = dt.datetime.now(TZ).isoformat(timespec='seconds')
     json.dump(b['weather'], open(os.path.join(tmp, 'wx.json'), 'w'))
-    durs = {'weather': render('weather', os.path.join(SITE, 'media', 'weather-today.mp4'), date=b['date'], data=os.path.join(tmp, 'wx.json'))}
-    for key, fname in (('headlines', 'headlines-today'), ('gospel_gist', 'gospel-gist'), ('vibe_gist', 'vibe-gist')):
+    VD = os.path.join(HERE, 'daily', 'voice', b['date'])
+    def vd(key):
+        d = os.path.join(VD, key); return {'voicedir': d} if os.path.isdir(d) else {}
+    durs = {'weather': render('weather', os.path.join(SITE, 'media', 'weather-today.mp4'), date=b['date'], data=os.path.join(tmp, 'wx.json'), **vd('weather'))}
+    for key, fname in (('headlines', 'headlines-today'), ('gospel_gist', 'gospel-gist'), ('vibe_gist', 'vibe-gist'), ('news_jollof', 'news-jollof')):
         if b.get(key):
             sp = os.path.join(tmp, key + '.json'); json.dump(b[key], open(sp, 'w'))
-            durs[key] = render('gist', os.path.join(SITE, 'media', fname + '.mp4'), spec=sp)
+            durs[key] = render('gist', os.path.join(SITE, 'media', fname + '.mp4'), spec=sp, **vd(key))
+    voiced = sorted(k for k in durs if vd(k))
 
     ST = os.path.join(SITE, 'station.json'); st = json.load(open(ST))
     lib = {m['id']: m for m in st['library']}
@@ -47,6 +55,9 @@ def main():
     if 'vibe_gist' in durs:
         own('m-vibe-gist', title=f"The Vibe HQ Gist: {day:%-d %B}", artist='The Vibe HQ', src=f'media/vibe-gist.mp4?d={tag}', thumb=f'media/vibe-gist.jpg?d={tag}',
             dur=durs['vibe_gist'], category='Talk', section='vibe', added=now, daily=True, social='auto')
+    if 'news_jollof' in durs:
+        own('m-news-jollof', title=f"News Jollof at 12: {day:%A %-d %B}", artist='PlayMode News', src=f'media/news-jollof.mp4?d={tag}', thumb=f'media/news-jollof.jpg?d={tag}',
+            dur=durs['news_jollof'], category='News', section='news', added=now, daily=True, social='auto')
     exp = (day + dt.timedelta(days=2)).isoformat()
     for vid, secs, chan, title in b.get('news_clips', []):
         lib['yt-' + vid] = {'id': 'yt-' + vid, 'title': title, 'artist': chan, 'type': 'youtube', 'src': 'https://youtu.be/' + vid,
@@ -58,7 +69,7 @@ def main():
     build_week.build(day, 7, 0)
     st = json.load(open(ST))
     if b.get('ticker'): st['ticker'] = b['ticker'] + ['Switch to your PlayMode']
-    st['log'].insert(0, {'t': now, 'who': 'Claude', 'action': f"Daily refresh {day:%-d %b}: weather, headlines, Gospel Gist, Vibe HQ Gist, {len(b.get('news_clips', []))} news clips"})
+    st['log'].insert(0, {'t': now, 'who': 'Claude', 'action': f"Daily refresh {day:%-d %b}: weather, headlines, Gospel Gist, Vibe HQ Gist, News Jollof, {len(b.get('news_clips', []))} news clips; voiced: {', '.join(voiced) or 'none'}"})
     json.dump(st, open(ST, 'w'), indent=2, ensure_ascii=False)
     print('done', durs)
 

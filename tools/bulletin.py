@@ -120,14 +120,40 @@ def gist_scene(card, idx, total, t, title='PLAYMODE GOSPEL GIST', sub='Church ne
     footer(d, card.get('source', 'PlayMode Gospel  ·  Switch to your PlayMode'))
     return im
 
-def render(scenes, out, voice=None):
+def probe(f):
+    r = subprocess.run(['ffprobe', '-v', 'error', '-show_entries', 'format=duration', '-of', 'csv=p=0', f], capture_output=True, text=True)
+    return float(r.stdout.strip() or 0)
+
+def fit_voice(scenes, vdir, out):
+    """vdir holds 00.mp3, 01.mp3 ... one per scene (any may be missing). Each scene is stretched to fit
+    its line (+1.2 s breath) and the lines are laid on one track at the scene starts. Returns (scenes, wav)."""
+    if not vdir or not os.path.isdir(vdir): return scenes, None
+    clips = {int(f[:2]): os.path.join(vdir, f) for f in sorted(os.listdir(vdir)) if f[:2].isdigit() and f.endswith('.mp3')}
+    if not clips: return scenes, None
+    new, starts, t = [], {}, 0.0
+    for i, (secs, fn) in enumerate(scenes):
+        if i in clips:
+            secs = max(secs, probe(clips[i]) + 1.2); starts[i] = t + 0.35
+        new.append((secs, fn)); t += secs
+    cmd = ['ffmpeg', '-y', '-loglevel', 'error']; fc = []
+    for k, i in enumerate(sorted(starts)):
+        cmd += ['-i', clips[i]]; ms = int(starts[i] * 1000); fc.append(f'[{k}:a]aresample=44100,adelay={ms}|{ms}[v{k}]')
+    n = len(starts)
+    fc.append(''.join(f'[v{k}]' for k in range(n)) + f'amix=inputs={n}:normalize=0,apad,atrim=0:{t}[o]')
+    wav = out[:-4] + '.voice.wav'
+    subprocess.run(cmd + ['-filter_complex', ';'.join(fc), '-map', '[o]', '-ac', '2', wav], check=True)
+    return new, wav
+
+def render(scenes, out, voice=None, voicedir=None):
+    scenes, vw = fit_voice(scenes, voicedir, out)
+    if vw: voice = vw
     """scenes: list of (seconds, fn(t01) -> PIL image). Crossfades 0.4 s between scenes."""
     total = sum(s for s, _ in scenes); tmp = out[:-4] + '.part.mp4'
     music = (f"aevalsrc='0.06*sin(2*PI*220*t)*(0.6+0.4*sin(2*PI*0.25*t))+0.05*sin(2*PI*277.18*t)+0.045*sin(2*PI*329.63*t)+0.03*sin(2*PI*110*t)':s=44100:d={total}")
     cmd = ['ffmpeg', '-y', '-loglevel', 'error', '-f', 'rawvideo', '-pix_fmt', 'rgb24', '-s', f'{W}x{H}', '-r', str(FPS), '-i', '-',
            '-f', 'lavfi', '-i', music]
     if voice: cmd += ['-i', voice]
-    af = f"[1:a]lowpass=f=1800,afade=t=in:d=1.5,afade=t=out:st={total - 2}:d=2,volume={0.35 if voice else 1.0}[m]"
+    af = f"[1:a]lowpass=f=1800,afade=t=in:d=1.5,afade=t=out:st={total - 2}:d=2,volume={0.22 if voice else 1.0}[m]"
     af += ";[m][2:a]amix=inputs=2:duration=first:normalize=0[a]" if voice else ";[m]anull[a]"
     cmd += ['-filter_complex', af, '-map', '0:v', '-map', '[a]', '-c:v', 'libx264', '-preset', 'veryfast', '-crf', '23', '-pix_fmt', 'yuv420p',
             '-c:a', 'aac', '-b:a', '128k', '-movflags', '+faststart', '-t', str(total), '-f', 'mp4', tmp]
@@ -142,12 +168,13 @@ def render(scenes, out, voice=None):
     p.stdin.close(); p.wait()
     if p.returncode: raise SystemExit('ffmpeg failed')
     os.replace(tmp, out)
+    if vw and os.path.exists(vw): os.remove(vw)
     subprocess.run(['ffmpeg', '-y', '-loglevel', 'error', '-ss', '3.5', '-i', out, '-frames:v', '1', '-q:v', '4', out[:-4] + '.jpg'])
     return total
 
 if __name__ == '__main__':
     ap = argparse.ArgumentParser(); ap.add_argument('kind', choices=['weather', 'gist'])
-    ap.add_argument('--date'); ap.add_argument('--data'); ap.add_argument('--spec'); ap.add_argument('--voice'); ap.add_argument('--out', required=True)
+    ap.add_argument('--date'); ap.add_argument('--data'); ap.add_argument('--spec'); ap.add_argument('--voice'); ap.add_argument('--voicedir'); ap.add_argument('--out', required=True)
     a = ap.parse_args(); BG = background()
     if a.kind == 'weather':
         if a.data: data = json.load(open(a.data))
@@ -166,4 +193,4 @@ if __name__ == '__main__':
         scenes = [(3.5, lambda t: title_card(big, spec.get('date', ''), t, tag))]
         for i, c in enumerate(cards): scenes.append((c.get('secs', 8), (lambda c, i: lambda t: gist_scene(c, i, len(cards), t, hdr, sub))(c, i)))
         scenes.append((3, lambda t: title_card('SWITCH TO YOUR PLAYMODE', spec.get('outro', 'Daily on PlayMode 24'), t, tag)))
-    print('seconds', render(scenes, a.out, a.voice))
+    print('seconds', render(scenes, a.out, a.voice, a.voicedir))
