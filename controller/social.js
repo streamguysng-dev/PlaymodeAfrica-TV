@@ -3,7 +3,7 @@
 (function (root) {
   'use strict';
   const E = root.PlayoutEngine;
-  const PRIORITY = { News: 0, Weather: 0, Sports: 0, Movies: 1, Talk: 1, Faith: 1, Culture: 2, Music: 3, Promo: 9, Ad: 9 };
+  const PRIORITY = { Live: 0, News: 0, Weather: 0, Sports: 0, Movies: 1, Talk: 1, Faith: 1, Culture: 2, Comedy: 3, Music: 3, Promo: 9, Ad: 9 };
   const VIDEO_ONLY = ['tiktok', 'youtube'];
 
   function minutesOfDay(ms) { const s = E.lagosTime(ms); const [h, m] = s.split(':').map(Number); return h * 60 + m; }

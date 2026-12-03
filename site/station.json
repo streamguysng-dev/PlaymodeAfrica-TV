@@ -4870,21 +4870,21 @@
     "accounts": [
       {
         "id": "facebook",
-        "name": "Facebook Page",
-        "handle": "",
+        "name": "Facebook: PlayMode Africa",
+        "handle": "417390175104899",
         "on": true
       },
       {
         "id": "instagram",
         "name": "Instagram",
         "handle": "",
-        "on": true
+        "on": false
       },
       {
         "id": "tiktok",
         "name": "TikTok",
         "handle": "",
-        "on": true
+        "on": false
       },
       {
         "id": "x",
@@ -4918,8 +4918,11 @@
       "default": "▶ Now playing on PlayMode 24: {title}\nWatch the full video now: {link}\n{hashtags}",
       "Music": "▶ Now playing on PlayMode 24: {title}{artistline}\nTap to watch the full video: {link}\n{hashtags}",
       "News": "PlayMode News at {time}: {title}\nWatch the full bulletin: {link}\n{hashtags}",
-      "Weather": "Your PlayMode weather at {time}: {title}\nFull forecast: {link}\n{hashtags}",
-      "Sports": "PlayMode Sports: {title}\nWatch now: {link}\n{hashtags}"
+      "Weather": "🌦 PlayMode Weather at {time}: today and tomorrow across Nigeria\nFull forecast 👉 {link}\n{hashtags}",
+      "Sports": "PlayMode Sports: {title}\nWatch now: {link}\n{hashtags}",
+      "Comedy": "😂 On now on PlayMode 24: {title}{artistline}\nWatch free, live and on demand 👉 {link}\n{hashtags}",
+      "Faith": "🙌 Now on PlayMode Gospel: {title}{artistline}\nWorship with us live 👉 {link}\n{hashtags} #PlayModeGospel",
+      "Live": "🔴 LIVE on PlayMode 24: {title}\nWatch free now 👉 {link}\n{hashtags}"
     },
     "hashtags": "#PlayModeTV #SwitchToYourPlayMode",
     "caps": {
@@ -4931,7 +4934,33 @@
       "to": "06:00"
     },
     "teaserSeconds": 15,
-    "log": []
+    "log": [
+      {
+        "mediaId": "yt-vSj0AjFEGWg",
+        "at": "2026-12-03T13:31:00+01:00",
+        "platform": "facebook",
+        "page": "417390175104899",
+        "postId": "417390175104899_1458011783126912",
+        "status": "posted",
+        "note": "approved test post"
+      }
+    ],
+    "facebookPages": {
+      "main": {
+        "id": "417390175104899",
+        "name": "PlayMode Africa"
+      },
+      "gospel": {
+        "id": "905776926115007",
+        "name": "My Gospel Channel",
+        "sections": [
+          "gospel"
+        ],
+        "categories": [
+          "Faith"
+        ]
+      }
+    }
   },
   "shows": [
     {
