@@ -182,7 +182,7 @@ const Store = {
   isDirty(){ return !this.published || JSON.stringify(stripMeta(this.s)) !== JSON.stringify(stripMeta(this.published)); },
   discard(){ try { localStorage.removeItem(this.key); } catch (e) {} this.s = structuredClone(this.published || EMPTY); render(); tick(); }
 };
-function stripMeta(x){ const c = structuredClone(x || {}); delete c.updated; delete c.updatedBy; delete c.log; return c; }
+function stripMeta(x){ const c = structuredClone(x || {}); delete c.updated; delete c.updatedBy; delete c.log; delete c.publishedAt; delete c.publishedBy; return c; }
 const EMPTY = {version:1, settings:{channelName:'PlayMode 24', siteUrl:'https://playmodeafrica-tv.streamguysng.workers.dev', timezone:'Africa/Lagos', pollSeconds:60, youtube:{channelId:'', mode:'uploads', liveVideoId:''}, autoAir:['Weather','Promo']}, library:[], playlists:[], schedule:[], interrupts:[], ads:[], ticker:[], requests:[], log:[]};
 const S = () => Store.s;
 const lib = id => S().library.find(m => m.id === id);
@@ -576,6 +576,34 @@ Binds.claude = () => {
 };
 
 /* ================= PUBLISH ================= */
+/* Publishing: commits site/station.json to GitHub; Cloudflare deploys it in about a minute. */
+function gh(){ let c = {}; try { c = JSON.parse(localStorage.getItem('pm-gh') || '{}'); } catch (e) {} return Object.assign({token: '', repo: 'streamguysng-dev/PlaymodeAfrica-TV', branch: 'main', path: 'site/station.json'}, c); }
+const b64 = str => { const bytes = new TextEncoder().encode(str); let bin = ''; for (let i = 0; i < bytes.length; i += 0x8000) bin += String.fromCharCode.apply(null, bytes.subarray(i, i + 0x8000)); return btoa(bin); };
+async function publishLive(){
+  const c = gh(); if (!c.token) throw new Error('connect publishing first');
+  const api = `https://api.github.com/repos/${c.repo}/contents/${c.path}`, hdr = {Authorization: 'Bearer ' + c.token, Accept: 'application/vnd.github+json'};
+  const cur = await fetch(api + '?ref=' + c.branch, {headers: hdr, cache: 'no-store'});
+  if (cur.status === 401) throw new Error('GitHub refused the token (expired or wrong). Paste a new one.');
+  if (cur.status === 404) throw new Error('GitHub can’t see the repository with this token. Check it has access to PlaymodeAfrica-TV.');
+  if (!cur.ok) throw new Error('GitHub answered ' + cur.status);
+  const sha = (await cur.json()).sha;
+  S().log = S().log || []; S().log.unshift({t: nowISO(), who: user().name, action: 'Published to the live site'});
+  S().publishedAt = nowISO(); S().publishedBy = user().name;
+  const body = JSON.stringify(S(), null, 2) + '\n';
+  const put = await fetch(api, {method: 'PUT', headers: hdr, body: JSON.stringify({message: `Publish station (${user().name})`, content: b64(body), sha, branch: c.branch})});
+  if (put.status === 409) throw new Error('someone else published a moment ago. Reload, check, and publish again.');
+  if (put.status === 403) throw new Error('the token can’t write. Give it Contents: Read and write.');
+  if (!put.ok) throw new Error('GitHub answered ' + put.status);
+  Store.published = structuredClone(S()); Store.save('Published to the live site');
+}
+async function waitLive(say){
+  const want = S().publishedAt, site = (S().settings.siteUrl || '').replace(/\/$/, '');
+  for (let i = 0; i < 30; i++) { await new Promise(r => setTimeout(r, 6000));
+    try { const j = await (await fetch(site + '/station.json?t=' + Date.now(), {cache: 'no-store'})).json(); if (j.publishedAt === want) { say('Live now on the website.'); toast('Live on the website'); return; } } catch (e) {}
+    say(`Building… (${(i + 1) * 6}s)`); }
+  say('Sent to GitHub. The website should show it shortly; check the Cloudflare build if not.');
+}
+
 function validate(){
   const w = [], st = S();
   st.library.filter(m => !m.dur).forEach(m => w.push(`"${m.title}" has no length.`));
@@ -586,19 +614,35 @@ function validate(){
   return w;
 }
 Views.publish = () => { const w = validate(), dirty = Store.isDirty();
-  return `<h1 class="on-air">Publish</h1><p class="sub">Send the draft to playmodeafrica.tv. Loaded from: ${esc(Store.source || 'built-in defaults')}.</p>
+  return `<h1 class="on-air">Publish</h1><p class="sub">Send the draft to the live PlayMode website. Loaded from: ${esc(Store.source || 'built-in defaults')}.</p>
   <div class="cols"><div class="stack"><div class="panel"><h2 class="on-air">${dirty ? 'Ready to publish' : 'Everything is published'}</h2>
     ${w.length ? `<div class="notice">${w.map(esc).join('<br>')}</div>` : '<p class="muted">No problems found.</p>'}
     <p>Library: <b>${S().library.length}</b> · Playlists: <b>${S().playlists.length}</b> · Schedule blocks: <b>${S().schedule.length}</b> · Ads: <b>${S().ads.length}</b> · Open briefs: <b>${(S().requests || []).filter(r => r.status === 'open').length}</b></p>
-    <div class="row"><button class="btn org" id="dl">Download station.json</button><button class="btn" id="cp">Copy station.json</button></div>
-    <h3>How publishing works today (free Netlify)</h3>
-    <ol class="muted" style="padding-left:20px;margin:0"><li>Download station.json (or copy it).</li><li>Replace the station.json file in your site folder. Put any new videos in <b>media</b> and banners in <b>ads</b>.</li><li>Drag the whole site folder onto your site's Deploys page in Netlify. Viewers pick up the change within a minute.</li></ol>
-    <p class="muted small">Once the station has a backend, this page becomes a single Publish button that goes live instantly.</p></div>
+    <div class="row"><button class="btn org" id="goLive" ${gh().token ? '' : 'disabled'}>Publish to the live site</button><span class="muted small" id="pubStat">${gh().token ? 'Goes live about a minute after you press it.' : 'Connect publishing below first (one time on this computer).'}</span></div>
+    <details style="margin-top:14px"${gh().token ? '' : ' open'}><summary style="cursor:pointer;font-weight:700">${gh().token ? 'Publishing is connected on this computer' : 'Connect publishing (one time on this computer)'}</summary>
+      <ol class="muted small" style="padding-left:20px">
+        <li>On GitHub: your photo → <b>Settings</b> → <b>Developer settings</b> → <b>Personal access tokens</b> → <b>Fine-grained tokens</b> → <b>Generate new token</b>.</li>
+        <li>Name it <i>PlayMode controller</i>. Repository access: <b>Only select repositories</b> → <b>PlaymodeAfrica-TV</b>.</li>
+        <li>Permissions → Repository permissions → <b>Contents: Read and write</b>. Generate, copy the token and paste it here.</li></ol>
+      <label for="ghTok">GitHub token</label><input id="ghTok" type="password" autocomplete="off" placeholder="${gh().token ? 'Saved. Paste a new one to replace it.' : 'github_pat_…'}">
+      <label for="ghRepo">Repository</label><input id="ghRepo" type="text" value="${esc(gh().repo)}">
+      <div class="row" style="margin-top:10px"><button class="btn" id="ghSave">Save on this computer</button>${gh().token ? '<button class="btn ghost" id="ghForget">Remove token</button>' : ''}</div>
+      <p class="muted small">The token stays in this browser only. It can change files in the PlaymodeAfrica-TV repository and nothing else.</p></details>
+    <h3>Other ways to publish</h3>
+    <div class="row"><button class="btn" id="dl">Download station.json</button><button class="btn" id="cp">Copy station.json</button></div>
+    <p class="muted small">Or upload the downloaded file to <b>site/station.json</b> in the GitHub repository. Cloudflare puts it live within a minute.</p></div>
     <div class="panel"><h2 class="on-air">Preview</h2><pre class="json" id="js"></pre></div></div>
   <div class="stack"><div class="panel"><h2 class="on-air">Import</h2><label for="imp">Paste a station.json</label><textarea id="imp"></textarea><div class="row" style="margin-top:10px"><button class="btn" id="impGo">Load as draft</button><label class="btn ghost" style="display:inline-flex;align-items:center">Choose file<input type="file" id="impFile" accept=".json,application/json" hidden></label></div></div>
     <div class="panel"><h2 class="on-air">Discard draft</h2><p class="muted small" style="margin-top:0">Throws away unpublished changes in this browser and reloads the published station.</p><button class="btn ghost" id="disc">Discard draft</button></div></div></div>`; };
 Binds.publish = () => {
-  const out = () => JSON.stringify(S(), null, 2); $('#js').textContent = out().slice(0, 4000) + (out().length > 4000 ? '\n…' : '');
+  const out = () => JSON.stringify(S(), null, 2);
+  $('#ghSave').addEventListener('click', () => { const c = gh(); const t = $('#ghTok').value.trim(); if (t) c.token = t; c.repo = $('#ghRepo').value.trim() || c.repo; try { localStorage.setItem('pm-gh', JSON.stringify(c)); } catch (e) {} toast(c.token ? 'Publishing connected' : 'Paste a token first'); render(); });
+  if ($('#ghForget')) $('#ghForget').addEventListener('click', () => { try { localStorage.removeItem('pm-gh'); } catch (e) {} toast('Token removed from this computer'); render(); });
+  $('#goLive').addEventListener('click', async () => { const say = t => { const el = $('#pubStat'); if (el) el.textContent = t; }, btn = on => { const b = $('#goLive'); if (b) b.disabled = !on; };
+    btn(false); say('Publishing…');
+    try { await publishLive(); btn(false); say('Sent. Waiting for the live site to update…'); toast('Published'); await waitLive(say); }
+    catch (err) { say('Not published: ' + err.message); toast('Publish failed'); }
+    finally { btn(true); } }); $('#js').textContent = out().slice(0, 4000) + (out().length > 4000 ? '\n…' : '');
   $('#dl').addEventListener('click', () => { try { const a = document.createElement('a'); a.href = URL.createObjectURL(new Blob([out()], {type: 'application/json'})); a.download = 'station.json'; document.body.appendChild(a); a.click(); a.remove(); S().log.unshift({t: nowISO(), who: user().name, action: 'Downloaded station.json for publishing'}); toast('Downloaded. Replace the file in your site folder and redeploy.'); } catch (e) { toast('Download blocked here. Use Copy instead.'); } });
   $('#cp').addEventListener('click', async () => { try { await navigator.clipboard.writeText(out()); toast('Copied'); } catch (e) { const t = $('#imp'); t.value = out(); t.select(); toast('Copy blocked. The JSON is in the Import box; copy it from there.'); } });
   const load = txt => { try { const j = JSON.parse(txt); if (!j.library || !j.schedule) throw 0; Store.s = j; Store.save('Imported a station.json'); toast('Loaded as draft'); } catch (e) { toast('That isn’t a valid station.json'); } };
@@ -610,7 +654,7 @@ Binds.publish = () => {
 /* ================= ACTIVITY & TEAM ================= */
 Views.activity = () => `<h1 class="on-air">Activity</h1><p class="sub">Every change, by whom and when.</p><div class="panel"><div class="scroll"><table class="tbl"><thead><tr><th>When</th><th>Who</th><th>What</th></tr></thead><tbody>${(S().log || []).slice(0, 300).map(l => `<tr><td class="num">${fmt(l.t, true)}</td><td>${esc(l.who)}</td><td>${esc(l.action)}</td></tr>`).join('') || '<tr><td colspan="3"><div class="empty">No activity yet.</div></td></tr>'}</tbody></table></div></div>`;
 Views.team = () => `<h1 class="on-air">Team</h1><p class="sub">Who works the station. Names here label the activity log.</p>
-  <div class="notice red">In this free static version anyone who opens the controller's address can use it, and nobody can change the live station without publishing station.json through your Netlify account. Real logins arrive with the backend. Until then, keep the controller's address private.</div>
+  <div class="notice red">Only people on the Cloudflare Access list can open the controller. Publishing also needs a GitHub token saved on that person's computer (Publish page).</div>
   <div class="cols even"><div class="panel"><h2 class="on-air">People</h2><div class="list">${team.map((t, i) => `<div class="li" style="grid-template-columns:minmax(0,1fr) auto"><div><div class="ttl">${esc(t.name)}</div><div class="meta">${esc(t.role)}</div></div>${i > 0 ? `<button class="btn sm ghost" data-tdel="${i}">Remove</button>` : ''}</div>`).join('')}</div></div>
   <div class="panel"><h2 class="on-air">Add someone</h2><div class="grid2"><div><label for="tn">Name</label><input id="tn" type="text"></div><div><label for="tr">Role</label><select id="tr">${ROLES.map(r => `<option>${r}</option>`).join('')}</select></div></div><button class="btn red" id="tGo" style="margin-top:10px">Add</button></div></div>`;
 Binds.team = () => {
