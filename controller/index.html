@@ -164,7 +164,7 @@ const Store = {
     let draft = null;
     try { draft = JSON.parse(localStorage.getItem(this.key) || 'null'); } catch (e) {}
     const tries = [];
-    const site = draft?.settings?.siteUrl || 'https://playmodeafrica.netlify.app';
+    const site = draft?.settings?.siteUrl || 'https://playmodeafrica-tv.streamguysng.workers.dev';
     if (!location.hostname.endsWith(new URL(site).hostname)) tries.push([site.replace(/\/$/, '') + '/station.json', 'Published site']);
     tries.push(['station.json', 'Controller copy']);
     for (const [u, name] of tries) {
@@ -183,7 +183,7 @@ const Store = {
   discard(){ try { localStorage.removeItem(this.key); } catch (e) {} this.s = structuredClone(this.published || EMPTY); render(); tick(); }
 };
 function stripMeta(x){ const c = structuredClone(x || {}); delete c.updated; delete c.updatedBy; delete c.log; return c; }
-const EMPTY = {version:1, settings:{channelName:'PlayMode 24', siteUrl:'https://playmodeafrica.netlify.app', timezone:'Africa/Lagos', pollSeconds:60, youtube:{channelId:'', mode:'uploads', liveVideoId:''}, autoAir:['Weather','Promo']}, library:[], playlists:[], schedule:[], interrupts:[], ads:[], ticker:[], requests:[], log:[]};
+const EMPTY = {version:1, settings:{channelName:'PlayMode 24', siteUrl:'https://playmodeafrica-tv.streamguysng.workers.dev', timezone:'Africa/Lagos', pollSeconds:60, youtube:{channelId:'', mode:'uploads', liveVideoId:''}, autoAir:['Weather','Promo']}, library:[], playlists:[], schedule:[], interrupts:[], ads:[], ticker:[], requests:[], log:[]};
 const S = () => Store.s;
 const lib = id => S().library.find(m => m.id === id);
 const pl = id => S().playlists.find(p => p.id === id);
