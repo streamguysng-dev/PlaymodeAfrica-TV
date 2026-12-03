@@ -94,7 +94,7 @@ def build(start, days, from_hour):
         if k <= 1: parts.append(f); continue
         L = f['dur'] / k
         for i in range(k):
-            parts.append(dict(f, id=f"{f['id']}-p{i + 1}", title=f"{f['title']} (Part {i + 1} of {k})", dur=round(L), clipStart=round(i * L), social='off' if i else f['social']))
+            parts.append(dict(f, section='parts', id=f"{f['id']}-p{i + 1}", title=f"{f['title']} (Part {i + 1} of {k})", dur=round(L), clipStart=round(i * L), social='off' if i else f['social']))
     seen = {m['id'] for m in lib}
     for m in parts:
         if m['id'] not in seen: lib.append(m); seen.add(m['id'])
