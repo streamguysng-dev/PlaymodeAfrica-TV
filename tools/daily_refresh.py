@@ -1,0 +1,65 @@
+#!/usr/bin/env python3
+"""PlayMode daily refresh (runs every morning before 6am WAT).
+usage: daily_refresh.py --brief tools/daily/2026-12-04.json
+The brief (written by Claude each morning) holds:
+  date, weather {city: [[code today, tomorrow], [max], [min], [rain %]]},
+  news_clips [[youtube_id, seconds, channel, title], ...],
+  headlines / gospel_gist / vibe_gist: bulletin specs (cards with kicker, title, when, body, cta, source),
+  ticker [lines]
+It renders the four bulletins, swaps in today's news clips, rebuilds the next 7 days of the
+schedule (keeping anything staff added in the controller) and updates the ticker."""
+import argparse, datetime as dt, json, os, subprocess, sys
+HERE = os.path.dirname(os.path.abspath(__file__)); ROOT = os.path.join(HERE, '..'); SITE = os.path.join(ROOT, 'site')
+sys.path.insert(0, HERE)
+
+def render(kind, out, **kw):
+    args = [sys.executable, os.path.join(HERE, 'bulletin.py'), kind, '--out', out] + [x for k, v in kw.items() for x in ('--' + k, v)]
+    r = subprocess.run(args, capture_output=True, text=True, cwd=HERE)
+    if r.returncode: raise SystemExit(f'{kind} failed: {r.stderr[-400:]}')
+    return float(r.stdout.strip().split()[-1])
+
+def main():
+    ap = argparse.ArgumentParser(); ap.add_argument('--brief', required=True); a = ap.parse_args()
+    b = json.load(open(a.brief)); day = dt.date.fromisoformat(b['date']); tag = day.strftime('%Y%m%d')
+    tmp = os.path.join(HERE, 'daily', '.tmp'); os.makedirs(tmp, exist_ok=True)
+    TZ = dt.timezone(dt.timedelta(hours=1)); now = dt.datetime.now(TZ).isoformat(timespec='seconds')
+    json.dump(b['weather'], open(os.path.join(tmp, 'wx.json'), 'w'))
+    durs = {'weather': render('weather', os.path.join(SITE, 'media', 'weather-today.mp4'), date=b['date'], data=os.path.join(tmp, 'wx.json'))}
+    for key, fname in (('headlines', 'headlines-today'), ('gospel_gist', 'gospel-gist'), ('vibe_gist', 'vibe-gist')):
+        if b.get(key):
+            sp = os.path.join(tmp, key + '.json'); json.dump(b[key], open(sp, 'w'))
+            durs[key] = render('gist', os.path.join(SITE, 'media', fname + '.mp4'), spec=sp)
+
+    ST = os.path.join(SITE, 'station.json'); st = json.load(open(ST))
+    lib = {m['id']: m for m in st['library']}
+    def own(mid, **f):
+        m = lib.get(mid, {'id': mid, 'type': 'mp4', 'source': 'claude', 'status': 'ready', 'rights': 'own', 'social': 'auto'}); m.update(f); lib[mid] = m
+    own('m-weather-today', title=f"PlayMode Weather: {day:%A %-d %B}", artist='PlayMode Weather', src=f'media/weather-today.mp4?d={tag}', thumb=f'media/weather-today.jpg?d={tag}',
+        dur=durs['weather'], category='Weather', section='news', added=now, refresh='daily')
+    if 'gospel_gist' in durs:
+        own('m-gospel-gist', title=f"PlayMode Gospel Gist: {day:%-d %B}", artist='PlayMode Gospel', src=f'media/gospel-gist.mp4?d={tag}', thumb=f'media/gospel-gist.jpg?d={tag}',
+            dur=durs['gospel_gist'], category='Faith', section='gospel', added=now, refresh='daily')
+    # daily-only items are replaced every morning
+    for mid in [k for k, m in lib.items() if m.get('daily')]: del lib[mid]
+    if 'headlines' in durs:
+        own('m-headlines-today', title=f"PlayMode Headlines: {day:%A %-d %B}", artist='PlayMode News', src=f'media/headlines-today.mp4?d={tag}', thumb=f'media/headlines-today.jpg?d={tag}',
+            dur=durs['headlines'], category='News', section='news', added=now, daily=True, social='auto')
+    if 'vibe_gist' in durs:
+        own('m-vibe-gist', title=f"The Vibe HQ Gist: {day:%-d %B}", artist='The Vibe HQ', src=f'media/vibe-gist.mp4?d={tag}', thumb=f'media/vibe-gist.jpg?d={tag}',
+            dur=durs['vibe_gist'], category='Talk', section='vibe', added=now, daily=True, social='auto')
+    exp = (day + dt.timedelta(days=2)).isoformat()
+    for vid, secs, chan, title in b.get('news_clips', []):
+        lib['yt-' + vid] = {'id': 'yt-' + vid, 'title': title, 'artist': chan, 'type': 'youtube', 'src': 'https://youtu.be/' + vid,
+            'thumb': f'https://i.ytimg.com/vi/{vid}/mqdefault.jpg', 'dur': secs, 'category': 'News', 'section': 'news', 'source': 'youtube',
+            'channel': chan, 'status': 'ready', 'added': now, 'rights': 'link', 'social': 'never', 'expires': exp, 'daily': True}
+    st['library'] = list(lib.values()); json.dump(st, open(ST, 'w'), indent=2, ensure_ascii=False)
+
+    import build_week
+    build_week.build(day, 7, 0)
+    st = json.load(open(ST))
+    if b.get('ticker'): st['ticker'] = b['ticker'] + ['Switch to your PlayMode']
+    st['log'].insert(0, {'t': now, 'who': 'Claude', 'action': f"Daily refresh {day:%-d %b}: weather, headlines, Gospel Gist, Vibe HQ Gist, {len(b.get('news_clips', []))} news clips"})
+    json.dump(st, open(ST, 'w'), indent=2, ensure_ascii=False)
+    print('done', durs)
+
+if __name__ == '__main__': main()

@@ -2,7 +2,7 @@
 """Builds PlayMode 24's week: library, playlists, shows and the day-by-day schedule.
 usage: build_week.py --start 2026-12-03 --days 7 [--from-hour 12]
 Writes site/station.json (keeps settings, ads, social, relay, requests and log)."""
-import argparse, datetime as dt, json, os, sys
+import argparse, datetime as dt, json, os, re, sys
 sys.path.insert(0, os.path.dirname(__file__))
 import content_week1 as C
 
@@ -21,7 +21,12 @@ def yt(v, cat, section, extra=None):
 
 def build(start, days, from_hour):
     st = json.load(open(ST))
-    own = {m['id']: m for m in st['library'] if m.get('type') == 'mp4'}
+    keep_lib = [m for m in st['library'] if not m.get('gen') and m.get('type') != 'mp4' and not m['id'].startswith(('yt-', 'live-'))]
+    GEN_PL = re.compile(r'^p-((gospel|hits|comedy|vibe|news|nsppd-live|exp21|exp-classic|mix|rotation|music)|[a-z-]+-\d{4})$')
+    keep_pl = [p for p in st.get('playlists', []) if not p.get('gen') and not GEN_PL.match(p['id'])]
+    keep_sched = [b for b in st.get('schedule', []) if not b.get('gen') and not re.match(r'^b-\d{4}-\d{4}-', b['id']) and b['id'] not in ('b-mix', 'b-rotation')]
+    daily = [m for m in st['library'] if m.get('daily')]
+    own = {m['id']: m for m in st['library'] if m.get('type') == 'mp4' and not m.get('daily')}
     for m in own.values(): m.setdefault('section', 'shows')
     own['m-weather-today'] = {'id': 'm-weather-today', 'title': 'PlayMode Weather: Nigeria today and tomorrow', 'artist': 'PlayMode Weather', 'type': 'mp4',
         'src': 'media/weather-today.mp4', 'thumb': 'media/weather-today.jpg', 'dur': 27.5, 'category': 'Weather', 'section': 'news',
@@ -30,11 +35,15 @@ def build(start, days, from_hour):
         'src': 'media/gospel-gist.mp4', 'thumb': 'media/gospel-gist.jpg', 'dur': 46.5, 'category': 'Faith', 'section': 'gospel',
         'source': 'claude', 'status': 'ready', 'added': NOW, 'rights': 'own', 'social': 'auto', 'refresh': 'daily'}
 
+    prev = {m['id']: m for m in st['library']}
+    for k in ('m-weather-today', 'm-gospel-gist'):
+        if k in prev:
+            for f in ('dur', 'src', 'thumb', 'title', 'added'): own[k][f] = prev[k].get(f, own[k][f])
     lib = list(own.values())
     gospel = [yt(v, 'Faith', 'gospel') for v in C.GOSPEL]
     afro = [yt(v, 'Music', 'music') for v in C.AFRO]
     comedy = [yt(v, 'Comedy', 'vibe') for v in C.COMEDY]
-    news = [yt(v, 'News', 'news', {'social': 'never', 'expires': (start + dt.timedelta(days=2)).isoformat()}) for v in C.NEWS]
+    news = [] if any(m.get('section') == 'news' and m['type'] == 'youtube' for m in daily) else [yt(v, 'News', 'news', {'social': 'never', 'expires': (start + dt.timedelta(days=2)).isoformat()}) for v in C.NEWS]
     sermons = [yt(v, 'Faith', 'gospel', {'social': 'never'}) for v in C.SERMONS]
     nsppd_r = [yt(v, 'Faith', 'gospel', {'social': 'never'}) for v in C.NSPPD_REPLAY]
     hc = [yt(v, 'Faith', 'gospel', {'social': 'never'}) for v in C.HALLELUJAH]
@@ -48,16 +57,21 @@ def build(start, days, from_hour):
     vid, t = C.LIVE['experience21']
     exp21 = {'id': 'live-experience21', 'title': t, 'artist': 'The Experience', 'type': 'youtube', 'live': True,
         'src': 'https://youtu.be/' + vid, 'thumb': f'https://i.ytimg.com/vi/{vid}/mqdefault.jpg', 'dur': 43200, 'category': 'Live',
-        'section': 'live', 'source': 'youtube', 'status': 'ready', 'added': NOW, 'rights': 'link', 'social': 'always', 'airs': 'Fri 4 Dec, 6pm till dawn'}
+        'section': 'live', 'source': 'youtube', 'status': 'ready', 'added': NOW, 'rights': 'link', 'social': 'always', 'airs': 'Fri 4 Dec, 6pm till dawn', 'expires': '2026-12-05T08:00:00+01:00'}
     lib += [nsppd_live, exp21]
 
     P = {}
-    def pl(pid, name, items): P[pid] = {'id': pid, 'name': name, 'items': [m['id'] for m in items]}; return pid
+    def pl(pid, name, items): P[pid] = {'id': pid, 'name': name, 'items': [m['id'] for m in items], 'gen': True}; return pid
     pl('p-gospel', 'PlayMode Gospel: songs back to back', [own['m-gospel-gist']] + gospel)
     pl('p-hits', 'PlayMode Hits: Afrobeats', [own['m-bumper-v1']] + afro)
     pl('p-comedy', 'The Vibe HQ: Laugh Break', comedy)
-    pl('p-vibe', 'The Vibe HQ: music and comedy', [x for pair in zip(afro, comedy + comedy) for x in pair])
-    pl('p-news', 'PlayMode News', [own['m-weather-today'], own['m-gospel-gist']] + news)
+    vg = [m for m in daily if m['id'] == 'm-vibe-gist']
+    pl('p-vibe', 'The Vibe HQ: music and comedy', vg + [x for pair in zip(afro, comedy + comedy) for x in pair])
+    daily_ids = {m['id']: m for m in daily}
+    lead = [daily_ids[i] for i in ('m-headlines-today', 'm-vibe-gist') if i in daily_ids]
+    fresh = [m for m in daily if m.get('section') == 'news' and m['type'] == 'youtube']
+    pl('p-news', 'PlayMode News', [own['m-weather-today']] + lead[:1] + [own['m-gospel-gist']] + (fresh or news))
+    if 'm-vibe-gist' in daily_ids: lib_vibe_gist = daily_ids['m-vibe-gist']
     pl('p-nsppd-live', 'NSPPD Live', [nsppd_live])
     pl('p-exp21', 'The Experience 21 Live', [exp21])
     pl('p-exp-classic', 'The Experience Classics', exp[::-1])
@@ -94,7 +108,7 @@ def build(start, days, from_hour):
         s, e = at(d, a), at(d, b)
         if e <= start_dt: return
         blocks.append({'id': f'b-{d:%m%d}-{a.replace(":", "")}-{show}', 'showId': show, 'playlistId': pid, 'start': s.isoformat(), 'end': e.isoformat(),
-                       'order': order, 'loop': True, 'seed': seed or int(f'{d:%m%d}{a.replace(":", "")}'), 'note': shows[show][0]})
+                       'order': order, 'loop': True, 'seed': seed or int(f'{d:%m%d}{a.replace(":", "")}'), 'note': shows[show][0], 'gen': True})
     start_dt = dt.datetime(start.year, start.month, start.day, from_hour, tzinfo=TZ)
     for k in range(days):
         d = start + dt.timedelta(days=k); dow = d.weekday()  # Mon=0
@@ -135,10 +149,12 @@ def build(start, days, from_hour):
         add(d, '21:00', '23:00', 'zero-conditions', one('zero-conditions', pods), 'listed')
         add(d, '23:00', '24:00', 'late-vibes', 'p-hits')
     # fallback underneath everything, so the channel never goes dark after the week
-    blocks.insert(0, {'id': 'b-mix', 'showId': 'mix', 'playlistId': 'p-mix', 'start': (start_dt - dt.timedelta(hours=12)).isoformat(), 'end': None, 'order': 'shuffle', 'loop': True, 'seed': 777, 'note': 'Fallback when nothing else is scheduled'})
+    blocks.insert(0, {'id': 'b-mix', 'showId': 'mix', 'playlistId': 'p-mix', 'start': (start_dt - dt.timedelta(hours=12)).isoformat(), 'end': None, 'order': 'shuffle', 'loop': True, 'seed': 777, 'note': 'Fallback when nothing else is scheduled', 'gen': True})
     blocks.sort(key=lambda b: (b['start'] if b['id'] != 'b-mix' else ''))
 
-    st['library'] = lib; st['playlists'] = list(P.values()); st['schedule'] = blocks; st['shows'] = SH; st['interrupts'] = []
+    for m in lib: m['gen'] = True
+    st['library'] = lib + daily + keep_lib; st['playlists'] = list(P.values()) + keep_pl; st['schedule'] = blocks + keep_sched; st['shows'] = SH
+    st.setdefault('interrupts', [])
     s = st['settings']; s['youtube'] = {'channelId': 'UCbsUC9yk1uepbRvpggknkog', 'mode': 'uploads', 'liveVideoId': ''}
     for cat in ('Faith', 'Comedy', 'Live', 'Weather'):
         if cat not in s['autoAir']: s['autoAir'].append(cat)

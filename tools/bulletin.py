@@ -97,9 +97,9 @@ def title_card(big, small, t, tag='PLAYMODE 24'):
     return im
 
 # ---------- gist ----------
-def gist_scene(card, idx, total, t):
+def gist_scene(card, idx, total, t, title='PLAYMODE GOSPEL GIST', sub='Church news, events and gist from across Nigeria'):
     im = BG.copy(); d = ImageDraw.Draw(im)
-    header(d, im, 'PLAYMODE GOSPEL GIST', 'Church news, events and gist from across Nigeria')
+    header(d, im, title, sub)
     a = ease(t / 0.5)
     x = 70 + int((1 - a) * 60); y = 150
     d.rounded_rectangle([x, y, x + 140, y + 36], 18, fill=ORG if card.get('when') else RED)
@@ -161,7 +161,9 @@ if __name__ == '__main__':
                   (3, lambda t: title_card('SWITCH TO YOUR PLAYMODE', 'Weather every news hour on PlayMode 24', t))]
     else:
         spec = json.load(open(a.spec)); cards = spec['cards']
-        scenes = [(3.5, lambda t: title_card('GOSPEL GIST', spec.get('date', ''), t, 'PLAYMODE GOSPEL'))]
-        for i, c in enumerate(cards): scenes.append((c.get('secs', 8), (lambda c, i: lambda t: gist_scene(c, i, len(cards), t))(c, i)))
-        scenes.append((3, lambda t: title_card('SWITCH TO YOUR PLAYMODE', 'PlayMode Gospel, daily on PlayMode 24', t, 'PLAYMODE GOSPEL')))
+        big, tag = spec.get('big', 'GOSPEL GIST'), spec.get('tag', 'PLAYMODE GOSPEL')
+        hdr, sub = spec.get('header', 'PLAYMODE GOSPEL GIST'), spec.get('sub', 'Church news, events and gist from across Nigeria')
+        scenes = [(3.5, lambda t: title_card(big, spec.get('date', ''), t, tag))]
+        for i, c in enumerate(cards): scenes.append((c.get('secs', 8), (lambda c, i: lambda t: gist_scene(c, i, len(cards), t, hdr, sub))(c, i)))
+        scenes.append((3, lambda t: title_card('SWITCH TO YOUR PLAYMODE', spec.get('outro', 'Daily on PlayMode 24'), t, tag)))
     print('seconds', render(scenes, a.out, a.voice))
