@@ -1,0 +1,280 @@
+{
+  "version": 1,
+  "updated": "2026-12-03T06:30:00+01:00",
+  "updatedBy": "Claude",
+  "settings": {
+    "channelName": "PlayMode 24",
+    "siteUrl": "https://playmodeafrica.netlify.app",
+    "timezone": "Africa/Lagos",
+    "pollSeconds": 60,
+    "youtube": {
+      "channelId": "",
+      "mode": "uploads",
+      "liveVideoId": ""
+    },
+    "autoAir": [
+      "Music",
+      "Culture",
+      "News",
+      "Weather",
+      "Sports",
+      "Movies",
+      "Talk",
+      "Faith",
+      "Promo",
+      "Ad"
+    ],
+    "claudePolicy": "Claude programmes air on PlayMode 24 at their scheduled time and are posted to YouTube."
+  },
+  "library": [
+    {
+      "id": "m-bumper-v1",
+      "title": "PlayMode ident: Channel Switch",
+      "type": "mp4",
+      "src": "media/bumper-v1.mp4",
+      "thumb": "media/bumper-v1.jpg",
+      "dur": 10,
+      "category": "Promo",
+      "tags": [
+        "ident",
+        "bumper"
+      ],
+      "source": "claude",
+      "status": "ready",
+      "added": "2026-11-30T06:30:00+01:00",
+      "rights": "own",
+      "social": "auto"
+    },
+    {
+      "id": "m-bumper-v2",
+      "title": "PlayMode ident: Royal Glow",
+      "type": "mp4",
+      "src": "media/bumper-v2.mp4",
+      "thumb": "media/bumper-v2.jpg",
+      "dur": 10,
+      "category": "Promo",
+      "tags": [
+        "ident",
+        "bumper"
+      ],
+      "source": "claude",
+      "status": "ready",
+      "added": "2026-11-30T06:30:00+01:00",
+      "rights": "own",
+      "social": "auto"
+    },
+    {
+      "id": "m-montage-v3",
+      "title": "PlayMode ident: Cinematic Pulse",
+      "type": "mp4",
+      "src": "media/montage-v3.mp4",
+      "thumb": "media/montage-v3.jpg",
+      "dur": 15,
+      "category": "Promo",
+      "tags": [
+        "ident",
+        "montage",
+        "ofala"
+      ],
+      "source": "claude",
+      "status": "ready",
+      "added": "2026-11-30T07:20:00+01:00",
+      "rights": "own",
+      "social": "auto"
+    },
+    {
+      "id": "m-montage-v4",
+      "title": "PlayMode ident: Royal Frames",
+      "type": "mp4",
+      "src": "media/montage-v4.mp4",
+      "thumb": "media/montage-v4.jpg",
+      "dur": 15,
+      "category": "Promo",
+      "tags": [
+        "ident",
+        "montage",
+        "ofala"
+      ],
+      "source": "claude",
+      "status": "ready",
+      "added": "2026-11-30T07:20:00+01:00",
+      "rights": "own",
+      "social": "auto"
+    },
+    {
+      "id": "m-ofala-loop",
+      "title": "Ofala Festival highlights",
+      "type": "mp4",
+      "src": "media/ofala-loop.mp4",
+      "thumb": "media/ofala-loop.jpg",
+      "dur": 45,
+      "category": "Culture",
+      "tags": [
+        "ofala",
+        "onitsha",
+        "festival"
+      ],
+      "source": "staff",
+      "status": "ready",
+      "added": "2026-11-27T18:40:00+01:00",
+      "rights": "own",
+      "social": "auto",
+      "teaser": {
+        "v": "social/m-ofala-loop-v.mp4",
+        "h": "social/m-ofala-loop-h.mp4",
+        "card": "social/m-ofala-loop-card.jpg"
+      },
+      "bakedBug": true
+    }
+  ],
+  "playlists": [
+    {
+      "id": "p-rotation",
+      "name": "PlayMode 24 rotation",
+      "items": [
+        "m-bumper-v1",
+        "m-ofala-loop",
+        "m-montage-v3",
+        "m-bumper-v2",
+        "m-ofala-loop",
+        "m-montage-v4"
+      ]
+    },
+    {
+      "id": "p-music",
+      "name": "Music video marathon",
+      "items": []
+    }
+  ],
+  "schedule": [
+    {
+      "id": "b-rotation",
+      "playlistId": "p-rotation",
+      "start": "2026-12-01T00:00:00+01:00",
+      "end": null,
+      "order": "listed",
+      "loop": true,
+      "note": "Default rotation until something else is scheduled"
+    }
+  ],
+  "interrupts": [],
+  "ads": [
+    {
+      "id": "a-house-lb",
+      "name": "House ad: advertise with us",
+      "img": "ads/house-leaderboard.jpg",
+      "link": "#advertise",
+      "placement": "leaderboard",
+      "start": "2026-12-01T00:00:00+01:00",
+      "end": null,
+      "active": true
+    },
+    {
+      "id": "a-house-sb",
+      "name": "House ad: talk to sales",
+      "img": "ads/house-sidebar.jpg",
+      "link": "#advertise",
+      "placement": "sidebar",
+      "start": "2026-12-01T00:00:00+01:00",
+      "end": null,
+      "active": true
+    }
+  ],
+  "ticker": [
+    "PlayMode 24 is on air: non-stop culture, music and specials",
+    "Ofala: The King Comes Out, tonight at 19:00 on PlayMode",
+    "Highlife Hour returns weekdays at 14:00",
+    "Nollywood Premiere every Friday night",
+    "Switch to your PlayMode: live on the web now"
+  ],
+  "requests": [],
+  "log": [
+    {
+      "t": "2026-12-03T06:40:00+01:00",
+      "who": "Claude",
+      "action": "Turned on social auto-posting rules (Facebook, Instagram, TikTok)"
+    },
+    {
+      "t": "2026-12-03T06:25:00+01:00",
+      "who": "Claude",
+      "action": "Claude programmes now air automatically on PlayMode 24 and post to YouTube; added YouTube relay"
+    },
+    {
+      "t": "2026-12-03T06:30:00+01:00",
+      "who": "Claude",
+      "action": "Set up the station with the default rotation and house ads"
+    }
+  ],
+  "relay": {
+    "windows": [],
+    "state": {
+      "on": false
+    }
+  },
+  "social": {
+    "enabled": true,
+    "accounts": [
+      {
+        "id": "facebook",
+        "name": "Facebook Page",
+        "handle": "",
+        "on": true
+      },
+      {
+        "id": "instagram",
+        "name": "Instagram",
+        "handle": "",
+        "on": true
+      },
+      {
+        "id": "tiktok",
+        "name": "TikTok",
+        "handle": "",
+        "on": true
+      },
+      {
+        "id": "x",
+        "name": "X (Twitter)",
+        "handle": "",
+        "on": false
+      },
+      {
+        "id": "youtube",
+        "name": "YouTube Shorts",
+        "handle": "",
+        "on": false
+      }
+    ],
+    "rules": {
+      "Music": "first",
+      "Culture": "first",
+      "News": "every",
+      "Weather": "every",
+      "Sports": "every",
+      "Movies": "first",
+      "Talk": "every",
+      "Faith": "every",
+      "Promo": "off",
+      "Ad": "off"
+    },
+    "musicRoundup": "hourly",
+    "templates": {
+      "default": "▶ Now playing on PlayMode 24: {title}\nWatch the full video now: {link}\n{hashtags}",
+      "Music": "▶ Now playing on PlayMode 24: {title}{artistline}\nTap to watch the full video: {link}\n{hashtags}",
+      "News": "PlayMode News at {time}: {title}\nWatch the full bulletin: {link}\n{hashtags}",
+      "Weather": "Your PlayMode weather at {time}: {title}\nFull forecast: {link}\n{hashtags}",
+      "Sports": "PlayMode Sports: {title}\nWatch now: {link}\n{hashtags}"
+    },
+    "hashtags": "#PlayModeTV #SwitchToYourPlayMode",
+    "caps": {
+      "perPlatformPerDay": 12,
+      "minGapMinutes": 30
+    },
+    "quiet": {
+      "from": "00:30",
+      "to": "06:00"
+    },
+    "teaserSeconds": 15,
+    "log": []
+  }
+}

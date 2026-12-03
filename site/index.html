@@ -1,0 +1,639 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>PlayMode TV Africa</title>
+<meta name="description" content="PlayMode TV Africa: live television, culture, music, movies and news from the heart of Africa. Switch to your PlayMode.">
+<link rel="icon" href="assets/logo.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Anton&family=Montserrat:wght@400;500;600;700;800&display=swap">
+<style>
+/* VOICE occasion: a pan-African broadcaster, loud and premium like a channel's own on-air look
+   IDEA the station's master control: live feed, ticker crawl, programme guide and promos on one desk
+   PICTURE the live player with lower-third and on-now/up-next rail, fed by festival footage
+   COLOUR black ground, brand red, deep crimson, ash greys, orange accent for "next" and highlights
+   TYPE Anton for on-air titles, Montserrat for everything read
+   LAYOUT laptop: player 2/3 + guide 1/3 under the ticker; phone: player, then guide, then promos */
+:root{color-scheme:dark;--bg:#0b0b0c;--panel:#151517;--panel2:#1d1d20;--line:#2a2a2f;--ink:#f4f1ee;--ash:#a3a3aa;--ash2:#6c6c74;--red:#e3141c;--crimson:#8e0b13;--orange:#ff7a1a;--max:1280px}
+*{box-sizing:border-box;min-width:0}
+html{scroll-behavior:smooth;scroll-padding-top:120px}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 Montserrat,system-ui,sans-serif;overflow-x:clip}
+img,video{max-width:100%;display:block}
+a{color:inherit;text-decoration:none}
+button{font:inherit;color:inherit;cursor:pointer}
+:focus-visible{outline:3px solid var(--orange);outline-offset:2px}
+.wrap{max-width:var(--max);margin:0 auto;padding:0 max(3vw,16px)}
+.on-air{font-family:Anton,Impact,sans-serif;font-weight:400;letter-spacing:.01em;line-height:1.05}
+/* utility bar */
+.util{background:#000;color:var(--ash);font-size:13px}
+.util .wrap{display:flex;gap:18px;align-items:center;min-height:36px;flex-wrap:wrap}
+.util .clock{color:var(--ink);font-weight:600;white-space:nowrap}
+.util nav{margin-left:auto;display:flex;gap:18px;flex-wrap:wrap}
+.util a:hover{color:var(--ink)}
+/* header */
+header.top{position:sticky;top:0;z-index:40;background:rgba(11,11,12,.94);backdrop-filter:blur(10px);border-bottom:1px solid var(--line)}
+header.top .wrap{display:flex;align-items:center;gap:22px;min-height:72px}
+.brand img{height:46px;width:auto}
+.mainnav{display:flex;gap:4px;flex-wrap:wrap}
+.mainnav a{padding:10px 12px;border-radius:6px;font-weight:600;font-size:15px;color:#dcd8d4}
+.mainnav a:hover,.mainnav a.cur{color:#fff;background:var(--panel2)}
+.mainnav a.cur{box-shadow:inset 0 -3px 0 var(--red)}
+.hdr-act{margin-left:auto;display:flex;gap:10px;align-items:center}
+.icon-btn{width:44px;height:44px;border-radius:50%;border:1px solid var(--line);background:var(--panel);display:grid;place-items:center}
+.icon-btn:hover{border-color:var(--ash2)}
+.live-btn{display:inline-flex;align-items:center;gap:10px;background:var(--red);color:#fff;font-weight:800;padding:11px 18px;border-radius:999px;border:0;white-space:nowrap}
+.live-btn:hover{background:#ff2a31}
+.dot{width:10px;height:10px;border-radius:50%;background:#fff;box-shadow:0 0 0 0 rgba(255,255,255,.7);animation:pulse 1.6s infinite}
+@keyframes pulse{70%{box-shadow:0 0 0 9px rgba(255,255,255,0)}100%{box-shadow:0 0 0 0 rgba(255,255,255,0)}}
+.menu-btn{display:none}
+/* ticker */
+.ticker{display:flex;background:var(--crimson);border-bottom:2px solid var(--red);overflow:hidden;position:sticky;top:72px;z-index:39}
+.ticker .lbl{flex:none;background:var(--red);color:#fff;font-weight:800;padding:0 18px;display:flex;align-items:center;gap:8px;font-size:14px;position:relative;z-index:1}
+.ticker .lbl::after{content:"";position:absolute;right:-14px;top:0;bottom:0;width:14px;background:linear-gradient(90deg,var(--red),transparent)}
+.ticker .track{flex:none;display:flex;white-space:nowrap;animation:crawl 70s linear infinite;padding:10px 0}
+.ticker:hover .track{animation-play-state:paused}
+.ticker .item{flex:none;padding:0 28px;font-weight:600;font-size:15px}
+.ticker .item b{color:var(--orange);margin-right:8px}
+@keyframes crawl{to{transform:translateX(-50%)}}
+/* hero */
+.hero{padding:26px 0 34px;background:radial-gradient(1200px 500px at 30% 0,rgba(142,11,19,.45),transparent 70%)}
+.hero .grid{display:grid;grid-template-columns:minmax(0,2.05fr) minmax(0,1fr);gap:22px}
+.slot{position:relative;aspect-ratio:16/9;border-radius:14px;background:#000}
+.player{position:absolute;inset:0;border-radius:14px;overflow:hidden;background:#000;box-shadow:0 20px 60px rgba(0,0,0,.6)}
+.player video{width:100%;height:100%;object-fit:cover}
+.player .badge{position:absolute;top:16px;left:16px;display:flex;gap:8px}
+.pill{display:inline-flex;align-items:center;gap:7px;font-size:13px;font-weight:800;padding:5px 11px;border-radius:5px;background:var(--red);color:#fff}
+.pill.dark{background:rgba(0,0,0,.6);font-weight:600}
+.lower3{position:absolute;left:0;right:0;bottom:0;padding:60px 22px 18px;background:linear-gradient(transparent,rgba(0,0,0,.85));display:flex;align-items:flex-end;gap:16px}
+.lower3 .bar{border-left:5px solid var(--red);padding-left:14px}
+.lower3 .now-title{font-size:clamp(20px,2.2vw,30px)}
+.lower3 .meta{color:#ddd;font-size:14px}
+.prog{height:4px;background:rgba(255,255,255,.2);border-radius:4px;margin-top:10px;width:min(360px,60vw)}
+.prog i{display:block;height:100%;background:var(--orange);border-radius:4px}
+.pctl{margin-left:auto;display:flex;gap:8px}
+.pctl button{width:44px;height:44px;border-radius:50%;background:rgba(0,0,0,.55);border:1px solid rgba(255,255,255,.25);display:grid;place-items:center}
+.player.docked{position:fixed;inset:auto 18px 18px auto;width:min(380px,calc(100vw - 36px));height:auto;aspect-ratio:16/9;z-index:60;border:2px solid var(--red)}
+.player .close{display:none;position:absolute;top:8px;right:8px;width:36px;height:36px;border-radius:50%;background:rgba(0,0,0,.7);border:0}
+.player.docked .close{display:grid;place-items:center}
+.player.docked .lower3{padding:30px 10px 8px}.player.docked .lower3 .now-title{font-size:18px}.player.docked .meta,.player.docked .prog{display:none}
+.guide{background:var(--panel);border:1px solid var(--line);border-radius:14px;display:flex;flex-direction:column;overflow:hidden}
+.guide h2{margin:0;padding:16px 18px;font-size:22px;border-bottom:1px solid var(--line);display:flex;justify-content:space-between;align-items:center}
+.guide h2 small{font:600 13px Montserrat,sans-serif;color:var(--ash)}
+.slot-row{display:grid;grid-template-columns:auto minmax(0,1fr);gap:14px;padding:13px 18px;border-bottom:1px solid var(--line);align-items:start}
+.slot-row .t{font-weight:800;font-size:15px;white-space:nowrap;color:var(--ash);padding-top:2px}
+.slot-row .n{font-weight:700}
+.slot-row .g{font-size:13px;color:var(--ash)}
+.slot-row.now{background:linear-gradient(90deg,rgba(227,20,28,.22),transparent)}
+.slot-row.now .t{color:#fff}
+.slot-row.next .t{color:var(--orange)}
+.tag{display:inline-block;font-size:11.5px;font-weight:800;padding:2px 7px;border-radius:4px;background:var(--red);color:#fff;margin-right:6px;vertical-align:2px}
+.tag.o{background:var(--orange);color:#1a0a00}
+.guide .foot{margin-top:auto;padding:14px 18px;display:flex;justify-content:space-between;align-items:center;gap:10px;flex-wrap:wrap}
+.tagline{font-size:24px;color:#fff}
+.tagline span{color:var(--red)}
+.link{color:var(--orange);font-weight:700}
+.players{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:22px}
+.phead{display:flex;align-items:baseline;gap:12px;margin-bottom:10px;flex-wrap:wrap}
+.phead h2{margin:0;font-size:28px}
+.phead .src{color:var(--ash);font-size:14px}
+.player iframe{position:absolute;inset:0;width:100%;height:100%;border:0}
+.offair,.slate{position:absolute;inset:0;display:grid;place-content:center;justify-items:center;gap:14px;text-align:center;padding:20px;background:radial-gradient(circle at 50% 40%,#3a070b,#0b0b0c 70%)}
+.offair[hidden],.slate[hidden],video[hidden],iframe[hidden]{display:none}
+.offair img,.slate img{width:min(220px,50%);height:auto}
+.offair p,.slate p{margin:0;font-weight:700;font-size:18px;max-width:34ch}
+.slate p{font:clamp(22px,3vw,36px)/1.1 Anton,sans-serif}
+.upnext{display:flex;gap:10px;overflow-x:auto;margin-top:12px;padding-bottom:4px}
+.upnext .un{flex:none;display:grid;grid-template-columns:72px minmax(0,1fr);gap:10px;align-items:center;background:var(--panel);border:1px solid var(--line);border-radius:10px;padding:8px;width:250px}
+.upnext img{width:72px;aspect-ratio:16/9;object-fit:cover;border-radius:6px}
+.upnext b{display:block;font-size:13px;color:var(--orange)}
+.upnext span{font-size:14px;font-weight:600;line-height:1.25;display:block}
+.below{display:grid;grid-template-columns:minmax(0,1fr) 300px;gap:22px;margin-top:22px}
+.adslot{display:grid;place-items:center}
+.adslot img{border-radius:8px}
+.adslot.lb{margin:6px auto 0;max-width:970px}
+.adslot.lb img{width:100%;height:auto}
+.adslot.side{align-self:start}
+.adslot small{display:block;color:var(--ash2);font-size:12px;margin-top:4px;text-align:center}
+.adslot:empty{display:none}
+@media(max-width:980px){.players{grid-template-columns:minmax(0,1fr)}.below{grid-template-columns:minmax(0,1fr)}.adslot.side{justify-self:center}}
+/* sections */
+section.band{padding:38px 0}
+.sec-h{display:flex;align-items:end;justify-content:space-between;gap:16px;margin-bottom:18px;flex-wrap:wrap}
+.sec-h h2{margin:0;font-size:clamp(28px,3.4vw,42px);display:flex;align-items:center;gap:14px}
+.sec-h h2::before{content:"";width:8px;height:1em;background:var(--red);border-radius:2px}
+.sec-h p{margin:4px 0 0;color:var(--ash)}
+.arrows{display:flex;gap:8px}
+.arrows button{width:44px;height:44px;border-radius:50%;border:1px solid var(--line);background:var(--panel)}
+.arrows button:hover{background:var(--red);border-color:var(--red)}
+.rail{display:flex;gap:16px;overflow-x:auto;scroll-snap-type:x mandatory;padding-bottom:8px;scrollbar-width:thin}
+.rail>*{scroll-snap-align:start;flex:none}
+.promo{width:min(560px,84vw);position:relative;border-radius:14px;overflow:hidden;background:var(--panel)}
+.promo img{aspect-ratio:16/9;width:100%;object-fit:cover;transition:transform .5s}
+.promo:hover img{transform:scale(1.04)}
+.promo .cap{position:absolute;inset:auto 0 0 0;padding:50px 18px 16px;background:linear-gradient(transparent,rgba(0,0,0,.9))}
+.promo .cap h3{margin:0;font-size:28px}
+.promo .cap p{margin:2px 0 0;font-size:14px;color:#ddd}
+.filters{display:flex;gap:8px;flex-wrap:wrap;margin-bottom:16px}
+.chip{border:1px solid var(--line);background:var(--panel);padding:9px 16px;border-radius:999px;font-weight:600;font-size:14px;min-height:40px}
+.chip[aria-pressed=true]{background:#fff;color:#000;border-color:#fff}
+.shows{display:grid;grid-template-columns:repeat(auto-fill,minmax(230px,1fr));gap:16px}
+.card{background:var(--panel);border:1px solid var(--line);border-radius:12px;overflow:hidden;display:flex;flex-direction:column}
+.card img{aspect-ratio:16/9;object-fit:cover;width:100%}
+.card .b{padding:12px 14px 14px}
+.card h3{margin:0 0 2px;font-size:16px}
+.card p{margin:0;font-size:13.5px;color:var(--ash)}
+.card:hover{border-color:var(--ash2)}
+/* news */
+.news{display:grid;grid-template-columns:minmax(0,1.6fr) minmax(0,1fr) minmax(0,.9fr);gap:22px}
+.lead img{aspect-ratio:16/9;object-fit:cover;width:100%;border-radius:12px}
+.lead h3{font-size:clamp(24px,2.6vw,32px);margin:14px 0 6px;line-height:1.15}
+.lead p{color:#cfcbc7;margin:0}
+.kicker{font-size:13px;font-weight:800;color:var(--red)}
+.time{font-size:13px;color:var(--ash2)}
+.stories{display:flex;flex-direction:column;gap:16px}
+.story{display:grid;grid-template-columns:120px minmax(0,1fr);gap:12px;padding-bottom:16px;border-bottom:1px solid var(--line)}
+.story img{aspect-ratio:16/10;object-fit:cover;border-radius:8px}
+.story h4{margin:2px 0;font-size:15.5px;line-height:1.3}
+.most{background:var(--panel);border-radius:12px;border:1px solid var(--line);padding:16px 18px}
+.most h3{margin:0 0 8px;font-size:22px}
+.most ol{list-style:none;margin:0;padding:0;counter-reset:m}
+.most li{counter-increment:m;display:grid;grid-template-columns:44px minmax(0,1fr);gap:8px;padding:11px 0;border-bottom:1px solid var(--line);font-weight:600;font-size:15px}
+.most li::before{content:counter(m);font:40px/1 Anton,sans-serif;color:var(--red)}
+/* music */
+.music{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.35fr);gap:26px;align-items:start}
+.chart{background:linear-gradient(160deg,var(--crimson),#2a0507 70%);border-radius:14px;padding:18px 20px}
+.chart h3{margin:0 0 6px;font-size:30px}
+.chart-row{display:grid;grid-template-columns:40px minmax(0,1fr) auto;gap:12px;align-items:center;padding:9px 0;border-bottom:1px solid rgba(255,255,255,.12)}
+.chart-row .pos{font:30px/1 Anton,sans-serif}
+.chart-row .s{font-weight:700;line-height:1.25}
+.chart-row .a{font-size:13px;color:#e7c9c2}
+.mv{font-size:13px;font-weight:800;white-space:nowrap}
+.up{color:#7dff9a}.down{color:#ff9b9b}.new{color:var(--orange)}.same{color:#ccc}
+.artists{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:12px}
+.artists img{height:auto;border-radius:12px;aspect-ratio:600/760;object-fit:cover;width:100%}
+.note{font-size:13px;color:var(--ash2);margin-top:10px}
+/* schedule */
+.days{display:flex;gap:6px;overflow-x:auto;margin-bottom:14px}
+.days button{flex:none;min-height:44px;padding:8px 16px;border-radius:8px;border:1px solid var(--line);background:var(--panel);font-weight:700}
+.days button[aria-selected=true]{background:var(--red);border-color:var(--red);color:#fff}
+.epg{border:1px solid var(--line);border-radius:12px;overflow:hidden}
+.epg-row{display:grid;grid-template-columns:110px minmax(0,1fr) auto;gap:18px;align-items:center;padding:14px 18px;border-bottom:1px solid var(--line);background:var(--panel)}
+.epg-row:nth-child(even){background:#121214}
+.epg-row .hh{font:34px/1 Anton,sans-serif;color:var(--ash);white-space:nowrap}
+.epg-row.now{background:linear-gradient(90deg,rgba(227,20,28,.25),var(--panel) 60%)}
+.epg-row.now .hh{color:#fff}
+.epg-row.past{opacity:.55}
+.epg-row h4{margin:0;font-size:17px}
+.epg-row p{margin:2px 0 0;font-size:14px;color:var(--ash)}
+.remind{min-height:40px;padding:8px 14px;border-radius:8px;border:1px solid var(--line);background:transparent;font-weight:700;font-size:14px;white-space:nowrap}
+.remind[aria-pressed=true]{background:var(--orange);border-color:var(--orange);color:#1a0a00}
+/* culture mosaic */
+.mosaic{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));grid-auto-rows:170px;gap:10px}
+.mosaic figure{margin:0;position:relative;border-radius:10px;overflow:hidden}
+.mosaic figure img{width:100%;height:100%;object-fit:cover}
+.mosaic figure.big{grid-column:span 2;grid-row:span 2}
+.mosaic figcaption{position:absolute;left:10px;bottom:8px;font-size:13px;font-weight:700;text-shadow:0 1px 6px #000}
+/* everywhere + newsletter */
+.duo{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:22px}
+.box{background:var(--panel);border:1px solid var(--line);border-radius:14px;padding:24px}
+.box h3{margin:0 0 8px;font-size:28px}
+.devices{display:flex;gap:10px;flex-wrap:wrap;margin-top:12px}
+.devices span{border:1px solid var(--line);border-radius:999px;padding:8px 14px;font-size:14px;font-weight:600}
+.nl{display:flex;gap:10px;flex-wrap:wrap;margin-top:12px}
+.nl input{flex:1 1 220px;min-height:48px;font:16px Montserrat,sans-serif;padding:10px 14px;border-radius:10px;border:1px solid var(--ash2);background:#0e0e10;color:var(--ink)}
+.nl button{min-height:48px;padding:0 20px;border-radius:10px;border:0;background:var(--red);font-weight:800}
+.msg{font-size:14px;color:var(--orange);min-height:1.4em;margin-top:8px}
+.adband{background:linear-gradient(100deg,var(--red),var(--crimson) 55%,#1a0204);margin-top:10px}
+.adband .wrap{display:grid;grid-template-columns:minmax(0,1.3fr) minmax(0,1fr);gap:24px;align-items:center;padding-top:40px;padding-bottom:40px}
+.adband h2{margin:0;font-size:clamp(30px,4vw,52px)}
+.adband p{margin:8px 0 0;color:#ffe2dc}
+.adband .stats{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px}
+.adband .stats div{background:rgba(0,0,0,.28);border-radius:12px;padding:14px}
+.adband .stats b{display:block;font:30px/1.1 Anton,sans-serif}
+.btn{display:inline-flex;align-items:center;min-height:48px;padding:0 20px;border-radius:10px;font-weight:800;background:#fff;color:#000;margin-top:16px}
+/* footer */
+footer{background:#050505;border-top:3px solid var(--red);padding:40px 0 24px;margin-top:0}
+footer .cols{display:grid;grid-template-columns:minmax(0,1.4fr) repeat(3,minmax(0,1fr));gap:24px}
+footer h4{margin:0 0 10px;font-size:15px}
+footer ul{list-style:none;margin:0;padding:0;display:grid;gap:8px;font-size:14px;color:var(--ash)}
+footer a:hover{color:#fff}
+.social{display:flex;gap:10px;margin-top:14px}
+.social a{width:44px;height:44px;border-radius:50%;background:var(--panel2);display:grid;place-items:center}
+.social a:hover{background:var(--red)}
+.legal{margin-top:28px;padding-top:16px;border-top:1px solid var(--line);display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap;font-size:13px;color:var(--ash2)}
+/* search overlay */
+.search{position:fixed;inset:0;z-index:80;background:rgba(0,0,0,.88);display:none;padding:12vh max(4vw,16px) 0}
+.search.open{display:block}
+.search .in{max-width:760px;margin:0 auto}
+.search input{width:100%;min-height:60px;font:20px Montserrat,sans-serif;padding:0 18px;border-radius:12px;border:2px solid var(--red);background:#111;color:#fff}
+.search ul{list-style:none;padding:0;margin:14px 0 0;display:grid;gap:6px;max-height:55vh;overflow:auto}
+.search li a{display:flex;justify-content:space-between;gap:10px;padding:12px 16px;border-radius:10px;background:var(--panel)}
+.search li a:hover{background:var(--panel2)}
+.search li small{color:var(--ash)}
+@media(max-width:980px){.hero .grid,.news,.music{grid-template-columns:minmax(0,1fr)}.most{order:3}.mainnav{display:none}.mainnav.open{display:flex;position:absolute;top:72px;left:0;right:0;flex-direction:column;background:#0b0b0c;padding:10px 16px;border-bottom:1px solid var(--line)}.menu-btn{display:grid}footer .cols{grid-template-columns:minmax(0,1fr) minmax(0,1fr)}.adband .wrap{grid-template-columns:minmax(0,1fr)}}
+@media(max-width:640px){.util nav{display:none}.brand img{height:38px}.live-btn span.t{display:none}.mosaic{grid-template-columns:repeat(2,minmax(0,1fr));grid-auto-rows:130px}.duo{grid-template-columns:minmax(0,1fr)}.artists{grid-template-columns:repeat(2,minmax(0,1fr))}.epg-row{grid-template-columns:72px minmax(0,1fr);gap:12px}.epg-row .hh{font-size:26px}.epg-row .remind{grid-column:2;justify-self:start}.story{grid-template-columns:96px minmax(0,1fr)}.adband .stats{grid-template-columns:minmax(0,1fr) minmax(0,1fr) minmax(0,1fr)}.lower3 .pctl{position:absolute;top:-38px;right:12px}}
+@media(prefers-reduced-motion:reduce){.ticker .track{animation:none;overflow-x:auto}.dot{animation:none}html{scroll-behavior:auto}.promo img{transition:none}}
+</style>
+</head>
+<body>
+<div class="util"><div class="wrap">
+  <span class="clock" id="clock">Lagos</span>
+  <span>Switch to your PlayMode</span>
+  <nav><a href="#schedule">TV guide</a><a href="#shows">Watch again</a><a href="#everywhere">Apps</a><a href="#advertise">Advertise</a><a href="#contact">Contact</a></nav>
+</div></div>
+
+<header class="top"><div class="wrap">
+  <button class="icon-btn menu-btn" id="menuBtn" aria-label="Menu" aria-expanded="false"><svg width="20" height="20" viewBox="0 0 20 20"><path d="M2 5h16M2 10h16M2 15h16" stroke="#fff" stroke-width="2"/></svg></button>
+  <a class="brand" href="#top" aria-label="PlayMode TV Africa home"><img src="assets/logo.png" alt="PlayMode Africa .tv" width="510" height="261"></a>
+  <nav class="mainnav" id="mainnav">
+    <a href="#top" class="cur">Home</a><a href="#live">Live TV</a><a href="#shows">Shows</a><a href="#news">News</a><a href="#music">Music</a><a href="#culture">Culture</a><a href="#schedule">Schedule</a>
+  </nav>
+  <div class="hdr-act">
+    <button class="icon-btn" id="searchBtn" aria-label="Search"><svg width="20" height="20" viewBox="0 0 20 20"><circle cx="8.5" cy="8.5" r="6" stroke="#fff" stroke-width="2" fill="none"/><path d="M13 13l5 5" stroke="#fff" stroke-width="2"/></svg></button>
+    <a class="live-btn" href="#live"><i class="dot"></i><span class="t">Watch live</span><span>LIVE</span></a>
+  </div>
+</div></header>
+
+<div class="ticker" aria-label="Latest headlines">
+  <div class="lbl"><i class="dot"></i>LATEST</div>
+  <div class="track" id="track"></div>
+</div>
+
+<main id="top">
+<section class="hero" id="live"><div class="wrap">
+  <div class="players">
+    <div class="pcol">
+      <div class="phead"><h2 class="on-air">PlayMode Live</h2><span class="src">From our YouTube channel</span></div>
+      <div class="slot"><div class="player" id="yt">
+        <div class="offair" id="ytOff"><img src="assets/logo.png" alt="" width="510" height="261"><p>PlayMode Live is between broadcasts. PlayMode 24 is on now.</p></div>
+      </div></div>
+    </div>
+    <div class="pcol">
+      <div class="phead"><h2 class="on-air">PlayMode 24</h2><span class="src">Non-stop on playmodeafrica.tv</span></div>
+      <div class="slot" id="slot"><div class="player" id="player">
+        <video id="vid" poster="assets/live-poster.jpg" autoplay muted playsinline></video>
+        <iframe id="p2yt" title="PlayMode 24" allow="autoplay; encrypted-media; picture-in-picture" allowfullscreen hidden></iframe>
+        <div class="slate" id="slate" hidden><img src="assets/logo.png" alt="" width="510" height="261"><p id="slateText"></p></div>
+        <div class="badge"><span class="pill"><i class="dot"></i>LIVE</span><span class="pill dark">PlayMode 24</span></div>
+        <div class="lower3">
+          <div class="bar">
+            <div class="meta" id="nowLabel">On now</div>
+            <div class="now-title on-air" id="nowTitle">PlayMode 24</div>
+            <div class="meta" id="nowMeta"></div>
+            <div class="prog"><i id="nowProg" style="width:0"></i></div>
+          </div>
+          <div class="pctl">
+            <button id="muteBtn" aria-label="Unmute"><svg width="20" height="20" viewBox="0 0 20 20"><path d="M3 7h4l5-4v14l-5-4H3z" fill="#fff"/><path id="muteX" d="M14 7l5 6M19 7l-5 6" stroke="#fff" stroke-width="2"/></svg></button>
+            <button id="fsBtn" aria-label="Full screen"><svg width="18" height="18" viewBox="0 0 18 18"><path d="M1 6V1h5M12 1h5v5M17 12v5h-5M6 17H1v-5" stroke="#fff" stroke-width="2" fill="none"/></svg></button>
+          </div>
+        </div>
+        <button class="close" id="undock" aria-label="Close mini player"><svg width="14" height="14" viewBox="0 0 14 14"><path d="M1 1l12 12M13 1L1 13" stroke="#fff" stroke-width="2"/></svg></button>
+      </div></div>
+      <div class="upnext" id="p2next" aria-label="Up next on PlayMode 24"></div>
+      <div class="row" style="margin-top:10px;display:flex;gap:12px;flex-wrap:wrap"><a class="link" id="shareNow" href="watch.html">Share what’s playing</a></div>
+    </div>
+  </div>
+  <div class="below">
+    <aside class="guide" aria-label="TV guide today">
+      <h2 class="on-air">TV guide today <small id="today"></small></h2>
+      <div id="rail"></div>
+      <div class="foot"><span class="tagline on-air">Switch to your <span>PlayMode</span></span><a class="link" href="#schedule">Full TV guide</a></div>
+    </aside>
+    <div class="adslot side" id="ad-sidebar" aria-label="Advertisement"></div>
+  </div>
+</div></section>
+<div class="wrap"><div class="adslot lb" id="ad-leaderboard" aria-label="Advertisement"></div></div>
+
+<section class="band" id="shows"><div class="wrap">
+  <div class="sec-h"><div><h2 class="on-air">Featured on PlayMode</h2><p>Premieres, specials and the shows everyone is talking about.</p></div>
+    <div class="arrows"><button id="prevP" aria-label="Previous">&#8592;</button><button id="nextP" aria-label="Next">&#8594;</button></div></div>
+  <div class="rail" id="promos" tabindex="0" aria-label="Featured shows"></div>
+  <div style="height:30px"></div>
+  <div class="sec-h"><div><h2 class="on-air">Shows</h2><p>Watch again or catch the next episode.</p></div></div>
+  <div class="filters" id="filters"></div>
+  <div class="shows" id="showGrid"></div>
+</div></section>
+
+<section class="band" id="news" style="background:#101012"><div class="wrap">
+  <div class="sec-h"><div><h2 class="on-air">PlayMode News</h2><p>Culture, entertainment and the stories shaping the continent.</p></div><a class="link" href="#news">All stories</a></div>
+  <div class="news">
+    <article class="lead">
+      <img src="assets/ofala01.jpg" alt="Feather-crowned dancers line up at the Ofala festival" loading="lazy">
+      <span class="kicker">Culture</span> <span class="time">· 2 hours ago</span>
+      <h3>Ofala in Onitsha: colour, royalty and a city out in force</h3>
+      <p>Feather crowns, coral beads and the thunder of drums as chiefs, dancers and women's guilds gather for the royal festival. Watch the full special tonight at 19:00.</p>
+    </article>
+    <div class="stories" id="stories"></div>
+    <aside class="most"><h3 class="on-air">Most watched</h3><ol id="most"></ol></aside>
+  </div>
+</div></section>
+
+<section class="band" id="music"><div class="wrap">
+  <div class="sec-h"><div><h2 class="on-air">Music</h2><p>The PlayMode Hot 10 and the artists lighting up our screens.</p></div></div>
+  <div class="music">
+    <div class="chart"><h3 class="on-air">PlayMode Hot 10</h3><div id="chart"></div></div>
+    <div><div class="artists" id="artists"></div>
+      <p class="note">Sample chart, artists and headlines for layout. Artist cards are placeholders for licensed press photos.</p></div>
+  </div>
+</div></section>
+
+<section class="band" id="schedule" style="background:#101012"><div class="wrap">
+  <div class="sec-h"><div><h2 class="on-air">TV guide</h2><p>All times West Africa Time (Lagos). Tap Remind me to keep track of a show.</p></div></div>
+  <div class="days" id="days" role="tablist"></div>
+  <div class="epg" id="epg"></div>
+</div></section>
+
+<section class="band" id="culture"><div class="wrap">
+  <div class="sec-h"><div><h2 class="on-air">Culture &amp; heritage</h2><p>From the Ofala festival in Onitsha, filmed by the PlayMode crew.</p></div></div>
+  <div class="mosaic" id="mosaic"></div>
+</div></section>
+
+<section class="band" id="everywhere"><div class="wrap duo">
+  <div class="box"><h3 class="on-air">Watch PlayMode everywhere</h3><p>Live and on demand on the web today, with mobile and smart-TV apps on the way.</p>
+    <div class="devices"><span>Web · live now</span><span>Android · coming soon</span><span>iPhone · coming soon</span><span>Smart TV · coming soon</span></div></div>
+  <div class="box" id="contact"><h3 class="on-air">Get the PlayMode weekly</h3><p>Premieres, schedule changes and behind-the-scenes, once a week.</p>
+    <form class="nl" id="nl"><label for="email" class="sr" style="position:absolute;left:-9999px">Email address</label><input id="email" type="email" required placeholder="Email address" autocomplete="email"><button type="submit">Subscribe</button></form>
+    <div class="msg" id="nlmsg" aria-live="polite"></div></div>
+</div></section>
+
+<section class="adband" id="advertise"><div class="wrap">
+  <div><h2 class="on-air">Put your brand on PlayMode</h2><p>Sponsor a show, run spots across live TV and online, or partner on a cultural special. Our team builds campaigns from idents to full branded series.</p><a class="btn" href="#contact">Talk to our sales team</a></div>
+  <div class="stats"><div><b>24/7</b>Live channel</div><div><b>7</b>Programme genres</div><div><b>HD</b>Broadcast and streaming</div></div>
+</div></section>
+</main>
+
+<footer><div class="wrap">
+  <div class="cols">
+    <div><img src="assets/logo.png" alt="PlayMode Africa .tv" width="510" height="261" style="height:56px;width:auto"><p style="color:var(--ash);font-size:14px;max-width:34ch">Live television, culture, music, movies and news from the heart of Africa.</p>
+      <div class="social">
+        <a href="#" aria-label="Facebook"><svg width="18" height="18" viewBox="0 0 24 24"><path fill="#fff" d="M14 8h3V4h-3c-2.8 0-4 1.8-4 4.3V10H7v4h3v8h4v-8h3l1-4h-4V8.6c0-.4.3-.6.6-.6z"/></svg></a>
+        <a href="#" aria-label="Instagram"><svg width="18" height="18" viewBox="0 0 24 24"><rect x="3" y="3" width="18" height="18" rx="5" stroke="#fff" stroke-width="2" fill="none"/><circle cx="12" cy="12" r="4" stroke="#fff" stroke-width="2" fill="none"/><circle cx="17.5" cy="6.5" r="1.3" fill="#fff"/></svg></a>
+        <a href="#" aria-label="YouTube"><svg width="20" height="20" viewBox="0 0 24 24"><rect x="2" y="5" width="20" height="14" rx="4" fill="#fff"/><path d="M10 9l5 3-5 3z" fill="#0b0b0c"/></svg></a>
+        <a href="#" aria-label="TikTok"><svg width="18" height="18" viewBox="0 0 24 24"><path fill="#fff" d="M15 3c.4 2.6 2 4.2 4.6 4.4v3.3c-1.7 0-3.2-.5-4.6-1.4v6.4A5.7 5.7 0 1 1 9.3 10v3.4a2.4 2.4 0 1 0 2.4 2.4V3z"/></svg></a>
+      </div></div>
+    <div><h4>Watch</h4><ul><li><a href="#live">Live TV</a></li><li><a href="#schedule">TV guide</a></li><li><a href="#shows">Shows</a></li><li><a href="#music">Music</a></li></ul></div>
+    <div><h4>PlayMode</h4><ul><li><a href="#top">About us</a></li><li><a href="#advertise">Advertise</a></li><li><a href="#contact">Contact</a></li><li><a href="#top">Careers</a></li></ul></div>
+    <div><h4>Help</h4><ul><li><a href="#top">Privacy policy</a></li><li><a href="#top">Terms of use</a></li><li><a href="#top">Cookies</a></li><li><a href="#top">Accessibility</a></li></ul></div>
+  </div>
+  <div class="legal"><span>© <span id="yr">2026</span> PlayMode Africa · playmodeafrica.tv</span><span>Switch to your PlayMode</span></div>
+</div></footer>
+
+<div class="search" id="search" role="dialog" aria-label="Search PlayMode"><div class="in">
+  <input id="q" type="search" placeholder="Search shows, news and the TV guide" autocomplete="off">
+  <ul id="results"></ul>
+  <p style="color:var(--ash);font-size:14px">Press Esc to close</p>
+</div></div>
+
+<script src="playout.js"></script>
+<script src="tvmode.js"></script>
+<script>
+{
+const $ = s => document.querySelector(s);
+const esc = s => String(s).replace(/[&<>"']/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+
+const SHOWS = [
+  {id:'ofala', t:'Ofala: The King Comes Out', g:'Culture', d:'Documentary special from the royal festival in Onitsha.', img:'assets/ofala01-s.jpg', big:'assets/ofala01.jpg'},
+  {id:'royal', t:'Royal Courts', g:'Culture', d:'Inside the palaces, titles and traditions of the east.', img:'assets/ofala02-s.jpg', big:'assets/brand03.jpg'},
+  {id:'highlife', t:'Highlife Hour', g:'Music', d:'Guitars, horns and the classics that never left.', img:'assets/show-highlife.jpg', big:'assets/show-highlife-clean.jpg'},
+  {id:'sounds', t:'Sounds of the East', g:'Music', d:'New music from the east, live sessions and interviews.', img:'assets/show-sounds.jpg', big:'assets/show-sounds-clean.jpg'},
+  {id:'morning', t:'Naija Morning Live', g:'Talk', d:'News, guests and good energy to start your day.', img:'assets/show-morning.jpg', big:'assets/show-morning-clean.jpg'},
+  {id:'news', t:'PlayMode News', g:'News', d:'The day across the continent at one and at nine.', img:'assets/show-news.jpg', big:'assets/show-news-clean.jpg'},
+  {id:'movies', t:'Nollywood Premiere', g:'Movies', d:'A brand-new Nollywood feature every Friday night.', img:'assets/show-movies.jpg', big:'assets/show-movies-clean.jpg'},
+  {id:'faith', t:'Faith & Praise Live', g:'Faith', d:'Worship, word and choirs live every Sunday morning.', img:'assets/show-faith.jpg', big:'assets/show-faith-clean.jpg'},
+  {id:'heritage', t:'Heritage Trails', g:'Culture', d:'Festivals, markets and crafts from town to town.', img:'assets/ofala06-s.jpg', big:'assets/brand04.jpg'},
+  {id:'market', t:'Market Day', g:'Lifestyle', d:'Fashion, food and the business of everyday life.', img:'assets/ofala04-s.jpg', big:'assets/ofala04.jpg'},
+  {id:'afterdark', t:'PlayMode After Dark', g:'Music', d:'Non-stop music videos through the night.', img:'assets/show-afterdark.jpg', big:'assets/show-afterdark-clean.jpg'}
+];
+const PROMOS = ['ofala','movies','highlife','royal','faith','heritage'];
+const S = id => SHOWS.find(s => s.id === id);
+
+// weekday schedules (0=Sunday). Times in WAT.
+const WEEK = [['06:00','morning'],['09:00','market'],['11:00','royal'],['13:00','news'],['14:00','highlife'],['16:00','sounds'],['18:00','heritage'],['19:00','ofala'],['20:30','movies'],['21:00','news'],['22:30','highlife'],['00:00','afterdark']];
+const FRI = WEEK.map(r => r[0] === '20:30' ? ['20:00','movies'] : r).filter(r => r[0] !== '21:00');
+const SAT = [['07:00','heritage'],['09:00','market'],['11:00','sounds'],['13:00','news'],['14:00','royal'],['16:00','highlife'],['18:00','ofala'],['20:00','movies'],['22:30','sounds'],['00:00','afterdark']];
+const SUN = [['07:00','faith'],['10:00','royal'],['12:00','heritage'],['13:00','news'],['14:00','highlife'],['16:00','market'],['18:00','ofala'],['20:00','movies'],['22:30','highlife'],['00:00','afterdark']];
+const DAYS = [SUN, WEEK, WEEK, WEEK, WEEK, FRI, SAT];
+const DNAME = ['Sun','Mon','Tue','Wed','Thu','Fri','Sat'];
+
+const NEWS = [
+  {k:'Culture', t:'Feather crowns and coral beads: the craft behind the royal regalia', img:'assets/ofala10-s.jpg', a:'4 hours ago'},
+  {k:'Music', t:'Highlife revival: young bands bring the guitar back to eastern stages', img:'assets/show-highlife.jpg', a:'6 hours ago'},
+  {k:'Culture', t:"Women's guilds lead the procession in red and white", img:'assets/ofala04-s.jpg', a:'Yesterday'},
+  {k:'Movies', t:'Friday premiere: what to expect from this week’s Nollywood feature', img:'assets/show-movies.jpg', a:'Yesterday'}
+];
+const MOST = ['Ofala: the moment the drums began','Inside the palace: chiefs in white and coral','Highlife Hour: the guitar special','Naija Morning Live: festival fashion','Sounds of the East: live session'];
+const CHART = [['Oyi Oyi','Adaeze','same'],['Onitsha Nights','Kene Blaze','up'],['Ogene Fire','Obiora & The Ogene Band','new'],['Grace Upon Grace','Chioma Grace','up'],['Lagos to Niger','Uzo Flow','down'],['Midnight Sax','Ebuka Sax','up'],['Double Wahala','Nwanne Twins','down'],['Ife Love','Ifeoma Vibes','same'],['Mama Africa','Adaeze','new'],['Odogwu Walk','Kene Blaze','down']];
+const ARTISTS = [1,2,3,4,5,6,7,8].map(i => `assets/artist0${i}.jpg`);
+const TICK = ['Ofala: The King Comes Out, tonight at 19:00 on PlayMode','Highlife Hour returns weekdays at 14:00','Feather crowns and coral beads: the craft behind the regalia','Nollywood Premiere every Friday night','Faith & Praise Live every Sunday from 07:00','Switch to your PlayMode: live on the web now'];
+const MOS = [['ofala01','Dancers in feather crowns','big'],['ofala02','Chiefs in coral beads'],['ofala03','Drummers on the field'],['ofala05','Watching the procession'],['ofala11','Elders at the palace'],['ofala12','Royal dance'],['ofala16','Masquerade crowns'],['ofala07','The crowd in white'],['ofala14','Under the canopy']];
+
+// ---------- clock & schedule logic (Lagos time) ----------
+function lagosNow(){
+  const p = Object.fromEntries(new Intl.DateTimeFormat('en-GB',{timeZone:'Africa/Lagos',weekday:'short',hour:'2-digit',minute:'2-digit',second:'2-digit',hourCycle:'h23',day:'numeric',month:'long',year:'numeric'}).formatToParts(new Date()).map(x=>[x.type,x.value]));
+  return {dow: DNAME.indexOf(p.weekday), min: (+p.hour)*60 + (+p.minute), str: `${p.weekday} ${p.day} ${p.month} ${p.year} · ${p.hour}:${p.minute} WAT`, date:`${p.day} ${p.month}`};
+}
+const toMin = t => { const [h,m] = t.split(':').map(Number); return h === 0 ? 24*60 : h*60 + m; };
+function slots(dow){
+  const d = DAYS[dow];
+  return d.map((r,i) => ({start: toMin(r[0]), end: i < d.length-1 ? toMin(d[i+1][0]) : 24*60 + 360, time: r[0], show: S(r[1])}));
+}
+function current(){
+  const n = lagosNow(); let list = slots(n.dow); let m = n.min;
+  if (m < list[0].start) { list = slots((n.dow+6)%7).map(s => ({...s})); m += 24*60; }
+  const i = Math.max(0, list.findIndex(s => m >= s.start && m < s.end));
+  return {n, list, i, m};
+}
+function renderLive(){
+  const {n, list, i} = current();
+  $('#clock').textContent = n.str; $('#today').textContent = n.date;
+  const rows = list.slice(i, i+5).map((s,k) => `<div class="slot-row ${k===0?'now':k===1?'next':''}"><span class="t">${esc(s.time)}</span><div>${k===0?'<span class="tag">ON NOW</span>':k===1?'<span class="tag o">UP NEXT</span>':''}<span class="n">${esc(s.show.t)}</span><div class="g">${esc(s.show.d)}</div></div></div>`).join('');
+  $('#rail').innerHTML = rows;
+}
+
+// ---------- ticker ----------
+const TV = TVMode.attach(document.getElementById('player'), {bug: true, label: 'PLAYMODE 24', onChange: on => { if (on) document.getElementById('player').classList.remove('docked'); const b = document.getElementById('fsBtn'); if (b) b.setAttribute('aria-label', on ? 'Exit full screen' : 'Full screen'); }});
+function renderTicker(items){
+  const tick = (items && items.length ? items : TICK).map(t => `<span class="item"><b>PLAYMODE</b>${esc(t)}</span>`).join('');
+  $('#track').innerHTML = tick + tick;
+  TV.setTicker(items && items.length ? items : TICK);
+}
+renderTicker();
+
+// ---------- promos ----------
+$('#promos').innerHTML = PROMOS.map(id => { const s = S(id); return `<a class="promo" href="#schedule" data-id="${s.id}"><img src="${s.big}" alt="${esc(s.t)}" loading="lazy"><div class="cap"><span class="tag">${esc(s.g)}</span><h3 class="on-air">${esc(s.t)}</h3><p>${esc(s.d)}</p></div></a>`; }).join('');
+const promos = $('#promos');
+const step = dir => promos.scrollBy({left: dir * (promos.firstElementChild.offsetWidth + 16), behavior:'smooth'});
+$('#prevP').addEventListener('click', () => step(-1)); $('#nextP').addEventListener('click', () => step(1));
+promos.addEventListener('keydown', e => { if (e.key === 'ArrowRight') step(1); if (e.key === 'ArrowLeft') step(-1); });
+
+// ---------- shows grid with genre filter ----------
+const GENRES = ['All', ...new Set(SHOWS.map(s => s.g))];
+let genre = 'All';
+function renderShows(){
+  $('#filters').innerHTML = GENRES.map(g => `<button class="chip" aria-pressed="${g===genre}" data-g="${esc(g)}">${esc(g)}</button>`).join('');
+  $('#showGrid').innerHTML = SHOWS.filter(s => genre === 'All' || s.g === genre).map(s => `<a class="card" id="show-${s.id}" href="#schedule"><img src="${s.img}" alt="${esc(s.t)}" loading="lazy"><div class="b"><h3>${esc(s.t)}</h3><p>${esc(s.g)} · ${esc(s.d)}</p></div></a>`).join('');
+}
+$('#filters').addEventListener('click', e => { const b = e.target.closest('[data-g]'); if (b) { genre = b.dataset.g; renderShows(); } });
+renderShows();
+
+// ---------- news, most watched, music ----------
+$('#stories').innerHTML = NEWS.map(n => `<article class="story"><img src="${n.img}" alt="" loading="lazy"><div><span class="kicker">${esc(n.k)}</span><h4>${esc(n.t)}</h4><span class="time">${esc(n.a)}</span></div></article>`).join('');
+$('#most').innerHTML = MOST.map(m => `<li>${esc(m)}</li>`).join('');
+const MV = {up:['▲','up'], down:['▼','down'], new:['NEW','new'], same:['–','same']};
+$('#chart').innerHTML = CHART.map((c,i) => `<div class="chart-row"><span class="pos">${i+1}</span><div><div class="s">${esc(c[0])}</div><div class="a">${esc(c[1])}</div></div><span class="mv ${MV[c[2]][1]}">${MV[c[2]][0]}</span></div>`).join('');
+$('#artists').innerHTML = ARTISTS.map(a => `<img src="${a}" alt="Artist photo placeholder" loading="lazy" width="600" height="760">`).join('');
+$('#mosaic').innerHTML = MOS.map(m => `<figure class="${m[2]||''}"><img src="assets/${m[0]}${m[2]?'':'-s'}.jpg" alt="${esc(m[1])}" loading="lazy"><figcaption>${esc(m[1])}</figcaption></figure>`).join('');
+
+// ---------- TV guide with reminders ----------
+let reminders = {};
+try { reminders = JSON.parse(localStorage.getItem('pm-remind') || '{}'); } catch (e) { reminders = {}; }
+let day = lagosNow().dow;
+function renderEPG(){
+  const n = lagosNow();
+  $('#days').innerHTML = [0,1,2,3,4,5,6].map(k => { const d = (n.dow + k) % 7; return `<button role="tab" aria-selected="${d===day}" data-d="${d}">${k===0?'Today':k===1?'Tomorrow':DNAME[d]}</button>`; }).join('');
+  const list = slots(day); const isToday = day === n.dow;
+  $('#epg').innerHTML = list.map(s => {
+    const key = `${day}-${s.time}`; const now = isToday && n.min >= s.start && n.min < s.end; const past = isToday && n.min >= s.end;
+    return `<div class="epg-row ${now?'now':''} ${past?'past':''}"><span class="hh">${esc(s.time)}</span><div><h4>${now?'<span class="tag">ON NOW</span>':''}${esc(s.show.t)}</h4><p>${esc(s.show.g)} · ${esc(s.show.d)}</p></div>${past?'<span></span>':`<button class="remind" data-k="${key}" aria-pressed="${!!reminders[key]}">${reminders[key]?'Reminder set':'Remind me'}</button>`}</div>`;
+  }).join('');
+}
+$('#days').addEventListener('click', e => { const b = e.target.closest('[data-d]'); if (b) { day = +b.dataset.d; renderEPG(); } });
+$('#epg').addEventListener('click', e => {
+  const b = e.target.closest('.remind'); if (!b) return;
+  const k = b.dataset.k; if (reminders[k]) delete reminders[k]; else reminders[k] = 1;
+  try { localStorage.setItem('pm-remind', JSON.stringify(reminders)); } catch (err) {}
+  renderEPG();
+});
+
+// ---------- station feed: Player 1 (YouTube), Player 2 (PlayMode 24), ads, ticker ----------
+const E = window.PlayoutEngine;
+let station = null, tuneTimer = null, p2Muted = true, curKey = '';
+const vid = $('#vid'), player = $('#player'), ifr = $('#p2yt');
+const abs = src => /^https?:/.test(src) ? src : src; // public site serves media from its own folder
+const lagos = ms => E.lagosTime(ms);
+
+async function loadStation(){
+  try {
+    const r = await fetch('station.json?t=' + Date.now(), {cache:'no-store'});
+    if (!r.ok) throw new Error(r.status);
+    const next = await r.json();
+    const changed = !station || next.updated !== station.updated;
+    station = next;
+    if (changed) { renderTicker(station.ticker); renderAds(); renderYouTube(); tune(); }
+  } catch (e) { if (!station) { $('#nowTitle').textContent = 'PlayMode 24'; $('#nowMeta').textContent = 'Reconnecting to the station…'; } }
+}
+
+function renderYouTube(){
+  const y = (station.settings || {}).youtube || {};
+  const box = $('#yt'); const old = box.querySelector('iframe');
+  let src = '';
+  if (y.liveVideoId) src = `https://www.youtube.com/embed/${encodeURIComponent(y.liveVideoId)}?autoplay=1&mute=1&rel=0`;
+  else if (y.channelId && y.mode === 'live') src = `https://www.youtube.com/embed/live_stream?channel=${encodeURIComponent(y.channelId)}&autoplay=1&mute=1`;
+  else if (y.channelId) src = `https://www.youtube.com/embed/videoseries?list=${encodeURIComponent('UU' + y.channelId.slice(2))}&autoplay=1&mute=1&rel=0`;
+  if (!src) { if (old) old.remove(); $('#ytOff').hidden = false; return; }
+  $('#ytOff').hidden = true;
+  if (old && old.dataset.src === src) return;
+  if (old) old.remove();
+  const f = document.createElement('iframe');
+  f.src = src; f.dataset.src = src; f.title = 'PlayMode Live'; f.allow = 'autoplay; encrypted-media; picture-in-picture'; f.allowFullscreen = true;
+  box.appendChild(f);
+}
+
+function inWindow(x, now){ return x.active !== false && (!x.start || Date.parse(x.start) <= now) && (!x.end || now < Date.parse(x.end)); }
+function renderAds(){
+  const now = Date.now();
+  for (const place of ['leaderboard', 'sidebar']) {
+    const slot = $('#ad-' + place); if (!slot) continue;
+    const ads = (station.ads || []).filter(a => a.placement === place && inWindow(a, now));
+    if (!ads.length) { slot.innerHTML = ''; continue; }
+    const a = ads[Math.floor(now / 60000) % ads.length]; // rotate each minute
+    const [w, h] = place === 'leaderboard' ? [970, 90] : [300, 250];
+    slot.innerHTML = `<a href="${esc(a.link || '#')}" rel="sponsored noopener"><img src="${esc(a.img)}" alt="${esc(a.name)}" width="${w}" height="${h}"></a><small>Advertisement</small>`;
+  }
+}
+
+function setMeta(title, meta, pct){
+  $('#nowTitle').textContent = title; $('#nowMeta').textContent = meta;
+  $('#nowProg').style.width = Math.max(0, Math.min(100, pct)).toFixed(1) + '%';
+}
+
+function tune(){
+  if (!station) return;
+  clearTimeout(tuneTimer);
+  const now = Date.now(), r = E.resolve(station, now);
+  $('#slate').hidden = r.kind === 'media';
+  if (r.kind === 'media') {
+    const m = r.media; player.classList.toggle('own-bug', !!m.bakedBug);
+    const key = m.id + '|' + (r.interrupt ? r.interrupt.id : r.block.id) + '|' + (r.cycle || 0) + '|' + (r.index || 0);
+    if (m.type === 'youtube') {
+      vid.pause(); vid.hidden = true; ifr.hidden = false;
+      if (key !== curKey) ifr.src = `https://www.youtube.com/embed/${encodeURIComponent(E.ytId(m.src))}?start=${Math.floor(r.offset)}&autoplay=1&mute=${p2Muted ? 1 : 0}&controls=0&rel=0&modestbranding=1&playsinline=1`;
+    } else {
+      ifr.hidden = true; if (ifr.src) ifr.removeAttribute('src'); vid.hidden = false;
+      const want = new URL(abs(m.src), location.href).href;
+      if (vid.src !== want) { vid.src = want; vid.addEventListener('loadedmetadata', () => { vid.currentTime = E.resolve(station, Date.now()).offset || 0; vid.play().catch(()=>{}); }, {once:true}); }
+      else if (Math.abs(vid.currentTime - r.offset) > 2.5) vid.currentTime = r.offset;
+      vid.play().catch(()=>{});
+    }
+    curKey = key;
+    $('#shareNow').href = 'watch.html?v=' + encodeURIComponent(m.id);
+    const label = r.interrupt ? 'Special broadcast' : 'On now';
+    $('#nowLabel').textContent = label;
+    setMeta(m.title, `${m.category || 'PlayMode'} · until ${lagos(r.endsAt)} WAT`, r.offset / m.dur * 100);
+  } else {
+    vid.pause(); vid.hidden = true; ifr.hidden = true; curKey = '';
+    $('#slateText').textContent = r.kind === 'slate' ? r.text : 'PlayMode 24 returns shortly';
+    $('#nowLabel').textContent = r.kind === 'slate' ? 'Special broadcast' : 'Off air';
+    setMeta(r.kind === 'slate' ? r.text : 'PlayMode 24', r.endsAt ? `Back at ${lagos(r.endsAt)} WAT` : '', 0);
+  }
+  $('#p2next').innerHTML = (r.next || []).slice(0, 4).map((n, k) => `<div class="un"><img src="${esc(n.media.thumb || 'assets/live-poster.jpg')}" alt="" loading="lazy"><div><b>${k === 0 ? 'Up next' : 'At'} ${esc(lagos(n.at))}</b><span>${esc(n.media.title)}</span></div></div>`).join('');
+  const wait = Math.max(500, Math.min((r.endsAt || now + 15000) - now + 150, 15000));
+  tuneTimer = setTimeout(tune, wait);
+}
+vid.addEventListener('ended', tune);
+vid.addEventListener('error', () => { setTimeout(tune, 3000); });
+
+$('#muteBtn').addEventListener('click', () => {
+  p2Muted = !p2Muted; vid.muted = p2Muted; $('#muteX').style.display = p2Muted ? '' : 'none';
+  $('#muteBtn').setAttribute('aria-label', p2Muted ? 'Unmute' : 'Mute'); vid.play().catch(()=>{});
+  if (!ifr.hidden) { curKey = ''; tune(); }
+});
+$('#fsBtn').addEventListener('click', () => TV.toggle());
+let dockOff = false;
+const dockObs = new IntersectionObserver(([en]) => { player.classList.toggle('docked', !en.isIntersecting && !dockOff && !(vid.hidden && ifr.hidden)); }, {threshold: 0.25});
+dockObs.observe($('#slot'));
+$('#undock').addEventListener('click', () => { dockOff = true; player.classList.remove('docked'); });
+
+loadStation();
+const pollTimer = setInterval(loadStation, 60000);
+document.addEventListener('visibilitychange', () => { if (!document.hidden) { loadStation(); tune(); } });
+
+// ---------- mobile menu ----------
+$('#menuBtn').addEventListener('click', () => { const o = $('#mainnav').classList.toggle('open'); $('#menuBtn').setAttribute('aria-expanded', o); });
+$('#mainnav').addEventListener('click', e => { if (e.target.closest('a')) $('#mainnav').classList.remove('open'); });
+
+// ---------- search ----------
+const INDEX = [...SHOWS.map(s => ({t:s.t, k:'Show · ' + s.g, h:'#shows'})), ...NEWS.map(n => ({t:n.t, k:'News · ' + n.k, h:'#news'})), ...CHART.map(c => ({t:`${c[0]} by ${c[1]}`, k:'Hot 10', h:'#music'}))];
+function openSearch(){ $('#search').classList.add('open'); $('#q').value = ''; renderResults(''); $('#q').focus(); }
+function closeSearch(){ $('#search').classList.remove('open'); }
+function renderResults(q){
+  const r = q ? INDEX.filter(x => x.t.toLowerCase().includes(q.toLowerCase())) : INDEX.slice(0, 8);
+  $('#results').innerHTML = r.length ? r.map(x => `<li><a href="${x.h}">${esc(x.t)}<small>${esc(x.k)}</small></a></li>`).join('') : '<li style="color:var(--ash);padding:12px 4px">No matches. Try a show name or a genre.</li>';
+}
+$('#searchBtn').addEventListener('click', openSearch);
+$('#q').addEventListener('input', e => renderResults(e.target.value));
+$('#results').addEventListener('click', e => { if (e.target.closest('a')) closeSearch(); });
+$('#search').addEventListener('click', e => { if (e.target.id === 'search') closeSearch(); });
+document.addEventListener('keydown', e => { if (e.key === 'Escape') closeSearch(); if (e.key === '/' && document.activeElement.tagName !== 'INPUT') { e.preventDefault(); openSearch(); } });
+
+// ---------- newsletter (no mailing list connected yet) ----------
+$('#nl').addEventListener('submit', e => { e.preventDefault(); $('#nlmsg').textContent = 'Sign-ups open once our mailing list is connected. Nothing was sent from this page.'; });
+
+$('#yr').textContent = new Date().getFullYear();
+renderLive(); renderEPG();
+const liveTimer = setInterval(renderLive, 20000);
+}
+</script>
+</body>
+</html>

@@ -1,0 +1,144 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Watch on PlayMode TV</title>
+<meta name="description" content="Watch now on PlayMode TV Africa. Switch to your PlayMode.">
+<meta property="og:site_name" content="PlayMode TV Africa">
+<meta property="og:title" content="Watch now on PlayMode TV">
+<meta property="og:description" content="Music, news, sports and culture, live and non-stop on PlayMode 24. Switch to your PlayMode.">
+<meta property="og:image" content="https://playmodeafrica.netlify.app/assets/ofala01.jpg">
+<meta property="og:type" content="video.other">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="assets/logo.png">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Anton&family=Montserrat:wght@500;600;700;800&display=swap">
+<style>
+/* VOICE occasion: the landing spot for people arriving from Facebook, Instagram and TikTok
+   IDEA a TV channel's "now showing" page: the clip they tapped, big, one tap to full screen
+   PICTURE the video itself, edge to edge on a phone, with a pulsing tap-to-watch prompt
+   COLOUR black ground, brand red for actions and LIVE, orange for "on PlayMode 24 now"
+   TYPE Anton for titles, Montserrat for everything else
+   LAYOUT phone first: slim bar, video, title, live strip, share, more videos; laptop: video 2/3, live + more 1/3 */
+:root{color-scheme:dark;--bg:#0b0b0c;--p:#151517;--line:#2a2a2f;--ink:#f4f1ee;--ash:#a3a3aa;--red:#e3141c;--org:#ff7a1a}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.5 Montserrat,system-ui,sans-serif;overflow-x:clip}
+a{color:inherit;text-decoration:none}
+button{font:inherit;color:inherit;cursor:pointer}
+:focus-visible{outline:3px solid var(--org);outline-offset:2px}
+.on-air{font-family:Anton,Impact,sans-serif;font-weight:400;line-height:1.05}
+header{display:flex;align-items:center;gap:12px;padding:10px max(3vw,14px);background:#000;border-bottom:2px solid var(--red);position:sticky;top:0;z-index:5}
+header img{height:40px;width:auto}
+header .sp{flex:1}
+.live{display:inline-flex;align-items:center;gap:8px;background:var(--red);color:#fff;font-weight:800;padding:10px 16px;border-radius:999px;white-space:nowrap}
+.dot{width:9px;height:9px;border-radius:50%;background:#fff;animation:p 1.6s infinite}
+@keyframes p{50%{opacity:.3}}
+.wrap{max-width:1240px;margin:0 auto;padding:18px max(3vw,14px) 40px;display:grid;grid-template-columns:minmax(0,2fr) minmax(0,1fr);gap:22px}
+.stage{position:relative;aspect-ratio:16/9;background:#000;border-radius:12px;overflow:hidden}
+.stage video,.stage iframe{position:absolute;inset:0;width:100%;height:100%;border:0;object-fit:contain;background:#000}
+.stage [hidden]{display:none}
+.tap{position:absolute;inset:0;display:grid;place-content:center;justify-items:center;gap:12px;background:linear-gradient(transparent 40%,rgba(0,0,0,.65));border:0;width:100%}
+.tap .ring{width:84px;height:84px;border-radius:50%;background:var(--red);display:grid;place-items:center;box-shadow:0 0 0 0 rgba(227,20,28,.6);animation:r 1.8s infinite}
+@keyframes r{70%{box-shadow:0 0 0 22px rgba(227,20,28,0)}100%{box-shadow:0 0 0 0 rgba(227,20,28,0)}}
+.tap b{font-size:17px;text-shadow:0 1px 8px #000}
+.bug{position:absolute;top:12px;right:12px;width:90px;opacity:.75;pointer-events:none}
+h1{font-size:clamp(28px,4vw,44px);margin:16px 0 4px}
+.meta{color:var(--ash);font-size:15px}
+.onnow{margin-top:14px;display:flex;gap:12px;align-items:center;flex-wrap:wrap;background:linear-gradient(90deg,rgba(255,122,26,.18),transparent);border-left:4px solid var(--org);padding:12px 14px;border-radius:8px}
+.onnow b{color:var(--org)}
+.share{display:flex;gap:8px;flex-wrap:wrap;margin-top:16px}
+.share a,.share button{min-height:44px;padding:0 16px;border-radius:999px;border:1px solid var(--line);background:var(--p);font-weight:700;display:inline-flex;align-items:center}
+.share a:hover,.share button:hover{border-color:var(--ash)}
+aside .box{background:var(--p);border:1px solid var(--line);border-radius:12px;padding:16px;margin-bottom:18px}
+aside h2{margin:0 0 10px;font-size:24px}
+.mini{position:relative;aspect-ratio:16/9;border-radius:8px;overflow:hidden;background:#000;display:block}
+.mini img{width:100%;height:100%;object-fit:cover}
+.mini span{position:absolute;left:8px;top:8px;background:var(--red);font-weight:800;font-size:12px;padding:3px 8px;border-radius:4px}
+.more{display:grid;gap:10px}
+.more a{display:grid;grid-template-columns:110px minmax(0,1fr);gap:10px;align-items:center}
+.more img{width:110px;aspect-ratio:16/9;object-fit:cover;border-radius:6px;background:#222}
+.more b{display:block;font-size:14.5px;line-height:1.3}
+.more small{color:var(--ash)}
+.cta{display:block;text-align:center;background:var(--red);color:#fff;font-weight:800;padding:12px;border-radius:10px;margin-top:12px}
+.msg{color:var(--org);font-size:14px;min-height:1.3em;margin-top:8px}
+@media(max-width:900px){.wrap{grid-template-columns:minmax(0,1fr);padding-top:0}.stage{border-radius:0;margin:0 calc(-1 * max(3vw,14px))}header .t{display:none}}
+@media(prefers-reduced-motion:reduce){.dot,.tap .ring{animation:none}}
+</style>
+</head>
+<body>
+<header><a href="index.html"><img src="assets/logo.png" alt="PlayMode TV Africa" width="510" height="261"></a><span class="sp"></span><a class="live" href="index.html#live"><i class="dot"></i><span class="t">Watch</span>&nbsp;PlayMode 24 live</a></header>
+<div class="wrap">
+  <main>
+    <div class="stage" id="stage">
+      <video id="v" playsinline muted autoplay loop></video>
+      <iframe id="f" hidden allow="autoplay; encrypted-media; fullscreen" allowfullscreen title="PlayMode video"></iframe>
+      <img class="bug" src="assets/logo.png" alt="">
+      <button class="tap" id="tap" aria-label="Watch full screen with sound"><span class="ring"><svg width="34" height="34" viewBox="0 0 24 24"><path d="M8 5v14l11-7z" fill="#fff"/></svg></span><b>Tap to watch full screen</b></button>
+    </div>
+    <h1 class="on-air" id="title">PlayMode TV</h1>
+    <div class="meta" id="meta"></div>
+    <div class="onnow" id="onnow" hidden></div>
+    <div class="share" id="share"></div>
+    <div class="msg" id="msg" aria-live="polite"></div>
+  </main>
+  <aside>
+    <div class="box"><h2 class="on-air">On PlayMode 24 now</h2><a class="mini" href="index.html#live" id="liveCard"><img id="liveImg" src="assets/live-poster.jpg" alt=""><span>LIVE</span></a><p id="liveNow" style="margin:10px 0 0;font-weight:700"></p><a class="cta" href="index.html#live">Switch to PlayMode 24</a></div>
+    <div class="box"><h2 class="on-air">More to watch</h2><div class="more" id="more"></div></div>
+  </aside>
+</div>
+<script src="playout.js"></script>
+<script src="tvmode.js"></script>
+<script>
+{
+const E = window.PlayoutEngine, $ = s => document.querySelector(s);
+const esc = s => String(s ?? '').replace(/[&<>"']/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const id = new URLSearchParams(location.search).get('v');
+let st = null, item = null;
+const TV = TVMode.attach($('#stage'), {bug: false, exit: true, label: 'PLAYMODE TV', onChange: on => { const v = $('#v'); if ($('#tap').hidden && !v.hidden) v.controls = !on; }});
+TV.setTicker(['Switch to your PlayMode', 'PlayMode 24 is live on playmodeafrica.tv']);
+const thumb = m => m.thumb || (m.type === 'youtube' && E.ytId(m.src) ? `https://i.ytimg.com/vi/${E.ytId(m.src)}/hqdefault.jpg` : 'assets/live-poster.jpg');
+const ytSrc = (m, muted) => `https://www.youtube.com/embed/${encodeURIComponent(E.ytId(m.src))}?autoplay=1&mute=${muted ? 1 : 0}&playsinline=1&rel=0&modestbranding=1`;
+function show(m){
+  item = m; document.title = m.title + ' · PlayMode TV';
+  $('#title').textContent = m.title;
+  $('#meta').textContent = [m.artist, m.category, E.fmtDur(m.dur)].filter(Boolean).join(' · ');
+  if (m.type === 'youtube') { $('#v').hidden = true; const f = $('#f'); f.hidden = false; f.src = ytSrc(m, true); }
+  else { const v = $('#v'); v.src = m.src; v.poster = thumb(m); v.play().catch(() => {}); }
+  const url = location.href, text = `Watching "${m.title}" on PlayMode TV`;
+  $('#share').innerHTML = `<a href="https://wa.me/?text=${encodeURIComponent(text + ' ' + url)}" rel="noopener">WhatsApp</a><a href="https://www.facebook.com/sharer/sharer.php?u=${encodeURIComponent(url)}" rel="noopener">Facebook</a><a href="https://twitter.com/intent/tweet?text=${encodeURIComponent(text)}&url=${encodeURIComponent(url)}" rel="noopener">X</a><button id="copy">Copy link</button>`;
+  $('#copy').addEventListener('click', async () => { try { await navigator.clipboard.writeText(url); $('#msg').textContent = 'Link copied.'; } catch (e) { $('#msg').textContent = url; } });
+}
+function live(){
+  const r = E.resolve(st, Date.now());
+  const on = r.kind === 'media' ? r.media : null;
+  $('#liveNow').textContent = on ? on.title : (r.kind === 'slate' ? r.text : 'PlayMode 24');
+  if (on) $('#liveImg').src = thumb(on);
+  if (item) {
+    const airing = on && on.id === item.id;
+    const next = !airing && E.airings(st, Date.now(), Date.now() + 24 * 3600e3, 6000).find(a => a.media.id === item.id);
+    const box = $('#onnow');
+    if (airing) { box.hidden = false; box.innerHTML = `<b>Playing now on PlayMode 24.</b><a class="cta" style="margin:0" href="index.html#live">Watch it live</a>`; }
+    else if (next) { box.hidden = false; box.innerHTML = `<b>Next on PlayMode 24 at ${esc(E.lagosTime(next.at))} WAT.</b><span class="meta">Catch it live or watch it here now.</span>`; }
+    else box.hidden = true;
+  }
+  setTimeout(live, 20000);
+}
+$('#tap').addEventListener('click', () => {
+  $('#tap').hidden = true; const s = $('#stage');
+  if (item && item.type === 'youtube') $('#f').src = ytSrc(item, false);
+  else { const v = $('#v'); v.muted = false; v.controls = false; v.onclick = () => (v.paused ? v.play() : v.pause()); v.currentTime = 0; v.play().catch(() => {}); }
+  TV.enter();
+});
+fetch('station.json?t=' + Date.now(), {cache: 'no-store'}).then(r => r.json()).then(j => {
+  st = j; if (st.ticker && st.ticker.length) TV.setTicker(st.ticker);
+  const lib = st.library.filter(m => m.status !== 'pending' && m.status !== 'rejected');
+  const m = lib.find(x => x.id === id);
+  if (m) show(m);
+  else { $('#title').textContent = 'PlayMode 24 is live'; $('#meta').textContent = 'That video isn’t available any more. Here’s what is on now.'; const r = E.resolve(st, Date.now()); if (r.kind === 'media') show(r.media); }
+  $('#more').innerHTML = lib.filter(x => x.id !== id && x.category !== 'Promo' && x.category !== 'Ad').slice(0, 8).map(x => `<a href="watch.html?v=${encodeURIComponent(x.id)}"><img src="${esc(thumb(x))}" alt="" loading="lazy"><span><b>${esc(x.title)}</b><small>${esc(x.category || '')} · ${E.fmtDur(x.dur)}</small></span></a>`).join('') || '<p class="meta">More videos are on the way.</p>';
+  live();
+}).catch(() => { $('#title').textContent = 'PlayMode TV'; $('#meta').textContent = 'We couldn’t load this video. Try PlayMode 24 live.'; });
+}
+</script>
+</body>
+</html>

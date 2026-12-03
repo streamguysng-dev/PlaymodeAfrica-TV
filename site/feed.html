@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=1920, initial-scale=1">
+<meta name="robots" content="noindex">
+<title>PlayMode 24 Clean Feed</title>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Anton&family=Montserrat:wght@600;700&display=swap">
+<style>
+/* Clean programme feed for OBS (Browser Source 1920x1080): picture, sound, bug and lower thirds only. */
+html,body{margin:0;width:100%;height:100%;background:#000;overflow:hidden;color:#fff;font-family:Montserrat,sans-serif}
+.stage{position:fixed;inset:0}
+video,iframe{position:absolute;inset:0;width:100%;height:100%;border:0;object-fit:cover;background:#000}
+[hidden]{display:none!important}
+.bug{position:absolute;top:3.2vh;right:2.6vw;width:11vw;opacity:.72;filter:drop-shadow(0 2px 6px rgba(0,0,0,.6))}
+.slate{position:absolute;inset:0;display:grid;place-content:center;justify-items:center;gap:3vh;background:radial-gradient(circle at 50% 40%,#3a070b,#000 70%)}
+.slate img{width:22vw}
+.slate p{margin:0;font:6vh/1.1 Anton,sans-serif;max-width:70vw;text-align:center}
+.l3{position:absolute;left:5vw;bottom:9vh;display:flex;align-items:stretch;transform:translateX(-120%);transition:transform .7s cubic-bezier(.2,.8,.2,1)}
+.l3.on{transform:none}
+.l3 .bar{width:.8vw;background:#e3141c}
+.l3 .box{background:rgba(10,10,12,.86);padding:1.6vh 1.8vw}
+.l3 .k{font-size:2vh;font-weight:700;color:#ff7a1a}
+.l3 .t{font:5.2vh/1.05 Anton,sans-serif}
+.tick{position:absolute;left:0;right:0;bottom:0;height:5.4vh;background:#8e0b13;border-top:.3vh solid #e3141c;display:flex;overflow:hidden;font-weight:700;font-size:2.4vh}
+.tick .lb{flex:none;position:relative;z-index:1;background:#e3141c;padding:0 1.4vw;display:flex;align-items:center}
+.tick .tr{flex:none;display:flex;align-items:center;white-space:nowrap;animation:c 90s linear infinite}
+.tick .tr span{flex:none;padding:0 2vw}
+@keyframes c{to{transform:translateX(-50%)}}
+</style>
+</head>
+<body>
+<div class="stage">
+  <video id="v" playsinline autoplay></video>
+  <iframe id="f" hidden allow="autoplay; encrypted-media" title="PlayMode 24"></iframe>
+  <div class="slate" id="s" hidden><img src="assets/logo.png" alt=""><p id="st"></p></div>
+  <img class="bug" src="assets/logo.png" alt="">
+  <div class="l3" id="l3"><div class="bar"></div><div class="box"><div class="k" id="lk"></div><div class="t" id="lt"></div></div></div>
+  <div class="tick" id="tick" hidden><div class="lb">PLAYMODE</div><div class="tr" id="tr"></div></div>
+</div>
+<script src="playout.js"></script>
+<script>
+{
+const E = window.PlayoutEngine, $ = s => document.querySelector(s);
+const q = new URLSearchParams(location.search);
+const muted = q.get('mute') === '1';
+let station = null, key = '', timer = null, l3t = null;
+const v = $('#v'), f = $('#f'); v.muted = muted;
+async function load(){
+  try { const r = await fetch('station.json?t=' + Date.now(), {cache:'no-store'}); const n = await r.json(); const ch = !station || n.updated !== station.updated; station = n; if (ch) { ticker(); tune(); } } catch (e) {}
+}
+function ticker(){
+  const on = q.get('ticker') === '1' && (station.ticker || []).length; $('#tick').hidden = !on;
+  if (on) { const h = station.ticker.map(t => `<span>${String(t).replace(/[&<>]/g, '')}</span>`).join(''); $('#tr').innerHTML = h + h; }
+}
+function lowerThird(kicker, title){
+  $('#lk').textContent = kicker; $('#lt').textContent = title; const l = $('#l3'); l.classList.add('on');
+  clearTimeout(l3t); l3t = setTimeout(() => l.classList.remove('on'), 7000);
+}
+function tune(){
+  if (!station) return; clearTimeout(timer);
+  const now = Date.now(), r = E.resolve(station, now);
+  $('#s').hidden = r.kind === 'media';
+  if (r.kind === 'media') {
+    const m = r.media, k = m.id + '|' + (r.cycle || 0) + '|' + (r.index || 0) + '|' + (r.interrupt ? r.interrupt.id : '');
+    if (m.type === 'youtube') { v.pause(); v.hidden = true; f.hidden = false; if (k !== key) f.src = `https://www.youtube.com/embed/${E.ytId(m.src)}?start=${Math.floor(r.offset)}&autoplay=1&mute=${muted ? 1 : 0}&controls=0&rel=0&modestbranding=1`; }
+    else { f.hidden = true; if (f.src) f.removeAttribute('src'); v.hidden = false; const want = new URL(m.src, location.href).href;
+      if (v.src !== want) { v.src = want; v.addEventListener('loadedmetadata', () => { v.currentTime = E.resolve(station, Date.now()).offset || 0; v.play().catch(() => {}); }, {once: true}); }
+      else if (Math.abs(v.currentTime - r.offset) > 2.5) v.currentTime = r.offset; v.play().catch(() => {}); }
+    if (k !== key && r.offset < 8 && m.category !== 'Promo' && m.category !== 'Ad') lowerThird(r.interrupt ? 'Special broadcast' : (m.category || 'PlayMode 24'), m.title);
+    key = k;
+  } else { v.pause(); v.hidden = true; f.hidden = true; key = ''; $('#st').textContent = r.kind === 'slate' ? r.text : 'PlayMode 24 returns shortly'; }
+  timer = setTimeout(tune, Math.max(400, Math.min((r.endsAt || now + 10000) - now + 120, 10000)));
+}
+v.addEventListener('ended', tune); v.addEventListener('error', () => setTimeout(tune, 3000));
+load(); const poll = setInterval(load, ((station && station.settings && station.settings.pollSeconds) || 30) * 1000);
+}
+</script>
+</body>
+</html>

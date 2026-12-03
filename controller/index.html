@@ -1,0 +1,821 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>PlayMode Station Controller</title>
+<link rel="icon" href="logo.png">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Anton&family=Montserrat:wght@400;500;600;700;800&display=swap">
+<style>
+/* VOICE work tool: a broadcast master-control desk, dense and calm, red only for what is on air
+   IDEA the station's MCR: programme monitor, rundown, media bins and a big take/interrupt control
+   PICTURE the live monitor with on-air rundown beside it; every other view is its working list
+   COLOUR near-black panels, ash text, brand red for on-air, orange for pending/unpublished, green for approved
+   TYPE Anton for screen titles and the clock, Montserrat for controls and lists
+   LAYOUT laptop: left rail nav, top status bar, two-column views; phone: rail becomes a top scroller, views stack */
+:root{color-scheme:dark;--bg:#0b0b0c;--p1:#141416;--p2:#1b1b1e;--p3:#232327;--line:#2c2c31;--ink:#f2efec;--ash:#a5a5ac;--ash2:#71717a;--red:#e3141c;--crim:#8e0b13;--org:#ff7a1a;--ok:#2fbf71}
+*{box-sizing:border-box;min-width:0}
+html,body{height:100%}
+body{margin:0;background:var(--bg);color:var(--ink);font:15px/1.5 Montserrat,system-ui,sans-serif;overflow-x:clip}
+button,input,select,textarea{font:inherit;color:inherit}
+button{cursor:pointer}
+:focus-visible{outline:3px solid var(--org);outline-offset:2px}
+.on-air{font-family:Anton,Impact,sans-serif;font-weight:400;letter-spacing:.01em;line-height:1.05}
+.app{display:grid;grid-template-columns:230px minmax(0,1fr);grid-template-rows:auto minmax(0,1fr);min-height:100%}
+.top{grid-column:1/-1;display:flex;align-items:center;gap:16px;padding:10px 18px;background:#000;border-bottom:1px solid var(--line);flex-wrap:wrap;position:sticky;top:0;z-index:20}
+.top img{height:38px;width:auto}
+.top .name{font-size:20px}
+.clock{font-size:26px;white-space:nowrap}
+.onair{display:flex;align-items:center;gap:10px;background:var(--p2);border:1px solid var(--line);border-radius:8px;padding:6px 12px;max-width:420px}
+.onair .lamp{background:var(--red);color:#fff;font-weight:800;font-size:12px;padding:3px 8px;border-radius:4px;white-space:nowrap}
+.onair .t{white-space:nowrap;overflow:hidden;text-overflow:ellipsis;font-weight:600}
+.spacer{flex:1}
+.dirty{color:var(--org);font-weight:700;font-size:14px}
+.who select{background:var(--p2);border:1px solid var(--line);border-radius:8px;padding:8px}
+nav.rail{background:var(--p1);border-right:1px solid var(--line);padding:12px 10px;display:flex;flex-direction:column;gap:2px}
+nav.rail a{display:flex;justify-content:space-between;align-items:center;padding:10px 12px;border-radius:8px;color:#d9d5d1;text-decoration:none;font-weight:600}
+nav.rail a:hover{background:var(--p2)}
+nav.rail a.cur{background:var(--p3);color:#fff;box-shadow:inset 3px 0 0 var(--red)}
+nav.rail .n{font-size:12px;background:var(--org);color:#1a0a00;border-radius:999px;padding:1px 7px;font-weight:800}
+main{padding:20px clamp(14px,2.5vw,28px) 60px}
+h1{margin:0 0 4px;font-size:clamp(28px,3vw,38px)}
+.sub{color:var(--ash);margin:0 0 18px}
+.cols{display:grid;grid-template-columns:minmax(0,1.5fr) minmax(0,1fr);gap:18px;align-items:start}
+.cols.even{grid-template-columns:minmax(0,1fr) minmax(0,1fr)}
+.panel{background:var(--p1);border:1px solid var(--line);border-radius:12px;padding:16px}
+.panel h2{margin:0 0 12px;font-size:22px}
+.panel h3{margin:14px 0 8px;font-size:15px}
+.stack>*+*{margin-top:18px}
+.mon{position:relative;aspect-ratio:16/9;background:#000;border-radius:10px;overflow:hidden;border:2px solid var(--red)}
+.mon video,.mon iframe{position:absolute;inset:0;width:100%;height:100%;border:0;object-fit:cover}
+.mon .slate{position:absolute;inset:0;display:grid;place-content:center;text-align:center;padding:20px;background:radial-gradient(circle,#3a070b,#000 70%);font:clamp(22px,3vw,34px)/1.1 Anton,sans-serif}
+.mon .tag{position:absolute;top:10px;left:10px;background:var(--red);font-weight:800;font-size:12px;padding:3px 8px;border-radius:4px}
+.mon [hidden]{display:none}
+.nowbox{display:grid;gap:4px;margin-top:12px}
+.nowbox .t{font-size:24px}
+.bar{height:6px;background:var(--p3);border-radius:6px;overflow:hidden}
+.bar i{display:block;height:100%;background:var(--org)}
+.muted{color:var(--ash)}
+.small{font-size:13px}
+.row{display:flex;gap:10px;align-items:center;flex-wrap:wrap}
+.grid2{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:10px}
+label{display:block;font-size:13px;font-weight:700;color:var(--ash);margin-bottom:4px}
+input[type=text],input[type=url],input[type=number],input[type=password],input[type=datetime-local],input[type=search],select,textarea{width:100%;min-height:44px;padding:9px 12px;border-radius:8px;border:1px solid #3a3a41;background:#0e0e10;font-size:16px}
+textarea{min-height:110px;resize:vertical}
+.chk{display:flex;align-items:center;gap:8px;font-weight:600;color:var(--ink);font-size:14px}
+.chk input{width:20px;height:20px}
+.btn{min-height:44px;padding:0 16px;border-radius:8px;border:1px solid #3a3a41;background:var(--p3);font-weight:700;white-space:nowrap}
+.btn:hover{border-color:var(--ash2)}
+.btn.red{background:var(--red);border-color:var(--red);color:#fff}
+.btn.org{background:var(--org);border-color:var(--org);color:#1a0a00}
+.btn.ok{background:var(--ok);border-color:var(--ok);color:#03170b}
+.btn.ghost{background:transparent}
+.btn.sm{min-height:36px;padding:0 10px;font-size:13px}
+.big-take{width:100%;min-height:60px;font-size:20px;font-family:Anton,sans-serif;letter-spacing:.02em}
+.list{display:flex;flex-direction:column}
+.li{display:grid;grid-template-columns:auto minmax(0,1fr) auto;gap:12px;align-items:center;padding:10px 4px;border-bottom:1px solid var(--line)}
+.li:last-child{border-bottom:0}
+.li .time{font:22px/1 Anton,sans-serif;color:var(--ash);white-space:nowrap}
+.li.now{background:linear-gradient(90deg,rgba(227,20,28,.18),transparent)}
+.li.now .time{color:#fff}
+.thumb{width:96px;aspect-ratio:16/9;object-fit:cover;border-radius:6px;background:var(--p3)}
+.ttl{font-weight:700}
+.meta{font-size:13px;color:var(--ash)}
+.badge{display:inline-block;font-size:11.5px;font-weight:800;padding:2px 7px;border-radius:4px;background:var(--p3);color:#ddd;margin-right:4px;white-space:nowrap}
+.badge.c{background:#3a2a0e;color:#ffc47a}
+.badge.p{background:var(--org);color:#1a0a00}
+.badge.r{background:var(--red);color:#fff}
+.badge.g{background:#123a24;color:#8ff0b8}
+.tbl{width:100%;border-collapse:collapse;font-size:14px}
+.tbl th{text-align:left;color:var(--ash);font-size:12.5px;padding:8px;border-bottom:1px solid var(--line)}
+.tbl td{padding:8px;border-bottom:1px solid var(--line);vertical-align:middle}
+.tbl td.num{text-align:right;white-space:nowrap;font-variant-numeric:tabular-nums}
+.scroll{overflow-x:auto}
+.toolbar{display:flex;gap:10px;flex-wrap:wrap;margin-bottom:12px}
+.toolbar input[type=search]{flex:1 1 220px;width:auto}
+.toolbar select{width:auto}
+.pl-items .li{grid-template-columns:28px 96px minmax(0,1fr) auto}
+.pl-items .li[draggable=true]{cursor:grab}
+.pl-items .li.over{box-shadow:inset 0 3px 0 var(--org)}
+.handle{color:var(--ash2);font-size:18px;text-align:center}
+.timeline{display:grid;gap:6px}
+.tl-day{display:grid;grid-template-columns:70px minmax(0,1fr);gap:10px;align-items:center}
+.tl-track{position:relative;height:30px;background:var(--p2);border-radius:6px;overflow:hidden}
+.tl-blk{position:absolute;top:3px;bottom:3px;border-radius:4px;background:var(--crim);border:1px solid var(--red);font-size:11.5px;font-weight:700;padding:0 6px;white-space:nowrap;overflow:hidden;display:flex;align-items:center}
+.tl-int{position:absolute;top:0;bottom:0;background:repeating-linear-gradient(45deg,var(--org) 0 4px,transparent 4px 8px);opacity:.8}
+.tl-now{position:absolute;top:0;bottom:0;width:2px;background:#fff}
+.hours{display:grid;grid-template-columns:70px minmax(0,1fr);gap:10px;font-size:11px;color:var(--ash2)}
+.hours div:last-child{display:flex;justify-content:space-between}
+.notice{background:#2a1a06;border:1px solid #6b4310;color:#ffd7a6;border-radius:10px;padding:10px 14px;font-size:14px;margin-bottom:16px}
+.notice.red{background:#2a0709;border-color:#6b1016;color:#ffc2c2}
+.empty{color:var(--ash);padding:18px;text-align:center;border:1px dashed var(--line);border-radius:10px}
+.adprev img{max-width:100%;height:auto;border-radius:6px;display:block}
+.cards{display:grid;grid-template-columns:repeat(auto-fill,minmax(250px,1fr));gap:12px}
+.card{background:var(--p2);border:1px solid var(--line);border-radius:10px;padding:12px}
+pre.json{max-height:300px;overflow:auto;background:#060607;border:1px solid var(--line);border-radius:8px;padding:12px;font-size:12px;white-space:pre-wrap;overflow-wrap:anywhere}
+.toast{position:fixed;bottom:18px;left:50%;transform:translateX(-50%);background:#fff;color:#000;font-weight:700;padding:10px 16px;border-radius:8px;z-index:50;display:none}
+@media(max-width:900px){.app{grid-template-columns:minmax(0,1fr)}nav.rail{flex-direction:row;overflow-x:auto;border-right:0;border-bottom:1px solid var(--line);position:sticky;top:0}nav.rail a{flex:none}.cols,.cols.even{grid-template-columns:minmax(0,1fr)}.onair{max-width:100%}}
+@media(max-width:600px){.grid2{grid-template-columns:minmax(0,1fr)}.top .name{display:none}.clock{font-size:22px}.pl-items .li{grid-template-columns:24px 64px minmax(0,1fr)}.pl-items .li .acts{grid-column:2/-1}.thumb{width:64px}.li{grid-template-columns:auto minmax(0,1fr)}.li .acts{grid-column:1/-1}.tbl{font-size:13px}}
+</style>
+</head>
+<body>
+<div class="app">
+  <header class="top">
+    <img src="logo.png" alt="PlayMode Africa" width="510" height="261">
+    <span class="name on-air">Station Controller</span>
+    <span class="clock on-air" id="clock">--:--:--</span>
+    <div class="onair"><span class="lamp">ON AIR</span><span class="t" id="topNow">…</span></div>
+    <span class="spacer"></span>
+    <span class="dirty" id="dirty" hidden>Unpublished changes</span>
+    <a class="btn org" href="#publish" style="display:inline-flex;align-items:center;text-decoration:none">Publish</a>
+    <div class="who"><label for="who" style="position:absolute;left:-9999px">Signed in as</label><select id="who"></select></div>
+  </header>
+  <nav class="rail" id="rail"></nav>
+  <main id="view" tabindex="-1"></main>
+</div>
+<div class="toast" id="toast" role="status"></div>
+<script src="playout.js"></script>
+<script src="social.js"></script>
+<script>
+{
+const E = window.PlayoutEngine;
+const $ = s => document.querySelector(s);
+const esc = s => String(s ?? '').replace(/[&<>"']/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const uid = p => p + '-' + Math.random().toString(36).slice(2, 9);
+const nowISO = () => toISO(Date.now());
+// Lagos is UTC+01:00 all year (no daylight saving), so times are stored with an explicit +01:00
+function toISO(ms){ const d = new Date(ms + 3600e3); return d.toISOString().slice(0, 19) + '+01:00'; }
+function fromLocalInput(v){ return v ? v + (v.length === 16 ? ':00' : '') + '+01:00' : null; }
+function toLocalInput(iso){ return iso ? toISO(Date.parse(iso)).slice(0, 16) : ''; }
+function fmt(iso, withDay){ if (!iso) return '—'; return E.lagosTime(Date.parse(iso), withDay ? {weekday:'short', day:'numeric', month:'short'} : {}); }
+function toast(msg){ const t = $('#toast'); t.textContent = msg; t.style.display = 'block'; clearTimeout(toast.h); toast.h = setTimeout(() => t.style.display = 'none', 2600); }
+
+const CATS = ['Music','Culture','News','Weather','Sports','Movies','Talk','Faith','Promo','Ad'];
+const ROLES = ['Owner','Staff','Claude'];
+const VIEWS = [['monitor','Monitor'],['library','Media library'],['playlists','Playlists'],['schedule','Schedule'],['interrupts','Interrupts'],['ads','Ads'],['site','Ticker & site'],['youtube','YouTube & relay'],['social','Social'],['claude','Claude desk'],['publish','Publish'],['activity','Activity'],['team','Team']];
+
+/* ---------------- data store ----------------
+   Static mode: the draft lives in this browser (localStorage) and goes live when you Publish station.json.
+   Backend mode later: swap Store.load/Store.save for API calls; the views stay the same. */
+const Store = {
+  key: 'pm-station-draft', s: null, source: '', published: null,
+  async load(){
+    let draft = null;
+    try { draft = JSON.parse(localStorage.getItem(this.key) || 'null'); } catch (e) {}
+    const tries = [];
+    const site = draft?.settings?.siteUrl || 'https://playmodeafrica.netlify.app';
+    if (!location.hostname.endsWith(new URL(site).hostname)) tries.push([site.replace(/\/$/, '') + '/station.json', 'Published site']);
+    tries.push(['station.json', 'Controller copy']);
+    for (const [u, name] of tries) {
+      try { const r = await fetch(u + '?t=' + Date.now(), {cache:'no-store'}); if (r.ok) { this.published = await r.json(); this.source = name + ' (' + u + ')'; break; } } catch (e) {}
+    }
+    this.s = draft || structuredClone(this.published || EMPTY);
+    if (draft) this.source = 'Draft in this browser';
+  },
+  save(action){
+    this.s.updated = nowISO(); this.s.updatedBy = user().name;
+    if (action) { this.s.log = this.s.log || []; this.s.log.unshift({t: nowISO(), who: user().name, action}); this.s.log = this.s.log.slice(0, 500); }
+    try { localStorage.setItem(this.key, JSON.stringify(this.s)); } catch (e) { toast('Could not save in this browser'); }
+    render(); tick();
+  },
+  isDirty(){ return !this.published || JSON.stringify(stripMeta(this.s)) !== JSON.stringify(stripMeta(this.published)); },
+  discard(){ try { localStorage.removeItem(this.key); } catch (e) {} this.s = structuredClone(this.published || EMPTY); render(); tick(); }
+};
+function stripMeta(x){ const c = structuredClone(x || {}); delete c.updated; delete c.updatedBy; delete c.log; return c; }
+const EMPTY = {version:1, settings:{channelName:'PlayMode 24', siteUrl:'https://playmodeafrica.netlify.app', timezone:'Africa/Lagos', pollSeconds:60, youtube:{channelId:'', mode:'uploads', liveVideoId:''}, autoAir:['Weather','Promo']}, library:[], playlists:[], schedule:[], interrupts:[], ads:[], ticker:[], requests:[], log:[]};
+const S = () => Store.s;
+const lib = id => S().library.find(m => m.id === id);
+const pl = id => S().playlists.find(p => p.id === id);
+
+/* ---------------- team (attribution only in static mode) ---------------- */
+let team = [{name:'Ifeanyi', role:'Owner'},{name:'Staff', role:'Staff'},{name:'Claude', role:'Claude'}];
+try { team = JSON.parse(localStorage.getItem('pm-team') || 'null') || team; } catch (e) {}
+let me = 0; try { me = +(localStorage.getItem('pm-me') || 0); } catch (e) {}
+const user = () => team[me] || team[0];
+function renderWho(){ $('#who').innerHTML = team.map((t, i) => `<option value="${i}" ${i===me?'selected':''}>${esc(t.name)} · ${esc(t.role)}</option>`).join(''); }
+$('#who').addEventListener('change', e => { me = +e.target.value; try { localStorage.setItem('pm-me', me); } catch (err) {} toast('Signed in as ' + user().name); });
+
+/* ---------------- media URLs for the monitor ---------------- */
+let mediaBase = '';
+async function probeMedia(){
+  const m = S().library.find(x => x.type === 'mp4' && !/^https?:/.test(x.src));
+  if (!m) return;
+  try { const r = await fetch(m.src, {method:'HEAD'}); if (r.ok) { mediaBase = ''; return; } } catch (e) {}
+  mediaBase = (S().settings.siteUrl || '').replace(/\/$/, '') + '/';
+}
+const src = p => /^(https?:|blob:|data:)/.test(p || '') ? p : mediaBase + (p || '');
+const thumbOf = m => m.thumb ? src(m.thumb) : (m.type === 'youtube' && E.ytId(m.src) ? `https://i.ytimg.com/vi/${E.ytId(m.src)}/mqdefault.jpg` : 'logo.png');
+
+/* ---------------- routing ---------------- */
+let view = 'monitor';
+function route(){ const h = location.hash.slice(1); view = VIEWS.some(v => v[0] === h) ? h : 'monitor'; render(); }
+window.addEventListener('hashchange', route);
+function renderRail(){
+  const pend = S().library.filter(m => m.status === 'pending').length + (S().requests || []).filter(r => r.status === 'open').length;
+  $('#rail').innerHTML = VIEWS.map(([id, name]) => `<a href="#${id}" class="${id===view?'cur':''}">${name}${id==='claude' && pend ? `<span class="n">${pend}</span>` : ''}${id==='publish' && Store.isDirty() ? '<span class="n">!</span>' : ''}</a>`).join('');
+}
+function render(){
+  if (!Store.s) return;
+  renderRail(); renderWho();
+  $('#dirty').hidden = !Store.isDirty();
+  viewClick = null; const v = $('#view'); v.innerHTML = (Views[view] || Views.monitor)();
+  (Binds[view] || (() => {}))();
+}
+const draftNote = () => Store.isDirty() ? `<div class="notice">Changes are saved as a draft in this browser. Viewers see them after you <a href="#publish" style="color:inherit;font-weight:800">publish</a>.</div>` : '';
+
+/* ---------------- shared bits ---------------- */
+function mediaOptions(sel){ return S().library.map(m => `<option value="${esc(m.id)}" ${m.id===sel?'selected':''}>${esc(m.title)} (${E.fmtDur(m.dur)})</option>`).join(''); }
+function plOptions(sel){ return S().playlists.map(p => `<option value="${esc(p.id)}" ${p.id===sel?'selected':''}>${esc(p.name)}</option>`).join(''); }
+function plDur(p){ return p.items.reduce((s, id) => s + ((lib(id) || {}).dur || 0), 0); }
+function statusBadge(m){ return m.status === 'pending' ? '<span class="badge p">Awaiting approval</span>' : m.status === 'rejected' ? '<span class="badge r">Rejected</span>' : ''; }
+
+const Views = {}, Binds = {};
+let viewClick = null;
+const onView = fn => { viewClick = fn; };
+document.getElementById('view').addEventListener('click', e => { if (viewClick) viewClick(e); });
+
+/* ================= MONITOR ================= */
+Views.monitor = () => `
+  <h1 class="on-air">Monitor</h1><p class="sub">What PlayMode 24 viewers see right now, with the rundown and the interrupt control.</p>
+  ${draftNote()}
+  <div class="cols">
+    <div class="stack">
+      <div class="panel">
+        <div class="mon" id="mon"><video id="mv" muted playsinline autoplay></video><iframe id="mf" hidden title="Programme monitor" allow="autoplay"></iframe><div class="slate" id="ms" hidden></div><span class="tag">PGM · PlayMode 24</span></div>
+        <div class="nowbox"><span class="muted small" id="mLabel">On air</span><span class="t on-air" id="mTitle">…</span><span class="muted small" id="mMeta"></span><div class="bar"><i id="mBar" style="width:0"></i></div></div>
+        <div class="row" style="margin-top:10px"><button class="btn sm" id="monMute">Unmute monitor</button><span class="muted small">The monitor follows this browser's draft, so you can check a change before publishing it.</span></div>
+      </div>
+      <div class="panel"><h2 class="on-air">Today at a glance</h2><div id="tl"></div></div>
+    </div>
+    <div class="stack">
+      <div class="panel" id="intrPanel"></div>
+      <div class="panel"><h2 class="on-air">Rundown</h2><div class="list" id="rundown"></div></div>
+    </div>
+  </div>`;
+Binds.monitor = () => {
+  monTune(); renderTimeline($('#tl'), 1); renderIntrPanel();
+  $('#monMute').addEventListener('click', e => { const v = $('#mv'); v.muted = !v.muted; e.target.textContent = v.muted ? 'Unmute monitor' : 'Mute monitor'; v.play().catch(()=>{}); });
+};
+let monTimer = null, monKey = '';
+function monTune(){
+  clearTimeout(monTimer); if (!Store.s || view !== 'monitor' || !$('#mv')) return;
+  const now = Date.now(), r = E.resolve(S(), now), v = $('#mv'), f = $('#mf'), sl = $('#ms');
+  sl.hidden = r.kind === 'media';
+  if (r.kind === 'media') {
+    const m = r.media, key = m.id + (r.cycle || 0) + (r.index || 0) + (r.interrupt?.id || '');
+    if (m.type === 'youtube') { v.pause(); v.hidden = true; f.hidden = false; if (key !== monKey) f.src = `https://www.youtube.com/embed/${E.ytId(m.src)}?start=${Math.floor(r.offset)}&autoplay=1&mute=1&controls=0`; }
+    else { f.hidden = true; v.hidden = false; const want = new URL(src(m.src), location.href).href;
+      if (v.src !== want) { v.src = want; v.addEventListener('loadedmetadata', () => { v.currentTime = E.resolve(S(), Date.now()).offset || 0; v.play().catch(()=>{}); }, {once:true}); }
+      else if (Math.abs(v.currentTime - r.offset) > 2.5) v.currentTime = r.offset; v.play().catch(()=>{}); }
+    monKey = key;
+    $('#mLabel').textContent = r.interrupt ? 'Interrupt on air' : 'On air · ' + (pl(r.block.playlistId)?.name || '');
+    $('#mTitle').textContent = m.title; $('#mMeta').textContent = `${m.category || ''} · ${E.fmtDur(r.offset)} of ${E.fmtDur(m.dur)} · ends ${E.lagosTime(r.endsAt)}`;
+    $('#mBar').style.width = (r.offset / m.dur * 100).toFixed(1) + '%';
+  } else {
+    v.pause(); v.hidden = true; f.hidden = true; monKey = '';
+    sl.textContent = r.kind === 'slate' ? r.text : 'Nothing scheduled (off air)';
+    $('#mLabel').textContent = r.kind === 'slate' ? 'Interrupt on air' : 'Off air'; $('#mTitle').textContent = r.kind === 'slate' ? 'Slate' : 'Off air';
+    $('#mMeta').textContent = r.endsAt ? 'Until ' + E.lagosTime(r.endsAt) : ''; $('#mBar').style.width = '0';
+  }
+  const rows = [];
+  if (r.kind === 'media') rows.push({t: Date.now() - r.offset * 1000, m: r.media, now: true});
+  (r.next || []).forEach(n => rows.push({t: n.at, m: n.media}));
+  $('#rundown').innerHTML = rows.length ? rows.map(x => `<div class="li ${x.now?'now':''}"><span class="time">${E.lagosTime(x.t)}</span><div><div class="ttl">${x.now?'<span class="badge r">ON AIR</span>':''}${esc(x.m.title)}</div><div class="meta">${esc(x.m.category || '')} · ${E.fmtDur(x.m.dur)}</div></div><span></span></div>`).join('') : '<div class="empty">Nothing coming up. Schedule a playlist to fill the air.</div>';
+  monTimer = setTimeout(monTune, Math.max(500, Math.min((r.endsAt || now + 10000) - now + 150, 10000)));
+}
+function renderIntrPanel(){
+  const a = E.activeInterrupt(S(), Date.now());
+  $('#intrPanel').innerHTML = a ? `
+    <h2 class="on-air" style="color:var(--org)">Interrupt on air</h2>
+    <p><b>${esc(a.mediaId ? (lib(a.mediaId)?.title || 'Clip') : 'Slate: ' + a.slate)}</b><br><span class="muted small">Since ${fmt(a.start)} · ${a.end ? 'until ' + fmt(a.end) : 'until cleared'} · then ${a.resume === 'shift' ? 'resume where we left off' : 'rejoin the schedule live'}</span></p>
+    <button class="btn red big-take" id="endIntr">End interrupt now</button>` : `
+    <h2 class="on-air">Interrupt</h2>
+    <div class="grid2">
+      <div><label for="iWhat">Put on air</label><select id="iWhat"><option value="">Slate (text card)</option>${mediaOptions('')}</select></div>
+      <div><label for="iLen">For</label><select id="iLen"><option value="5">5 minutes</option><option value="15">15 minutes</option><option value="30">30 minutes</option><option value="60">1 hour</option><option value="0" selected>Until I end it</option></select></div>
+    </div>
+    <div style="margin-top:10px"><label for="iSlate">Slate text</label><input id="iSlate" type="text" value="We'll be right back"></div>
+    <div style="margin-top:10px"><label for="iRes">Afterwards</label><select id="iRes"><option value="shift">Resume where we left off</option><option value="skip">Rejoin the schedule as if live</option></select></div>
+    <button class="btn red big-take" id="take" style="margin-top:12px">Take to air now</button>`;
+  if (a) $('#endIntr').addEventListener('click', () => { a.end = nowISO(); Store.save('Ended interrupt'); toast('Interrupt ended'); });
+  else $('#take').addEventListener('click', () => {
+    const mins = +$('#iLen').value, id = $('#iWhat').value;
+    S().interrupts.push({id: uid('i'), start: nowISO(), end: mins ? toISO(Date.now() + mins * 60e3) : null, mediaId: id || null, slate: $('#iSlate').value.trim() || "We'll be right back", resume: $('#iRes').value, by: user().name});
+    Store.save('Interrupted with ' + (id ? lib(id).title : 'slate "' + $('#iSlate').value.trim() + '"')); toast('On air. Publish to send it to viewers.');
+  });
+}
+function renderTimeline(el, days){
+  const start = Date.parse(toISO(Date.now()).slice(0, 10) + 'T00:00:00+01:00'), H = 24 * 3600e3, now = Date.now();
+  let html = `<div class="hours"><span></span><div><span>00</span><span>06</span><span>12</span><span>18</span><span>24</span></div></div><div class="timeline">`;
+  for (let d = 0; d < days; d++) {
+    const a = start + d * H, b = a + H;
+    const blks = S().schedule.filter(x => !x.disabled && Date.parse(x.start) < b && (!x.end || Date.parse(x.end) > a)).sort((x, y) => Date.parse(x.start) - Date.parse(y.start));
+    let bars = '';
+    blks.forEach((x, i) => { const later = blks.slice(i + 1).find(y => Date.parse(y.start) > Date.parse(x.start)); const s = Math.max(a, Date.parse(x.start)), e = Math.min(b, x.end ? Date.parse(x.end) : b, later ? Date.parse(later.start) : b); if (e > s) bars += `<div class="tl-blk" style="left:${(s - a) / H * 100}%;width:${(e - s) / H * 100}%" title="${esc(pl(x.playlistId)?.name || '')}">${esc(pl(x.playlistId)?.name || 'Playlist')}</div>`; });
+    S().interrupts.filter(i => !i.cancelled).forEach(i => { const s = Math.max(a, Date.parse(i.start)), e = Math.min(b, i.end ? Date.parse(i.end) : Math.max(now, s + 60e3)); if (e > s) bars += `<div class="tl-int" style="left:${(s - a) / H * 100}%;width:${Math.max(0.3, (e - s) / H * 100)}%" title="Interrupt"></div>`; });
+    if (now >= a && now < b) bars += `<div class="tl-now" style="left:${(now - a) / H * 100}%"></div>`;
+    html += `<div class="tl-day"><span class="small muted">${E.lagosTime(a + 1, {weekday:'short', day:'numeric', hour:undefined, minute:undefined})}</span><div class="tl-track">${bars}</div></div>`;
+  }
+  el.innerHTML = html + '</div><p class="muted small" style="margin:8px 0 0">Red: scheduled playlists · striped orange: interrupts · white line: now.</p>';
+}
+
+/* ================= LIBRARY ================= */
+let libQ = '', libCat = '', libSrc = '', editId = null;
+Views.library = () => {
+  const items = S().library.filter(m => (!libQ || (m.title + ' ' + (m.tags || []).join(' ')).toLowerCase().includes(libQ.toLowerCase())) && (!libCat || m.category === libCat) && (!libSrc || m.source === libSrc));
+  const e = editId ? lib(editId) : null;
+  return `<h1 class="on-air">Media library</h1><p class="sub">${S().library.length} items · ${E.fmtDur(S().library.reduce((s, m) => s + m.dur, 0))} of programming.</p>${draftNote()}
+  <div class="cols">
+    <div class="panel">
+      <div class="toolbar"><input type="search" id="lq" placeholder="Search titles and tags" value="${esc(libQ)}" aria-label="Search library">
+        <select id="lc" aria-label="Category"><option value="">All categories</option>${CATS.map(c => `<option ${c===libCat?'selected':''}>${c}</option>`).join('')}</select>
+        <select id="ls" aria-label="Source"><option value="">Everyone</option><option value="staff" ${libSrc==='staff'?'selected':''}>Staff</option><option value="claude" ${libSrc==='claude'?'selected':''}>Claude</option></select></div>
+      <div class="list">${items.length ? items.map(m => `<div class="li" style="grid-template-columns:96px minmax(0,1fr) auto"><img class="thumb" src="${esc(thumbOf(m))}" alt="" loading="lazy"><div><div class="ttl">${esc(m.title)}</div><div class="meta">${statusBadge(m)}<span class="badge">${esc(m.category || '—')}</span>${m.source==='claude'?'<span class="badge c">Claude</span>':''}${m.youtube?.post ? (m.youtube.status==='uploaded'?'<span class="badge g">On YouTube</span>':'<span class="badge p">YouTube queued</span>') : ''}${esc(m.type === 'youtube' ? 'YouTube' : 'Video file')} · ${E.fmtDur(m.dur)}${(m.tags||[]).length ? ' · ' + esc(m.tags.join(', ')) : ''}</div></div><div class="row acts"><button class="btn sm" data-edit="${esc(m.id)}">Edit</button><button class="btn sm ghost" data-del="${esc(m.id)}">Delete</button></div></div>`).join('') : '<div class="empty">No items match.</div>'}</div>
+    </div>
+    <div class="stack">
+      <div class="panel"><h2 class="on-air">${e ? 'Edit item' : 'Add an item'}</h2>
+        <div class="grid2"><div><label for="mType">Type</label><select id="mType"><option value="mp4" ${e?.type!=='youtube'?'selected':''}>Video file (MP4)</option><option value="youtube" ${e?.type==='youtube'?'selected':''}>YouTube video</option></select></div>
+        <div><label for="mCat">Category</label><select id="mCat">${CATS.map(c => `<option ${c===(e?.category||'Music')?'selected':''}>${c}</option>`).join('')}</select></div></div>
+        <div style="margin-top:10px"><label for="mSrc">Video link or file path</label><input id="mSrc" type="text" placeholder="https://youtu.be/… or media/my-show.mp4" value="${esc(e?.src || '')}"></div>
+        <div style="margin-top:10px"><label for="mFile">Or pick a video file to read its length and name</label><input id="mFile" type="file" accept="video/*"></div>
+        <div class="grid2" style="margin-top:10px"><div><label for="mTitle">Title</label><input id="mTitle" type="text" value="${esc(e?.title || '')}"></div><div><label for="mArtist">Artist or presenter</label><input id="mArtist" type="text" value="${esc(e?.artist || '')}"></div></div>
+        <div class="grid2" style="margin-top:10px"><div><label for="mDur">Length (m:ss)</label><input id="mDur" type="text" placeholder="3:45" value="${e ? E.fmtDur(e.dur) : ''}"></div><div><label for="mTags">Tags</label><input id="mTags" type="text" placeholder="highlife, live" value="${esc((e?.tags || []).join(', '))}"></div></div>
+        <div style="margin-top:10px"><label for="mThumb">Thumbnail (optional)</label><input id="mThumb" type="text" placeholder="media/my-show.jpg" value="${esc(e?.thumb || '')}"></div>
+        <div class="grid2" style="margin-top:10px"><div><label for="mRights">Rights</label><select id="mRights"><option value="own" ${(e?.rights||'own')==='own'?'selected':''}>Ours (PlayMode made it)</option><option value="licensed" ${e?.rights==='licensed'?'selected':''}>Licensed / artist's permission</option><option value="link" ${e?.rights==='link'?'selected':''}>Not ours: link posts only</option></select></div><div><label for="mSoc">Social posting</label><select id="mSoc"><option value="auto" ${(e?.social||'auto')==='auto'?'selected':''}>Follow the category rule</option><option value="always" ${e?.social==='always'?'selected':''}>Always post</option><option value="never" ${e?.social==='never'?'selected':''}>Never post</option></select></div></div>
+        <div class="row" style="margin-top:10px"><label class="chk"><input type="checkbox" id="mYT" ${e?.youtube?.post ? 'checked' : ''}> Also post to YouTube</label><select id="mYTp" style="width:auto" aria-label="YouTube visibility"><option value="public">Public</option><option value="unlisted" ${e?.youtube?.privacy==='unlisted'?'selected':''}>Unlisted</option><option value="private" ${e?.youtube?.privacy==='private'?'selected':''}>Private</option></select></div>
+        <div class="row" style="margin-top:12px"><button class="btn red" id="mSave">${e ? 'Save changes' : 'Add to library'}</button>${e ? '<button class="btn ghost" id="mCancel">Cancel</button>' : ''}<span class="muted small" id="mHint"></span></div>
+        <p class="muted small">Video files: copy them into the site's <b>media</b> folder before publishing, or paste a full link to where they're hosted.</p>
+      </div>
+      <div class="panel"><h2 class="on-air">Bulk import</h2><p class="muted small" style="margin-top:0">One per line: <b>link | title | length | category | artist</b>. Ideal for loading 200 music videos at once.</p>
+        <label for="bulk">Lines to import</label><textarea id="bulk" placeholder="https://youtu.be/xxxxxxxxxxx | Song title | 3:45 | Music"></textarea>
+        <div class="row" style="margin-top:10px"><label class="chk"><input type="checkbox" id="bulkPl"> Also add them to a new playlist</label></div>
+        <button class="btn org" id="bulkGo" style="margin-top:10px">Import</button><div class="muted small" id="bulkMsg" aria-live="polite"></div></div>
+    </div>
+  </div>`;
+};
+Binds.library = () => {
+  $('#lq').addEventListener('input', e => { libQ = e.target.value; const p = e.target.selectionStart; render(); const q = $('#lq'); q.focus(); q.setSelectionRange(p, p); });
+  $('#lc').addEventListener('change', e => { libCat = e.target.value; render(); });
+  $('#ls').addEventListener('change', e => { libSrc = e.target.value; render(); });
+  onView(e => {
+    const ed = e.target.closest('[data-edit]'), del = e.target.closest('[data-del]');
+    if (ed) { editId = ed.dataset.edit; render(); }
+    if (del) { const m = lib(del.dataset.del); const used = S().playlists.filter(p => p.items.includes(m.id)).length;
+      if (del.dataset.sure !== '1') { del.dataset.sure = '1'; del.textContent = used ? `In ${used} playlist(s). Delete?` : 'Confirm delete'; return; }
+      S().library = S().library.filter(x => x.id !== m.id); S().playlists.forEach(p => p.items = p.items.filter(i => i !== m.id)); Store.save('Deleted "' + m.title + '"'); }
+  });
+  $('#mFile').addEventListener('change', e => { const f = e.target.files[0]; if (!f) return; const u = URL.createObjectURL(f), v = document.createElement('video'); v.preload = 'metadata'; v.src = u;
+    v.onloadedmetadata = () => { $('#mDur').value = E.fmtDur(v.duration); if (!$('#mTitle').value) $('#mTitle').value = f.name.replace(/\.[^.]+$/, '').replace(/[-_]+/g, ' '); if (!$('#mSrc').value) $('#mSrc').value = 'media/' + f.name; $('#mType').value = 'mp4'; $('#mHint').textContent = 'Length read from file.'; URL.revokeObjectURL(u); }; });
+  $('#mSrc').addEventListener('change', e => { const v = e.target.value.trim(); if (E.ytId(v) && /you/.test(v)) $('#mType').value = 'youtube';
+    if ($('#mType').value === 'mp4' && v && !$('#mDur').value) { const t = document.createElement('video'); t.preload = 'metadata'; t.src = src(v); t.onloadedmetadata = () => { $('#mDur').value = E.fmtDur(t.duration); $('#mHint').textContent = 'Length read from the video.'; }; } });
+  $('#mSave').addEventListener('click', () => {
+    const type = $('#mType').value, s = $('#mSrc').value.trim(), title = $('#mTitle').value.trim(), dur = E.parseDur($('#mDur').value);
+    if (!s || !title || !dur) { $('#mHint').textContent = 'Add a link, a title and a length.'; return; }
+    if (type === 'youtube' && !E.ytId(s)) { $('#mHint').textContent = 'That doesn’t look like a YouTube video link.'; return; }
+    const prevYT = editId ? lib(editId).youtube : null;
+    const data = {type, src: s, title, dur, artist: $('#mArtist').value.trim(), rights: $('#mRights').value, social: $('#mSoc').value, category: $('#mCat').value, tags: $('#mTags').value.split(',').map(x => x.trim()).filter(Boolean), thumb: $('#mThumb').value.trim(),
+      youtube: $('#mYT').checked ? {post: true, privacy: $('#mYTp').value, status: prevYT?.status || (type === 'youtube' ? 'uploaded' : 'queued'), url: prevYT?.url || (type === 'youtube' ? s : '')} : null};
+    if (editId) { Object.assign(lib(editId), data); Store.save('Edited "' + title + '"'); editId = null; }
+    else { S().library.unshift({id: uid('m'), ...data, source: user().role === 'Claude' ? 'claude' : 'staff', status: 'ready', added: nowISO(), addedBy: user().name}); Store.save('Added "' + title + '" to the library'); }
+    toast('Saved');
+  });
+  if ($('#mCancel')) $('#mCancel').addEventListener('click', () => { editId = null; render(); });
+  $('#bulkGo').addEventListener('click', () => {
+    const lines = $('#bulk').value.split('\n').map(l => l.trim()).filter(Boolean); const added = [], bad = [];
+    lines.forEach((l, i) => { const [link, title, dur, cat, artist] = l.split('|').map(x => (x || '').trim()); const yt = E.ytId(link || ''); const d = E.parseDur(dur);
+      if (!link || !d) { bad.push(i + 1); return; }
+      const m = {id: uid('m'), type: yt && /you/.test(link) ? 'youtube' : 'mp4', src: link, title: title || (yt ? 'YouTube ' + yt : link.split('/').pop()), dur: d, category: CATS.includes(cat) ? cat : 'Music', artist: artist || '', rights: yt && /you/.test(link) ? 'link' : 'own', social: 'auto', tags: [], source: user().role === 'Claude' ? 'claude' : 'staff', status: 'ready', added: toISO(Date.now() + i), addedBy: user().name};
+      S().library.unshift(m); added.push(m.id); });
+    if (!added.length) { $('#bulkMsg').textContent = 'Nothing imported. Each line needs a link and a length.'; return; }
+    if ($('#bulkPl').checked) S().playlists.unshift({id: uid('p'), name: 'Imported ' + fmt(nowISO(), true), items: added.slice().reverse()});
+    Store.save(`Imported ${added.length} items` + ($('#bulkPl').checked ? ' into a new playlist' : ''));
+    toast(`Imported ${added.length}` + (bad.length ? `, skipped line ${bad.join(', ')}` : ''));
+  });
+};
+
+/* ================= PLAYLISTS ================= */
+let curPl = null, plPick = '';
+Views.playlists = () => {
+  if (!curPl || !pl(curPl)) curPl = S().playlists[0]?.id || null;
+  const p = curPl ? pl(curPl) : null;
+  const pick = S().library.filter(m => m.status !== 'rejected' && (!plPick || m.title.toLowerCase().includes(plPick.toLowerCase()))).slice(0, 40);
+  return `<h1 class="on-air">Playlists</h1><p class="sub">Build running orders, sort them, then schedule them to play out non-stop.</p>${draftNote()}
+  <div class="cols" style="grid-template-columns:minmax(0,.8fr) minmax(0,1.6fr) minmax(0,1fr)">
+    <div class="panel"><h2 class="on-air">All playlists</h2>
+      <div class="list">${S().playlists.map(x => `<div class="li" style="grid-template-columns:minmax(0,1fr) auto;cursor:pointer;${x.id===curPl?'background:var(--p3)':''}" data-pl="${esc(x.id)}"><div><div class="ttl">${esc(x.name)}</div><div class="meta">${x.items.length} items · ${E.fmtDur(plDur(x))}</div></div><span>›</span></div>`).join('') || '<div class="empty">No playlists yet.</div>'}</div>
+      <div style="margin-top:12px"><label for="npName">New playlist</label><div class="row"><input id="npName" type="text" placeholder="Saturday music marathon" style="flex:1"><button class="btn red" id="npGo">Create</button></div></div>
+    </div>
+    <div class="panel">${p ? `
+      <div class="row" style="justify-content:space-between"><div style="flex:1"><label for="plName">Name</label><input id="plName" type="text" value="${esc(p.name)}"></div></div>
+      <p class="muted">${p.items.length} items · total ${E.fmtDur(plDur(p))} · drag to reorder</p>
+      <div class="row" style="margin-bottom:10px"><span class="muted small">Sort:</span><button class="btn sm" data-sort="title">A–Z</button><button class="btn sm" data-sort="shortest">Shortest first</button><button class="btn sm" data-sort="newest">Newest first</button><button class="btn sm" data-sort="shuffle">Shuffle</button><button class="btn sm" data-sort="reverse">Reverse</button></div>
+      <div class="list pl-items" id="plItems">${p.items.map((id, i) => { const m = lib(id); if (!m) return ''; return `<div class="li" draggable="true" data-i="${i}"><span class="handle" aria-hidden="true">⋮⋮</span><img class="thumb" src="${esc(thumbOf(m))}" alt="" loading="lazy"><div><div class="ttl">${i + 1}. ${esc(m.title)}</div><div class="meta">${statusBadge(m)}${esc(m.category || '')} · ${E.fmtDur(m.dur)}</div></div><div class="row acts"><button class="btn sm" data-up="${i}" aria-label="Move up">↑</button><button class="btn sm" data-down="${i}" aria-label="Move down">↓</button><button class="btn sm ghost" data-rm="${i}">Remove</button></div></div>`; }).join('') || '<div class="empty">Add items from the library on the right.</div>'}</div>
+      <div class="row" style="margin-top:12px"><a class="btn org" href="#schedule" id="plSched" style="display:inline-flex;align-items:center;text-decoration:none">Schedule this playlist</a><button class="btn ghost" id="plDel">Delete playlist</button></div>` : '<div class="empty">Create a playlist to start.</div>'}
+    </div>
+    <div class="panel"><h2 class="on-air">Add from library</h2><input type="search" id="plq" placeholder="Search" value="${esc(plPick)}" aria-label="Search library">
+      <div class="list" style="margin-top:8px">${pick.map(m => `<div class="li" style="grid-template-columns:minmax(0,1fr) auto"><div><div class="ttl">${esc(m.title)}</div><div class="meta">${esc(m.category || '')} · ${E.fmtDur(m.dur)}</div></div><button class="btn sm" data-add="${esc(m.id)}" ${p?'':'disabled'}>Add</button></div>`).join('')}</div>
+      ${p ? '<button class="btn sm" id="addAll" style="margin-top:10px">Add all shown</button>' : ''}</div>
+  </div>`;
+};
+Binds.playlists = () => {
+  const p = curPl ? pl(curPl) : null;
+  onView(e => {
+    const t = e.target.closest('[data-pl],[data-sort],[data-up],[data-down],[data-rm],[data-add]'); if (!t) return;
+    if (t.dataset.pl) { curPl = t.dataset.pl; render(); return; }
+    if (!p) return;
+    if (t.dataset.sort) { const k = t.dataset.sort, m = p.items.map(id => lib(id)).filter(Boolean);
+      if (k === 'title') m.sort((a, b) => a.title.localeCompare(b.title)); else if (k === 'shortest') m.sort((a, b) => a.dur - b.dur); else if (k === 'newest') m.sort((a, b) => Date.parse(b.added) - Date.parse(a.added)); else if (k === 'reverse') m.reverse(); else for (let i = m.length - 1; i > 0; i--) { const j = Math.floor(Math.random() * (i + 1)); [m[i], m[j]] = [m[j], m[i]]; }
+      p.items = m.map(x => x.id); Store.save(`Sorted "${p.name}" (${k})`); }
+    if (t.dataset.up) { const i = +t.dataset.up; if (i > 0) { [p.items[i - 1], p.items[i]] = [p.items[i], p.items[i - 1]]; Store.save(); } }
+    if (t.dataset.down) { const i = +t.dataset.down; if (i < p.items.length - 1) { [p.items[i + 1], p.items[i]] = [p.items[i], p.items[i + 1]]; Store.save(); } }
+    if (t.dataset.rm) { p.items.splice(+t.dataset.rm, 1); Store.save(`Removed an item from "${p.name}"`); }
+    if (t.dataset.add) { p.items.push(t.dataset.add); Store.save(`Added "${lib(t.dataset.add).title}" to "${p.name}"`); }
+  });
+  $('#npGo').addEventListener('click', () => { const n = $('#npName').value.trim(); if (!n) return; const np = {id: uid('p'), name: n, items: []}; S().playlists.unshift(np); curPl = np.id; Store.save('Created playlist "' + n + '"'); });
+  $('#plq').addEventListener('input', e => { plPick = e.target.value; const pos = e.target.selectionStart; render(); const q = $('#plq'); q.focus(); q.setSelectionRange(pos, pos); });
+  if (!p) return;
+  $('#plName').addEventListener('change', e => { p.name = e.target.value.trim() || p.name; Store.save('Renamed playlist to "' + p.name + '"'); });
+  $('#plDel').addEventListener('click', e => { const used = S().schedule.some(b => b.playlistId === p.id); if (e.target.dataset.sure !== '1') { e.target.dataset.sure = '1'; e.target.textContent = used ? 'It is scheduled. Delete anyway?' : 'Confirm delete'; return; } S().playlists = S().playlists.filter(x => x.id !== p.id); S().schedule = S().schedule.filter(b => b.playlistId !== p.id); curPl = null; Store.save('Deleted playlist "' + p.name + '"'); });
+  $('#plSched').addEventListener('click', () => { schedDraftPl = p.id; });
+  if ($('#addAll')) $('#addAll').addEventListener('click', () => { const ids = S().library.filter(m => m.status !== 'rejected' && (!plPick || m.title.toLowerCase().includes(plPick.toLowerCase()))).slice(0, 40).map(m => m.id); p.items.push(...ids); Store.save(`Added ${ids.length} items to "${p.name}"`); });
+  let from = null;
+  $('#plItems').querySelectorAll('[draggable]').forEach(row => {
+    row.addEventListener('dragstart', () => { from = +row.dataset.i; });
+    row.addEventListener('dragover', e => { e.preventDefault(); row.classList.add('over'); });
+    row.addEventListener('dragleave', () => row.classList.remove('over'));
+    row.addEventListener('drop', e => { e.preventDefault(); const to = +row.dataset.i; if (from === null || from === to) return; const [x] = p.items.splice(from, 1); p.items.splice(to, 0, x); Store.save(); });
+  });
+};
+
+/* ================= SCHEDULE ================= */
+let schedDraftPl = null;
+const ORDERS = [['listed','As listed'],['shuffle','Shuffle (same for every viewer)'],['title','A–Z'],['newest','Newest first'],['shortest','Shortest first'],['reverse','Reverse']];
+Views.schedule = () => {
+  const blocks = S().schedule.slice().sort((a, b) => Date.parse(b.start) - Date.parse(a.start));
+  return `<h1 class="on-air">Schedule</h1><p class="sub">Each block plays a playlist from its start time, looping non-stop until its end, the next block, or an interrupt.</p>${draftNote()}
+  <div class="panel" style="margin-bottom:18px"><h2 class="on-air">Next 7 days</h2><div id="tl7"></div></div>
+  <div class="cols">
+    <div class="panel"><h2 class="on-air">Blocks</h2><div class="scroll"><table class="tbl"><thead><tr><th>Playlist</th><th>Starts</th><th>Ends</th><th>Order</th><th></th></tr></thead><tbody>
+      ${blocks.map(b => { const p = pl(b.playlistId); const live = E.activeBlock(S(), Date.now())?.id === b.id; return `<tr style="${b.disabled?'opacity:.5':''}"><td><b>${esc(p?.name || 'Missing playlist')}</b>${live?' <span class="badge r">ON AIR</span>':''}<div class="meta">${p ? `${p.items.length} items · ${E.fmtDur(plDur(p))} per pass` : ''}${b.note ? ' · ' + esc(b.note) : ''}</div></td><td class="num">${fmt(b.start, true)}</td><td class="num">${b.end ? fmt(b.end, true) : 'Until interrupted'}</td><td>${esc((ORDERS.find(o => o[0] === b.order) || ORDERS[0])[1].split(' (')[0])}${b.loop === false ? ', once' : ', loops'}</td><td><div class="row"><button class="btn sm" data-tog="${esc(b.id)}">${b.disabled ? 'Enable' : 'Disable'}</button><button class="btn sm ghost" data-delb="${esc(b.id)}">Delete</button></div></td></tr>`; }).join('') || '<tr><td colspan="5"><div class="empty">Nothing scheduled.</div></td></tr>'}
+    </tbody></table></div></div>
+    <div class="panel"><h2 class="on-air">Schedule a playlist</h2>
+      <label for="bPl">Playlist</label><select id="bPl">${plOptions(schedDraftPl)}</select>
+      <div class="grid2" style="margin-top:10px"><div><label for="bStart">Starts (Lagos time)</label><input id="bStart" type="datetime-local" value="${toLocalInput(toISO(Math.ceil(Date.now() / 900e3) * 900e3))}"></div><div><label for="bEnd">Ends</label><input id="bEnd" type="datetime-local"></div></div>
+      <label class="chk" style="margin-top:8px"><input type="checkbox" id="bOpen" checked> Run non-stop until interrupted or replaced</label>
+      <div class="grid2" style="margin-top:10px"><div><label for="bOrder">Play order</label><select id="bOrder">${ORDERS.map(o => `<option value="${o[0]}">${o[1]}</option>`).join('')}</select></div><div><label for="bLoop">When it reaches the end</label><select id="bLoop"><option value="1">Start again (loop)</option><option value="0">Stop</option></select></div></div>
+      <div style="margin-top:10px"><label for="bNote">Note</label><input id="bNote" type="text" placeholder="Weekend music marathon"></div>
+      <p class="muted small" id="bCalc"></p>
+      <button class="btn red" id="bGo">Add to schedule</button></div>
+  </div>`;
+};
+Binds.schedule = () => {
+  renderTimeline($('#tl7'), 7);
+  const calc = () => { const p = pl($('#bPl').value); if (!p) { $('#bCalc').textContent = 'Create a playlist first.'; return; } const d = plDur(p); const s = Date.parse(fromLocalInput($('#bStart').value)), e = $('#bOpen').checked ? null : Date.parse(fromLocalInput($('#bEnd').value));
+    $('#bCalc').textContent = d ? `One pass of "${p.name}" runs ${E.fmtDur(d)}` + (e && s && e > s ? `; this block plays it about ${((e - s) / 1000 / d).toFixed(1)} times.` : '. It loops until something replaces it.') : 'This playlist is empty.'; };
+  ['bPl','bStart','bEnd','bOpen'].forEach(id => $('#' + id).addEventListener('input', calc)); calc();
+  $('#bEnd').addEventListener('input', () => { $('#bOpen').checked = !$('#bEnd').value; calc(); });
+  $('#bGo').addEventListener('click', () => {
+    const p = pl($('#bPl').value), start = fromLocalInput($('#bStart').value), end = $('#bOpen').checked ? null : fromLocalInput($('#bEnd').value);
+    if (!p || !start) { toast('Pick a playlist and a start time'); return; }
+    if (end && Date.parse(end) <= Date.parse(start)) { toast('The end must be after the start'); return; }
+    const b = {id: uid('b'), playlistId: p.id, start, end, order: $('#bOrder').value, loop: $('#bLoop').value === '1', note: $('#bNote').value.trim(), by: user().name};
+    if (b.order === 'shuffle') b.seed = E.hash(b.id);
+    S().schedule.push(b); schedDraftPl = null; Store.save(`Scheduled "${p.name}" from ${fmt(start, true)}` + (end ? ` to ${fmt(end, true)}` : ' non-stop'));
+  });
+  onView(e => {
+    const t = e.target.closest('[data-tog],[data-delb]'); if (!t) return;
+    const b = S().schedule.find(x => x.id === (t.dataset.tog || t.dataset.delb)); const name = pl(b.playlistId)?.name || 'block';
+    if (t.dataset.tog) { b.disabled = !b.disabled; Store.save((b.disabled ? 'Disabled' : 'Enabled') + ' "' + name + '"'); }
+    else { if (t.dataset.sure !== '1') { t.dataset.sure = '1'; t.textContent = 'Confirm'; return; } S().schedule = S().schedule.filter(x => x !== b); Store.save('Deleted schedule block "' + name + '"'); }
+  });
+};
+
+/* ================= INTERRUPTS ================= */
+Views.interrupts = () => `<h1 class="on-air">Interrupts</h1><p class="sub">Break into PlayMode 24 now or plan one for later. The schedule picks up again when it ends.</p>${draftNote()}
+  <div class="cols"><div class="panel"><h2 class="on-air">History and planned</h2><div class="scroll"><table class="tbl"><thead><tr><th>What</th><th>From</th><th>To</th><th>Then</th><th></th></tr></thead><tbody>
+  ${S().interrupts.slice().sort((a, b) => Date.parse(b.start) - Date.parse(a.start)).map(i => { const on = E.activeInterrupt(S(), Date.now())?.id === i.id, fut = Date.parse(i.start) > Date.now(); return `<tr style="${i.cancelled?'opacity:.5':''}"><td><b>${esc(i.mediaId ? lib(i.mediaId)?.title || 'Clip' : 'Slate: ' + i.slate)}</b> ${on?'<span class="badge r">ON AIR</span>':fut?'<span class="badge p">Planned</span>':''}<div class="meta">${esc(i.by || '')}</div></td><td class="num">${fmt(i.start, true)}</td><td class="num">${i.end ? fmt(i.end, true) : 'Until ended'}</td><td>${i.resume === 'shift' ? 'Resume' : 'Rejoin live'}</td><td>${on ? `<button class="btn sm red" data-end="${esc(i.id)}">End now</button>` : fut && !i.cancelled ? `<button class="btn sm" data-cancel="${esc(i.id)}">Cancel</button>` : ''}</td></tr>`; }).join('') || '<tr><td colspan="5"><div class="empty">No interrupts yet.</div></td></tr>'}
+  </tbody></table></div></div>
+  <div class="panel"><h2 class="on-air">Plan an interrupt</h2>
+    <label for="pWhat">Put on air</label><select id="pWhat"><option value="">Slate (text card)</option>${mediaOptions('')}</select>
+    <div style="margin-top:10px"><label for="pSlate">Slate text</label><input id="pSlate" type="text" value="Special broadcast"></div>
+    <div class="grid2" style="margin-top:10px"><div><label for="pStart">From</label><input id="pStart" type="datetime-local" value="${toLocalInput(toISO(Math.ceil(Date.now() / 900e3) * 900e3))}"></div><div><label for="pEnd">To</label><input id="pEnd" type="datetime-local" value="${toLocalInput(toISO(Math.ceil(Date.now() / 900e3) * 900e3 + 1800e3))}"></div></div>
+    <div style="margin-top:10px"><label for="pRes">Afterwards</label><select id="pRes"><option value="shift">Resume where we left off</option><option value="skip">Rejoin the schedule as if live</option></select></div>
+    <button class="btn red" id="pGo" style="margin-top:12px">Plan interrupt</button>
+    <p class="muted small">To break in immediately, use the big button on the Monitor.</p></div></div>`;
+Binds.interrupts = () => {
+  $('#pGo').addEventListener('click', () => { const s = fromLocalInput($('#pStart').value), e = fromLocalInput($('#pEnd').value); if (!s || (e && Date.parse(e) <= Date.parse(s))) { toast('Check the times'); return; }
+    const id = $('#pWhat').value; S().interrupts.push({id: uid('i'), start: s, end: e, mediaId: id || null, slate: $('#pSlate').value.trim() || 'Special broadcast', resume: $('#pRes').value, by: user().name}); Store.save('Planned an interrupt for ' + fmt(s, true)); });
+  onView(e => { const t = e.target.closest('[data-end],[data-cancel]'); if (!t) return; const i = S().interrupts.find(x => x.id === (t.dataset.end || t.dataset.cancel));
+    if (t.dataset.end) { i.end = nowISO(); Store.save('Ended interrupt'); } else { i.cancelled = true; Store.save('Cancelled planned interrupt'); } });
+};
+
+/* ================= ADS ================= */
+let adEdit = null;
+Views.ads = () => { const a = adEdit ? S().ads.find(x => x.id === adEdit) : null; const now = Date.now();
+  return `<h1 class="on-air">Ads</h1><p class="sub">Banners on playmodeafrica.tv. Several ads in one placement take turns each minute.</p>${draftNote()}
+  <div class="cols"><div class="panel"><h2 class="on-air">Campaigns</h2><div class="list">${S().ads.map(x => { const live = x.active !== false && (!x.start || Date.parse(x.start) <= now) && (!x.end || now < Date.parse(x.end)); return `<div class="li" style="grid-template-columns:160px minmax(0,1fr) auto"><div class="adprev"><img src="${esc(src(x.img))}" alt="" loading="lazy"></div><div><div class="ttl">${esc(x.name)}</div><div class="meta">${live ? '<span class="badge g">Running</span>' : '<span class="badge">Not running</span>'}${esc(x.placement === 'leaderboard' ? 'Leaderboard 970×90' : 'Sidebar 300×250')} · ${x.start ? fmt(x.start, true) : 'now'} → ${x.end ? fmt(x.end, true) : 'no end'}</div></div><div class="row acts"><button class="btn sm" data-aedit="${esc(x.id)}">Edit</button><button class="btn sm" data-atog="${esc(x.id)}">${x.active === false ? 'Resume' : 'Pause'}</button><button class="btn sm ghost" data-adel="${esc(x.id)}">Delete</button></div></div>`; }).join('') || '<div class="empty">No ads yet.</div>'}</div>
+    <p class="muted small">View and click counts need the backend; they'll appear here once the station moves off static hosting.</p></div>
+  <div class="panel"><h2 class="on-air">${a ? 'Edit ad' : 'New ad'}</h2>
+    <label for="aName">Advertiser / campaign</label><input id="aName" type="text" value="${esc(a?.name || '')}">
+    <div style="margin-top:10px"><label for="aImg">Banner image (path or link)</label><input id="aImg" type="text" placeholder="ads/brand-970x90.jpg" value="${esc(a?.img || '')}"></div>
+    <div style="margin-top:10px"><label for="aLink">Click goes to</label><input id="aLink" type="text" placeholder="https://advertiser.com" value="${esc(a?.link || '')}"></div>
+    <div style="margin-top:10px"><label for="aPlace">Placement</label><select id="aPlace"><option value="leaderboard" ${a?.placement==='leaderboard'?'selected':''}>Leaderboard 970×90 (under the players)</option><option value="sidebar" ${a?.placement==='sidebar'?'selected':''}>Sidebar 300×250 (beside the TV guide)</option></select></div>
+    <div class="grid2" style="margin-top:10px"><div><label for="aStart">Starts</label><input id="aStart" type="datetime-local" value="${toLocalInput(a?.start || nowISO())}"></div><div><label for="aEnd">Ends</label><input id="aEnd" type="datetime-local" value="${toLocalInput(a?.end)}"></div></div>
+    <div class="row" style="margin-top:12px"><button class="btn red" id="aSave">${a ? 'Save' : 'Add ad'}</button>${a ? '<button class="btn ghost" id="aCancel">Cancel</button>' : ''}</div>
+    <p class="muted small">Put banner images in the site's <b>ads</b> folder before publishing.</p></div></div>`; };
+Binds.ads = () => {
+  onView(e => { const t = e.target.closest('[data-aedit],[data-atog],[data-adel]'); if (!t) return; const x = S().ads.find(a => a.id === (t.dataset.aedit || t.dataset.atog || t.dataset.adel));
+    if (t.dataset.aedit) { adEdit = x.id; render(); } else if (t.dataset.atog) { x.active = x.active === false; Store.save((x.active ? 'Resumed' : 'Paused') + ' ad "' + x.name + '"'); }
+    else { if (t.dataset.sure !== '1') { t.dataset.sure = '1'; t.textContent = 'Confirm'; return; } S().ads = S().ads.filter(a => a !== x); Store.save('Deleted ad "' + x.name + '"'); } });
+  $('#aSave').addEventListener('click', () => { const d = {name: $('#aName').value.trim(), img: $('#aImg').value.trim(), link: $('#aLink').value.trim(), placement: $('#aPlace').value, start: fromLocalInput($('#aStart').value), end: fromLocalInput($('#aEnd').value)};
+    if (!d.name || !d.img) { toast('Add a name and a banner image'); return; }
+    if (adEdit) { Object.assign(S().ads.find(a => a.id === adEdit), d); adEdit = null; Store.save('Edited ad "' + d.name + '"'); } else { S().ads.push({id: uid('a'), active: true, ...d}); Store.save('Added ad "' + d.name + '"'); } });
+  if ($('#aCancel')) $('#aCancel').addEventListener('click', () => { adEdit = null; render(); });
+};
+
+/* ================= TICKER & SITE ================= */
+Views.site = () => { const st = S().settings, y = st.youtube || {};
+  return `<h1 class="on-air">Ticker &amp; site</h1><p class="sub">The headline crawl, PlayMode Live's YouTube feed and channel settings.</p>${draftNote()}
+  <div class="cols even"><div class="panel"><h2 class="on-air">News ticker</h2><label for="tk">One headline per line</label><textarea id="tk" style="min-height:220px">${esc((S().ticker || []).join('\n'))}</textarea><button class="btn red" id="tkSave" style="margin-top:10px">Save ticker</button></div>
+  <div class="stack"><div class="panel"><h2 class="on-air">PlayMode Live (YouTube)</h2>
+    <label for="yc">Channel ID or channel link</label><input id="yc" type="text" placeholder="UC… or https://youtube.com/channel/UC…" value="${esc(y.channelId || '')}">
+    <p class="muted small">Find it in YouTube Studio → Settings → Channel → Advanced settings. It starts with UC.</p>
+    <label for="ym">Player 1 shows</label><select id="ym"><option value="uploads" ${y.mode!=='live'?'selected':''}>Our latest uploads (switch to Live when we stream)</option><option value="live" ${y.mode==='live'?'selected':''}>Our live stream</option></select>
+    <div style="margin-top:10px"><label for="yv">Pin a specific video or live link (optional)</label><input id="yv" type="text" placeholder="https://youtube.com/live/…" value="${esc(y.liveVideoId || '')}"></div>
+    <button class="btn red" id="ySave" style="margin-top:10px">Save YouTube settings</button></div>
+  <div class="panel"><h2 class="on-air">Channel</h2><div class="grid2"><div><label for="cn">Channel name</label><input id="cn" type="text" value="${esc(st.channelName)}"></div><div><label for="su">Public site address</label><input id="su" type="url" value="${esc(st.siteUrl)}"></div></div>
+    <button class="btn" id="cSave" style="margin-top:10px">Save</button></div></div></div>`; };
+Binds.site = () => {
+  $('#tkSave').addEventListener('click', () => { S().ticker = $('#tk').value.split('\n').map(x => x.trim()).filter(Boolean); Store.save('Updated the ticker'); toast('Ticker saved'); });
+  $('#ySave').addEventListener('click', () => { const raw = $('#yc').value.trim(); const m = raw.match(/UC[A-Za-z0-9_-]{22}/); if (raw && !m) { toast('Use the channel ID that starts with UC'); return; }
+    const pin = $('#yv').value.trim(); S().settings.youtube = {channelId: m ? m[0] : '', mode: $('#ym').value, liveVideoId: pin ? (E.ytId(pin) || '') : ''}; Store.save('Updated YouTube settings (' + $('#ym').value + ')'); });
+  $('#cSave').addEventListener('click', () => { S().settings.channelName = $('#cn').value.trim() || 'PlayMode 24'; S().settings.siteUrl = $('#su').value.trim().replace(/\/$/, ''); Store.save('Updated channel settings'); });
+};
+
+/* ================= CLAUDE DESK ================= */
+const PROGS = ['International news round-up','Newspaper review','Weather forecast','Sports results','Music special','Culture feature','Custom'];
+Views.claude = () => { const pend = S().library.filter(m => m.status === 'pending'), reqs = (S().requests || []).slice().reverse(), auto = S().settings.autoAir || [];
+  return `<h1 class="on-air">Claude desk</h1><p class="sub">Programmes Claude has produced, waiting for a yes, and briefs for what Claude should make next.</p>${draftNote()}
+  <div class="cols"><div class="stack"><div class="panel"><h2 class="on-air">Awaiting approval</h2><div class="list">${pend.map(m => `<div class="li" style="grid-template-columns:96px minmax(0,1fr) auto"><img class="thumb" src="${esc(thumbOf(m))}" alt="" loading="lazy"><div><div class="ttl">${esc(m.title)}</div><div class="meta">${esc(m.category)} · ${E.fmtDur(m.dur)} · made ${fmt(m.added, true)}${m.notes ? ' · ' + esc(m.notes) : ''}</div></div><div class="row acts"><button class="btn sm ok" data-appr="${esc(m.id)}">Approve</button><button class="btn sm ghost" data-rej="${esc(m.id)}">Reject</button></div></div>`).join('') || '<div class="empty">Nothing waiting. Approved programmes go straight into their playlists.</div>'}</div></div>
+    <div class="panel"><h2 class="on-air">Briefs for Claude</h2><div class="list">${reqs.map(r => `<div class="li" style="grid-template-columns:minmax(0,1fr) auto"><div><div class="ttl">${esc(r.type)}${r.recurring ? ' · ' + esc(r.recurring) : ''}</div><div class="meta"><span class="badge ${r.status==='open'?'p':'g'}">${r.status==='open'?'Open':'Done'}</span>Air ${fmt(r.airAt, true)} · ${esc(r.by)}${r.notes ? ' · ' + esc(r.notes) : ''}</div></div>${r.status==='open'?`<button class="btn sm" data-done="${esc(r.id)}">Mark done</button>`:''}</div>`).join('') || '<div class="empty">No briefs yet.</div>'}</div></div></div>
+  <div class="stack"><div class="panel"><h2 class="on-air">Brief Claude</h2>
+    <label for="rType">Programme</label><select id="rType">${PROGS.map(p => `<option>${p}</option>`).join('')}</select>
+    <div class="grid2" style="margin-top:10px"><div><label for="rAt">To air at</label><input id="rAt" type="datetime-local" value="${toLocalInput(toISO(Math.ceil(Date.now() / 3600e3) * 3600e3 + 6 * 3600e3))}"></div><div><label for="rRep">Repeat</label><select id="rRep"><option value="">Once</option><option>Daily</option><option>Weekdays</option><option>Weekly</option></select></div></div>
+    <div style="margin-top:10px"><label for="rLen">Length</label><select id="rLen"><option>2 minutes</option><option selected>5 minutes</option><option>10 minutes</option><option>30 minutes</option></select></div>
+    <div style="margin-top:10px"><label for="rNotes">Notes for Claude</label><textarea id="rNotes" placeholder="Focus on West African stories; end with the PlayMode ident."></textarea></div>
+    <button class="btn red" id="rGo" style="margin-top:10px">Send brief</button></div>
+  <div class="panel"><h2 class="on-air">Airs without approval</h2><p class="muted small" style="margin-top:0">Categories Claude may put on air directly. Everything else waits above.</p>
+    ${CATS.map(c => `<label class="chk"><input type="checkbox" data-auto="${c}" ${auto.includes(c)?'checked':''}> ${c}</label>`).join('')}</div></div></div>`; };
+Binds.claude = () => {
+  onView(e => { const t = e.target.closest('[data-appr],[data-rej],[data-done]'); if (!t) return;
+    if (t.dataset.done) { const r = S().requests.find(x => x.id === t.dataset.done); r.status = 'done'; Store.save('Closed brief: ' + r.type); return; }
+    const m = lib(t.dataset.appr || t.dataset.rej); if (t.dataset.appr) { m.status = 'ready'; m.approvedBy = user().name; Store.save('Approved "' + m.title + '"'); } else { m.status = 'rejected'; Store.save('Rejected "' + m.title + '"'); } });
+  $('#rGo').addEventListener('click', () => { S().requests = S().requests || []; S().requests.push({id: uid('r'), type: $('#rType').value, airAt: fromLocalInput($('#rAt').value), recurring: $('#rRep').value, length: $('#rLen').value, notes: $('#rNotes').value.trim(), by: user().name, status: 'open', created: nowISO()}); Store.save('Briefed Claude: ' + $('#rType').value); toast('Brief saved. Publish so Claude sees it.'); });
+  $('#view').querySelectorAll('[data-auto]').forEach(c => c.addEventListener('change', () => { const set = new Set(S().settings.autoAir || []); c.checked ? set.add(c.dataset.auto) : set.delete(c.dataset.auto); S().settings.autoAir = [...set]; Store.save('Auto-air: ' + ([...set].join(', ') || 'none')); }));
+};
+
+/* ================= PUBLISH ================= */
+function validate(){
+  const w = [], st = S();
+  st.library.filter(m => !m.dur).forEach(m => w.push(`"${m.title}" has no length.`));
+  st.schedule.filter(b => !pl(b.playlistId)).forEach(() => w.push('A schedule block points to a deleted playlist.'));
+  st.schedule.filter(b => pl(b.playlistId) && !plDur(pl(b.playlistId))).forEach(b => w.push(`"${pl(b.playlistId).name}" is scheduled but empty.`));
+  if (!E.activeBlock(st, Date.now()) && !E.activeInterrupt(st, Date.now())) w.push('Nothing is on air right now. Viewers will see the off-air card.');
+  st.library.filter(m => m.status === 'pending').forEach(m => w.push(`"${m.title}" is awaiting approval and won't air until approved.`));
+  return w;
+}
+Views.publish = () => { const w = validate(), dirty = Store.isDirty();
+  return `<h1 class="on-air">Publish</h1><p class="sub">Send the draft to playmodeafrica.tv. Loaded from: ${esc(Store.source || 'built-in defaults')}.</p>
+  <div class="cols"><div class="stack"><div class="panel"><h2 class="on-air">${dirty ? 'Ready to publish' : 'Everything is published'}</h2>
+    ${w.length ? `<div class="notice">${w.map(esc).join('<br>')}</div>` : '<p class="muted">No problems found.</p>'}
+    <p>Library: <b>${S().library.length}</b> · Playlists: <b>${S().playlists.length}</b> · Schedule blocks: <b>${S().schedule.length}</b> · Ads: <b>${S().ads.length}</b> · Open briefs: <b>${(S().requests || []).filter(r => r.status === 'open').length}</b></p>
+    <div class="row"><button class="btn org" id="dl">Download station.json</button><button class="btn" id="cp">Copy station.json</button></div>
+    <h3>How publishing works today (free Netlify)</h3>
+    <ol class="muted" style="padding-left:20px;margin:0"><li>Download station.json (or copy it).</li><li>Replace the station.json file in your site folder. Put any new videos in <b>media</b> and banners in <b>ads</b>.</li><li>Drag the whole site folder onto your site's Deploys page in Netlify. Viewers pick up the change within a minute.</li></ol>
+    <p class="muted small">Once the station has a backend, this page becomes a single Publish button that goes live instantly.</p></div>
+    <div class="panel"><h2 class="on-air">Preview</h2><pre class="json" id="js"></pre></div></div>
+  <div class="stack"><div class="panel"><h2 class="on-air">Import</h2><label for="imp">Paste a station.json</label><textarea id="imp"></textarea><div class="row" style="margin-top:10px"><button class="btn" id="impGo">Load as draft</button><label class="btn ghost" style="display:inline-flex;align-items:center">Choose file<input type="file" id="impFile" accept=".json,application/json" hidden></label></div></div>
+    <div class="panel"><h2 class="on-air">Discard draft</h2><p class="muted small" style="margin-top:0">Throws away unpublished changes in this browser and reloads the published station.</p><button class="btn ghost" id="disc">Discard draft</button></div></div></div>`; };
+Binds.publish = () => {
+  const out = () => JSON.stringify(S(), null, 2); $('#js').textContent = out().slice(0, 4000) + (out().length > 4000 ? '\n…' : '');
+  $('#dl').addEventListener('click', () => { try { const a = document.createElement('a'); a.href = URL.createObjectURL(new Blob([out()], {type: 'application/json'})); a.download = 'station.json'; document.body.appendChild(a); a.click(); a.remove(); S().log.unshift({t: nowISO(), who: user().name, action: 'Downloaded station.json for publishing'}); toast('Downloaded. Replace the file in your site folder and redeploy.'); } catch (e) { toast('Download blocked here. Use Copy instead.'); } });
+  $('#cp').addEventListener('click', async () => { try { await navigator.clipboard.writeText(out()); toast('Copied'); } catch (e) { const t = $('#imp'); t.value = out(); t.select(); toast('Copy blocked. The JSON is in the Import box; copy it from there.'); } });
+  const load = txt => { try { const j = JSON.parse(txt); if (!j.library || !j.schedule) throw 0; Store.s = j; Store.save('Imported a station.json'); toast('Loaded as draft'); } catch (e) { toast('That isn’t a valid station.json'); } };
+  $('#impGo').addEventListener('click', () => load($('#imp').value));
+  $('#impFile').addEventListener('change', e => { const f = e.target.files[0]; if (f) f.text().then(load); });
+  $('#disc').addEventListener('click', e => { if (e.target.dataset.sure !== '1') { e.target.dataset.sure = '1'; e.target.textContent = 'Confirm: discard all unpublished changes'; return; } Store.discard(); toast('Draft discarded'); });
+};
+
+/* ================= ACTIVITY & TEAM ================= */
+Views.activity = () => `<h1 class="on-air">Activity</h1><p class="sub">Every change, by whom and when.</p><div class="panel"><div class="scroll"><table class="tbl"><thead><tr><th>When</th><th>Who</th><th>What</th></tr></thead><tbody>${(S().log || []).slice(0, 300).map(l => `<tr><td class="num">${fmt(l.t, true)}</td><td>${esc(l.who)}</td><td>${esc(l.action)}</td></tr>`).join('') || '<tr><td colspan="3"><div class="empty">No activity yet.</div></td></tr>'}</tbody></table></div></div>`;
+Views.team = () => `<h1 class="on-air">Team</h1><p class="sub">Who works the station. Names here label the activity log.</p>
+  <div class="notice red">In this free static version anyone who opens the controller's address can use it, and nobody can change the live station without publishing station.json through your Netlify account. Real logins arrive with the backend. Until then, keep the controller's address private.</div>
+  <div class="cols even"><div class="panel"><h2 class="on-air">People</h2><div class="list">${team.map((t, i) => `<div class="li" style="grid-template-columns:minmax(0,1fr) auto"><div><div class="ttl">${esc(t.name)}</div><div class="meta">${esc(t.role)}</div></div>${i > 0 ? `<button class="btn sm ghost" data-tdel="${i}">Remove</button>` : ''}</div>`).join('')}</div></div>
+  <div class="panel"><h2 class="on-air">Add someone</h2><div class="grid2"><div><label for="tn">Name</label><input id="tn" type="text"></div><div><label for="tr">Role</label><select id="tr">${ROLES.map(r => `<option>${r}</option>`).join('')}</select></div></div><button class="btn red" id="tGo" style="margin-top:10px">Add</button></div></div>`;
+Binds.team = () => {
+  const saveTeam = () => { try { localStorage.setItem('pm-team', JSON.stringify(team)); } catch (e) {} render(); };
+  $('#tGo').addEventListener('click', () => { const n = $('#tn').value.trim(); if (!n) return; team.push({name: n, role: $('#tr').value}); saveTeam(); });
+  onView(e => { const t = e.target.closest('[data-tdel]'); if (t) { team.splice(+t.dataset.tdel, 1); if (me >= team.length) me = 0; saveTeam(); } });
+};
+
+/* ================= YOUTUBE & RELAY =================
+   Relay = OBS on a studio computer plays the clean feed (feed.html) and streams it to YouTube Live.
+   The controller drives OBS through OBS's built-in WebSocket server (Tools → WebSocket Server Settings). */
+async function sha256b64(s){ const h = await crypto.subtle.digest('SHA-256', new TextEncoder().encode(s)); return btoa(String.fromCharCode(...new Uint8Array(h))); }
+const OBS = {
+  ws: null, ok: false, pending: new Map(), stat: null, err: '', auto: false,
+  connect(host, port, pw){
+    return new Promise((res, rej) => {
+      let done = false; const fail = m => { if (!done) { done = true; rej(new Error(m)); } };
+      try { this.ws = new WebSocket(`ws://${host}:${port}`); } catch (e) { fail('Could not open a connection to OBS'); return; }
+      const ws = this.ws;
+      ws.onmessage = async ev => {
+        const m = JSON.parse(ev.data);
+        if (m.op === 0) { const d = {rpcVersion: 1}; if (m.d.authentication) d.authentication = await sha256b64(await sha256b64(pw + m.d.authentication.salt) + m.d.authentication.challenge); ws.send(JSON.stringify({op: 1, d})); }
+        else if (m.op === 2) { this.ok = true; done = true; res(); }
+        else if (m.op === 7) { const p = this.pending.get(m.d.requestId); if (p) { this.pending.delete(m.d.requestId); m.d.requestStatus.result ? p.res(m.d.responseData || {}) : p.rej(Object.assign(new Error(m.d.requestStatus.comment || 'OBS error ' + m.d.requestStatus.code), {code: m.d.requestStatus.code})); } }
+      };
+      ws.onerror = () => fail('Could not reach OBS. Is it open on this computer with its WebSocket server on?');
+      ws.onclose = e => { this.ok = false; this.stat = null; if (e.code === 4009) fail('OBS refused the password'); else fail('OBS closed the connection'); if (view === 'youtube') relayStatus(); };
+      setTimeout(() => fail('OBS did not answer'), 7000);
+    });
+  },
+  req(type, data){
+    return new Promise((res, rej) => {
+      if (!this.ok) { rej(new Error('Not connected to OBS')); return; }
+      const id = uid('q'); this.pending.set(id, {res, rej});
+      this.ws.send(JSON.stringify({op: 6, d: {requestType: type, requestId: id, requestData: data || {}}}));
+      setTimeout(() => { if (this.pending.has(id)) { this.pending.delete(id); rej(new Error('OBS did not answer ' + type)); } }, 8000);
+    });
+  }
+};
+let obsCfg = {host: 'localhost', port: 4455, pw: '', remember: false};
+try { obsCfg = Object.assign(obsCfg, JSON.parse(localStorage.getItem('pm-obs') || '{}')); } catch (e) {}
+const feedUrl = () => (S().settings.siteUrl || '').replace(/\/$/, '') + '/feed.html';
+function relayState(){ S().relay = S().relay || {windows: [], state: {on: false}}; S().relay.windows = S().relay.windows || []; return S().relay; }
+
+async function relayStart(reason){
+  await OBS.req('StartStream');
+  const r = relayState(); r.state = {on: true, since: nowISO(), by: user().name};
+  S().settings.youtube = Object.assign({}, S().settings.youtube, {mode: 'live'});
+  Store.save('Relay to YouTube Live started' + (reason ? ' (' + reason + ')' : ''));
+}
+async function relayStop(reason){
+  await OBS.req('StopStream');
+  const r = relayState(); r.state = {on: false, since: nowISO(), by: user().name};
+  S().settings.youtube = Object.assign({}, S().settings.youtube, {mode: 'uploads'});
+  Store.save('Relay to YouTube Live stopped' + (reason ? ' (' + reason + ')' : ''));
+}
+async function relayPoll(){
+  if (!OBS.ok || !Store.s) return;
+  try { OBS.stat = await OBS.req('GetStreamStatus'); } catch (e) { OBS.stat = null; }
+  // scheduled relay windows: start/stop automatically while this controller stays open and connected
+  const now = Date.now(), w = relayState().windows.find(x => !x.cancelled && Date.parse(x.start) <= now && (!x.end || now < Date.parse(x.end)));
+  try {
+    if (w && OBS.stat && !OBS.stat.outputActive) { OBS.auto = true; await relayStart('scheduled'); }
+    else if (!w && OBS.auto && OBS.stat && OBS.stat.outputActive) { OBS.auto = false; await relayStop('schedule ended'); }
+  } catch (e) { OBS.err = e.message; }
+  if (view === 'youtube') relayStatus();
+}
+const relayTimer = setInterval(relayPoll, 5000);
+
+function relayStatus(){
+  const el = $('#relayStat'); if (!el) return;
+  const st = OBS.stat, live = st && st.outputActive;
+  el.innerHTML = !OBS.ok ? `<span class="badge">Not connected to OBS</span>${OBS.err ? `<div class="meta" style="color:#ffb3b3;margin-top:6px">${esc(OBS.err)}</div>` : ''}`
+    : live ? `<span class="badge r">LIVE ON YOUTUBE</span><div class="meta" style="margin-top:6px">Streaming for ${E.fmtDur((st.outputDuration || 0) / 1000)} · ${Math.round((st.outputBytes || 0) / 1048576)} MB sent · ${st.outputSkippedFrames || 0} dropped frames${st.outputReconnecting ? ' · reconnecting…' : ''}</div>`
+    : `<span class="badge g">Connected to OBS</span><div class="meta" style="margin-top:6px">Not streaming. PlayMode Live (Player 1) shows your uploads.</div>`;
+  const go = $('#relayGo'); if (go) { go.disabled = !OBS.ok; go.textContent = live ? 'Stop relay' : 'Go live on YouTube'; go.className = 'btn big-take ' + (live ? 'ghost' : 'red'); }
+}
+
+Views.youtube = () => { const r = relayState(), q = S().library.filter(m => m.youtube && m.youtube.post);
+  return `<h1 class="on-air">YouTube &amp; relay</h1><p class="sub">Send PlayMode 24 to YouTube Live, and track which programmes are posted to the channel.</p>${draftNote()}
+  <div class="cols"><div class="stack">
+    <div class="panel"><h2 class="on-air">Relay PlayMode 24 to YouTube Live</h2>
+      <div id="relayStat" style="margin-bottom:12px"></div>
+      <button class="btn red big-take" id="relayGo" disabled>Go live on YouTube</button>
+      <p class="muted small">While the relay is on, Player 1 on the website switches to the YouTube live stream (publish to update the site), so viewers see PlayMode 24 on both players and on YouTube.</p>
+      <h3>Scheduled relays</h3>
+      <div class="list">${r.windows.filter(w => !w.cancelled && (!w.end || Date.parse(w.end) > Date.now())).map(w => `<div class="li" style="grid-template-columns:minmax(0,1fr) auto"><div><div class="ttl">${fmt(w.start, true)} → ${w.end ? fmt(w.end, true) : 'until stopped'}</div><div class="meta">${esc(w.by || '')}${w.note ? ' · ' + esc(w.note) : ''}</div></div><button class="btn sm ghost" data-wcancel="${esc(w.id)}">Cancel</button></div>`).join('') || '<div class="empty">No relays scheduled.</div>'}</div>
+      <div class="grid2" style="margin-top:10px"><div><label for="wS">Start</label><input id="wS" type="datetime-local" value="${toLocalInput(toISO(Math.ceil(Date.now() / 900e3) * 900e3))}"></div><div><label for="wE">End</label><input id="wE" type="datetime-local" value="${toLocalInput(toISO(Math.ceil(Date.now() / 900e3) * 900e3 + 7200e3))}"></div></div>
+      <div style="margin-top:10px"><label for="wN">Note</label><input id="wN" type="text" placeholder="Weekend music marathon on YouTube"></div>
+      <button class="btn org" id="wGo" style="margin-top:10px">Schedule relay</button>
+      <p class="muted small">Scheduled relays start and stop on their own while this controller is open and connected to OBS on the studio computer.</p></div>
+    <div class="panel"><h2 class="on-air">Posting programmes to YouTube</h2>
+      <div class="list">${q.map(m => `<div class="li" style="grid-template-columns:96px minmax(0,1fr) auto"><img class="thumb" src="${esc(thumbOf(m))}" alt="" loading="lazy"><div><div class="ttl">${esc(m.title)}</div><div class="meta">${m.youtube.status === 'uploaded' ? '<span class="badge g">On YouTube</span>' : '<span class="badge p">Queued for upload</span>'}${esc(m.youtube.privacy || 'public')}${m.youtube.url ? ' · <a style="color:var(--org)" href="' + esc(m.youtube.url) + '">' + esc(m.youtube.url) + '</a>' : ''}</div></div>${m.youtube.status !== 'uploaded' ? `<button class="btn sm" data-ydone="${esc(m.id)}">Mark uploaded</button>` : ''}</div>`).join('') || '<div class="empty">Nothing marked for YouTube yet. Tick "Also post to YouTube" on any library item.</div>'}</div>
+      <p class="muted small">Claude uploads queued programmes to the PlayMode channel with its connected YouTube access and fills in the link. Staff can also upload by hand and mark them done here.</p></div>
+  </div>
+  <div class="stack"><div class="panel"><h2 class="on-air">OBS on the studio computer</h2>
+      <div class="grid2"><div><label for="oH">OBS address</label><input id="oH" type="text" value="${esc(obsCfg.host)}"></div><div><label for="oP">Port</label><input id="oP" type="number" value="${esc(obsCfg.port)}"></div></div>
+      <div style="margin-top:10px"><label for="oW">OBS WebSocket password</label><input id="oW" type="password" autocomplete="off" value="${esc(obsCfg.remember ? obsCfg.pw : '')}"></div>
+      <label class="chk" style="margin-top:8px"><input type="checkbox" id="oR" ${obsCfg.remember ? 'checked' : ''}> Remember on this computer</label>
+      <div class="row" style="margin-top:10px"><button class="btn red" id="oC">${OBS.ok ? 'Reconnect' : 'Connect to OBS'}</button><button class="btn" id="oSetup" ${OBS.ok ? '' : 'disabled'}>Set up OBS for PlayMode 24</button></div>
+      <div class="muted small" id="oMsg" aria-live="polite" style="margin-top:8px"></div></div>
+    <div class="panel"><h2 class="on-air">One-time setup</h2><ol class="muted small" style="padding-left:18px;margin:0;display:grid;gap:6px">
+      <li>On the studio computer, install OBS Studio (free) and open it.</li>
+      <li>In OBS: <b>Settings → Stream</b>, choose <b>YouTube</b> and click <b>Connect Account</b> (or paste the PlayMode stream key from YouTube Studio).</li>
+      <li>In OBS: <b>Tools → WebSocket Server Settings</b>, tick <b>Enable WebSocket server</b>, note the password.</li>
+      <li>Open this controller on the same computer, enter the password and click <b>Connect to OBS</b>.</li>
+      <li>Click <b>Set up OBS for PlayMode 24</b>. It adds a scene with the clean feed:<br><code>${esc(feedUrl())}</code></li>
+      <li>Keep the computer awake and online while relaying; YouTube Live needs a steady upload of about 6 Mbps for 1080p.</li></ol></div></div></div>`; };
+Binds.youtube = () => {
+  relayStatus();
+  $('#oC').addEventListener('click', async () => {
+    obsCfg = {host: $('#oH').value.trim() || 'localhost', port: +$('#oP').value || 4455, pw: $('#oW').value, remember: $('#oR').checked};
+    try { localStorage.setItem('pm-obs', JSON.stringify(obsCfg.remember ? obsCfg : {host: obsCfg.host, port: obsCfg.port})); } catch (e) {}
+    $('#oMsg').textContent = 'Connecting…'; OBS.err = '';
+    try { if (OBS.ws) try { OBS.ws.close(); } catch (e) {} await OBS.connect(obsCfg.host, obsCfg.port, obsCfg.pw); $('#oMsg').textContent = 'Connected.'; await relayPoll(); render(); }
+    catch (e) { OBS.err = e.message; $('#oMsg').textContent = e.message; relayStatus(); }
+  });
+  $('#oSetup').addEventListener('click', async () => {
+    const scene = 'PlayMode 24 Relay', input = 'PlayMode 24 Clean Feed';
+    const settings = {url: feedUrl(), width: 1920, height: 1080, fps: 30, reroute_audio: true, shutdown: false, restart_when_active: false};
+    try {
+      try { await OBS.req('CreateScene', {sceneName: scene}); } catch (e) { if (e.code !== 601) throw e; }
+      try { await OBS.req('CreateInput', {sceneName: scene, inputName: input, inputKind: 'browser_source', inputSettings: settings, sceneItemEnabled: true}); }
+      catch (e) { if (e.code !== 601) throw e; await OBS.req('SetInputSettings', {inputName: input, inputSettings: settings}); }
+      await OBS.req('SetCurrentProgramScene', {sceneName: scene});
+      $('#oMsg').textContent = 'OBS is set up: scene "' + scene + '" with the clean feed is now on program.';
+      S().log.unshift({t: nowISO(), who: user().name, action: 'Set up OBS relay scene'});
+    } catch (e) { $('#oMsg').textContent = 'OBS setup failed: ' + e.message; }
+  });
+  $('#relayGo').addEventListener('click', async e => {
+    const live = OBS.stat && OBS.stat.outputActive;
+    if (e.target.dataset.sure !== '1') { e.target.dataset.sure = '1'; e.target.textContent = live ? 'Confirm: stop the YouTube stream' : 'Confirm: go live on YouTube now'; return; }
+    try { OBS.auto = false; live ? await relayStop('manual') : await relayStart('manual'); toast(live ? 'Relay stopped' : 'Live on YouTube'); } catch (err) { OBS.err = err.message; relayStatus(); toast(err.message); }
+  });
+  $('#wGo').addEventListener('click', () => { const s = fromLocalInput($('#wS').value), en = fromLocalInput($('#wE').value);
+    if (!s || (en && Date.parse(en) <= Date.parse(s))) { toast('Check the times'); return; }
+    relayState().windows.push({id: uid('w'), start: s, end: en, note: $('#wN').value.trim(), by: user().name}); Store.save('Scheduled a YouTube relay for ' + fmt(s, true)); });
+  onView(e => { const c = e.target.closest('[data-wcancel],[data-ydone]'); if (!c) return;
+    if (c.dataset.wcancel) { relayState().windows.find(w => w.id === c.dataset.wcancel).cancelled = true; Store.save('Cancelled a scheduled relay'); }
+    else { const m = lib(c.dataset.ydone); m.youtube.status = 'uploaded'; Store.save('Marked "' + m.title + '" as uploaded to YouTube'); } });
+};
+
+/* ================= SOCIAL ================= */
+const P = window.PlayModeSocial;
+const RULES = [['off','Never'],['first','First airing only'],['daily','Once a day'],['every','Every airing (max every 6 h)']];
+const PLAT_ICON = {facebook:'FB', instagram:'IG', tiktok:'TT', x:'X', youtube:'YT'};
+function soc(){ S().social = S().social || {enabled:false, accounts:[], rules:{}, templates:{default:'{title} {link}'}, hashtags:'', caps:{perPlatformPerDay:12, minGapMinutes:30}, quiet:{from:'00:30', to:'06:00'}, teaserSeconds:15, log:[]}; const s = S().social; s.log = s.log || []; s.accounts = s.accounts || []; return s; }
+let socCat = 'default', socHours = 24;
+Views.social = () => { const so = soc(), now = Date.now(), plan = P.plan(S(), now, now + socHours * 3600e3);
+  const counts = {}; plan.forEach(p => p.platforms.forEach(x => counts[x] = (counts[x] || 0) + 1));
+  return `<h1 class="on-air">Social</h1><p class="sub">Everything that airs on PlayMode 24 can post itself to PlayMode's social pages, with a short clip and a link back to the website.</p>${draftNote()}
+  ${so.enabled ? '' : '<div class="notice red">Auto-posting is off. Turn it on below when the PlayMode accounts are connected.</div>'}
+  <div class="cols">
+    <div class="stack">
+      <div class="panel"><div class="row" style="justify-content:space-between"><h2 class="on-air" style="margin:0">Coming up: ${plan.length} posts</h2><select id="sH" style="width:auto" aria-label="Plan window"><option value="6" ${socHours==6?'selected':''}>Next 6 hours</option><option value="24" ${socHours==24?'selected':''}>Next 24 hours</option><option value="72" ${socHours==72?'selected':''}>Next 3 days</option></select></div>
+        <p class="muted small">${Object.entries(counts).map(([k, v]) => `${esc((so.accounts.find(a => a.id === k) || {}).name || k)}: ${v}`).join(' · ') || 'No posts in this window.'}</p>
+        <div class="list">${plan.slice(0, 80).map(p => `<div class="li" style="grid-template-columns:auto 96px minmax(0,1fr)"><span class="time">${E.lagosTime(p.at)}</span>${p.media ? `<img class="thumb" src="${esc(thumbOf(p.media))}" alt="" loading="lazy">` : '<img class="thumb" src="logo.png" alt="" style="object-fit:contain;padding:8px">'}<div><div class="ttl">${p.kind === 'roundup' ? 'This hour on PlayMode 24' : esc(p.media.title)}</div><div class="meta"><span class="badge ${p.kind==='clip'?'g':p.kind==='card'?'p':''}">${p.kind === 'clip' ? '15s clip' : p.kind === 'card' ? 'Picture + link' : 'Round-up card'}</span>${p.platforms.map(x => `<span class="badge">${PLAT_ICON[x] || x}</span>`).join('')}</div><div class="meta" style="white-space:pre-line;margin-top:4px">${esc(p.caption)}</div></div></div>`).join('') || '<div class="empty">Nothing will post in this window. Check the rules on the right, or schedule programmes.</div>'}</div>
+        ${plan.length > 80 ? `<p class="muted small">Showing the first 80.</p>` : ''}</div>
+      <div class="panel"><h2 class="on-air">Posted</h2><div class="list">${so.log.slice(0, 50).map(l => `<div class="li" style="grid-template-columns:auto minmax(0,1fr)"><span class="time" style="font-size:16px">${fmt(l.at, true)}</span><div><div class="ttl">${esc(l.title || l.mediaId)}</div><div class="meta"><span class="badge ${l.status==='failed'?'r':'g'}">${esc(l.status || 'posted')}</span>${esc(PLAT_ICON[l.platform] || l.platform)}${l.url ? ` · <a style="color:var(--org)" href="${esc(l.url)}">open post</a>` : ''}${l.note ? ' · ' + esc(l.note) : ''}</div></div></div>`).join('') || '<div class="empty">Nothing posted yet. Claude records every post here.</div>'}</div></div>
+    </div>
+    <div class="stack">
+      <div class="panel"><h2 class="on-air">Auto-posting</h2>
+        <label class="chk"><input type="checkbox" id="sOn" ${so.enabled?'checked':''}> Post PlayMode 24 airings to social media automatically</label>
+        <h3>Accounts</h3>${so.accounts.map((a, i) => `<div class="row" style="margin-bottom:8px"><label class="chk" style="min-width:150px"><input type="checkbox" data-acc="${i}" ${a.on?'checked':''}> ${esc(a.name)}</label><input type="text" data-hand="${i}" placeholder="@handle or page name" value="${esc(a.handle || '')}" style="flex:1;width:auto" aria-label="${esc(a.name)} handle"></div>`).join('')}
+        <p class="muted small">TikTok and YouTube Shorts only take videos, so picture-and-link posts skip them.</p></div>
+      <div class="panel"><h2 class="on-air">What gets posted</h2>
+        ${CATS.map(c => `<div class="row" style="margin-bottom:6px"><span style="min-width:90px;font-weight:600">${c}</span><select data-rule="${c}" style="flex:1;width:auto" aria-label="${c} posting rule">${RULES.map(r => `<option value="${r[0]}" ${(so.rules[c]||'off')===r[0]?'selected':''}>${r[1]}</option>`).join('')}</select></div>`).join('')}
+        <label class="chk" style="margin-top:8px"><input type="checkbox" id="sRound" ${so.musicRoundup==='hourly'?'checked':''}> Hourly "This hour on PlayMode 24" music round-up</label></div>
+      <div class="panel"><h2 class="on-air">Captions</h2>
+        <label for="sCat">Template for</label><select id="sCat"><option value="default">All categories (default)</option>${CATS.map(c => `<option ${socCat===c?'selected':''}>${c}</option>`).join('')}<option value="roundup" ${socCat==='roundup'?'selected':''}>Music round-up</option></select>
+        <textarea id="sTpl" style="margin-top:8px">${esc((so.templates || {})[socCat] || '')}</textarea>
+        <p class="muted small">Use {title}, {artist}, {artistline}, {category}, {time}, {link}, {hashtags}${socCat==='roundup' ? ', {list}, {live}' : ''}. Leave empty to use the default.</p>
+        <label for="sTags">Hashtags</label><input id="sTags" type="text" value="${esc(so.hashtags || '')}">
+        <button class="btn red" id="sTplSave" style="margin-top:10px">Save captions</button></div>
+      <div class="panel"><h2 class="on-air">Limits</h2>
+        <div class="grid2"><div><label for="sCap">Posts per account per day</label><input id="sCap" type="number" min="1" max="50" value="${so.caps.perPlatformPerDay}"></div><div><label for="sGap">Minutes between posts</label><input id="sGap" type="number" min="0" max="240" value="${so.caps.minGapMinutes}"></div></div>
+        <div class="grid2" style="margin-top:10px"><div><label for="sQf">Quiet from</label><input id="sQf" type="text" value="${esc(so.quiet.from)}" placeholder="00:30"></div><div><label for="sQt">Quiet until</label><input id="sQt" type="text" value="${esc(so.quiet.to)}" placeholder="06:00"></div></div>
+        <div style="margin-top:10px"><label for="sTs">Clip length (seconds)</label><input id="sTs" type="number" min="6" max="60" value="${so.teaserSeconds || 15}"></div>
+        <button class="btn" id="sLimSave" style="margin-top:10px">Save limits</button>
+        <p class="muted small">Posting dozens of times a day gets pages throttled by Facebook and Instagram. Around 8–15 posts a day per account, spaced out, keeps reach high.</p></div>
+    </div>
+  </div>`; };
+Binds.social = () => { const so = soc();
+  $('#sH').addEventListener('change', e => { socHours = +e.target.value; render(); });
+  $('#sOn').addEventListener('change', e => { so.enabled = e.target.checked; Store.save('Social auto-posting ' + (so.enabled ? 'on' : 'off')); });
+  $('#view').querySelectorAll('[data-acc]').forEach(c => c.addEventListener('change', () => { const a = so.accounts[+c.dataset.acc]; a.on = c.checked; Store.save((a.on ? 'Turned on ' : 'Turned off ') + a.name + ' posting'); }));
+  $('#view').querySelectorAll('[data-hand]').forEach(c => c.addEventListener('change', () => { so.accounts[+c.dataset.hand].handle = c.value.trim(); Store.save('Updated ' + so.accounts[+c.dataset.hand].name + ' handle'); }));
+  $('#view').querySelectorAll('[data-rule]').forEach(c => c.addEventListener('change', () => { so.rules[c.dataset.rule] = c.value; Store.save(`Social rule: ${c.dataset.rule} → ${c.options[c.selectedIndex].text}`); }));
+  $('#sRound').addEventListener('change', e => { so.musicRoundup = e.target.checked ? 'hourly' : 'off'; Store.save('Music round-up ' + so.musicRoundup); });
+  $('#sCat').addEventListener('change', e => { socCat = e.target.value; render(); });
+  $('#sTplSave').addEventListener('click', () => { so.templates = so.templates || {}; const v = $('#sTpl').value.trim(); if (v) so.templates[socCat] = v; else if (socCat !== 'default') delete so.templates[socCat]; so.hashtags = $('#sTags').value.trim(); Store.save('Updated social captions (' + socCat + ')'); toast('Captions saved'); });
+  $('#sLimSave').addEventListener('click', () => { so.caps = {perPlatformPerDay: Math.max(1, +$('#sCap').value || 12), minGapMinutes: Math.max(0, +$('#sGap').value || 0)}; so.quiet = {from: $('#sQf').value.trim(), to: $('#sQt').value.trim()}; so.teaserSeconds = Math.min(60, Math.max(6, +$('#sTs').value || 15)); Store.save('Updated social limits'); toast('Limits saved'); });
+};
+
+/* ---------------- top bar clock & on-air ---------------- */
+function tick(){
+  if (!Store.s) return;
+  $('#clock').textContent = E.lagosTime(Date.now(), {second: '2-digit'});
+  const r = E.resolve(S(), Date.now());
+  $('#topNow').textContent = r.kind === 'media' ? r.media.title : r.kind === 'slate' ? 'Slate: ' + r.text : 'Off air';
+}
+const clockTimer = setInterval(tick, 1000);
+
+Store.load().then(async () => { await probeMedia(); route(); tick(); });
+}
+</script>
+</body>
+</html>

@@ -1,0 +1,5 @@
+/station.json
+  Access-Control-Allow-Origin: *
+  Cache-Control: no-cache
+/media/*
+  Access-Control-Allow-Origin: *
