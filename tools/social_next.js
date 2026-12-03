@@ -43,7 +43,7 @@ if (cmd === 'plan') {
       const chosen = [], taken = posted.filter(l => l.page === t.id).map(l => Date.parse(l.at)).concat(out.filter(o => o.page_id === t.id).map(o => Date.parse(o.at)));
       for (const a of fresh.slice().sort((x, y) => rank(x) - rank(y) || x.at - y.at)) {
         if (room <= 0) break;
-        if (taken.some(t0 => Math.abs(t0 - a.at) < gap)) continue;
+        if (rank(a) > 1 && taken.some(t0 => Math.abs(t0 - a.at) < gap)) continue;
         chosen.push(a); taken.push(a.at); room--;
       }
       for (const pick of chosen) {
