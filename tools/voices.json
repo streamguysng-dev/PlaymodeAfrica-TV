@@ -1,8 +1,37 @@
 {
   "_note": "Voices per bulletin. Lines alternate through the list, scene by scene. Ezinne and Abeo are kept for News Jollof and other Pidgin content only.",
-  "weather": {"voices": ["en-GB-SoniaNeural"], "rate": "-2%"},
-  "headlines": {"voices": ["en-GB-RyanNeural", "en-GB-SoniaNeural"], "rate": "-2%"},
-  "gospel_gist": {"voices": ["en-US-EmmaMultilingualNeural"], "rate": "+0%"},
-  "vibe_gist": {"voices": ["en-US-EmmaMultilingualNeural"], "rate": "+4%"},
-  "news_jollof": {"voices": ["en-NG-AbeoNeural", "en-NG-EzinneNeural"], "rate": "+0%"}
+  "weather": {
+    "voices": [
+      "en-GB-SoniaNeural"
+    ],
+    "rate": "-2%"
+  },
+  "headlines": {
+    "voices": [
+      "en-GB-RyanNeural",
+      "en-GB-SoniaNeural"
+    ],
+    "rate": "-2%"
+  },
+  "gospel_gist": {
+    "voices": [
+      "en-US-EmmaMultilingualNeural"
+    ],
+    "rate": "+0%"
+  },
+  "vibe_gist": {
+    "voices": [
+      "en-US-EmmaMultilingualNeural"
+    ],
+    "rate": "+4%"
+  },
+  "news_jollof": {
+    "voices": [
+      "en-NG-AbeoNeural",
+      "en-NG-EzinneNeural"
+    ],
+    "rate": "+14%",
+    "pitch": "+4Hz",
+    "volume": "+5%"
+  }
 }

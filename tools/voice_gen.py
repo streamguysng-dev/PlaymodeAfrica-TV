@@ -33,6 +33,6 @@ async def make_voices(date, brief=None, voices=None):
             if not text: continue
             v = vs[n % len(vs)]; n += 1
             f = f'{tmp}/{key}-{i:02d}.mp3'
-            await edge_tts.Communicate(text, v, rate=cfg.get('rate', '+0%')).save(f)
+            await edge_tts.Communicate(text, v, rate=cfg.get('rate', '+0%'), pitch=cfg.get('pitch', '+0Hz'), volume=cfg.get('volume', '+0%')).save(f)
             files[f'tools/daily/voice/{date}/{key}/{i:02d}.mp3'] = open(f, 'rb').read()
     return files
