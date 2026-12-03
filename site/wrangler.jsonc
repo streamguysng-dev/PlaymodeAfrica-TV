@@ -2,5 +2,6 @@
   "name": "playmodeafrica-tv",
   "compatibility_date": "2026-12-01",
   "workers_dev": true,
-  "assets": { "directory": "." }
+  "main": "worker.js",
+  "assets": { "directory": ".", "binding": "ASSETS", "run_worker_first": true }
 }
