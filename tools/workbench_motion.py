@@ -1,0 +1,55 @@
+"""Motion cards rendered in the Composio workbench (it has open internet; the videos never go into git).
+In COMPOSIO_REMOTE_WORKBENCH:
+    import requests; exec(requests.get('https://raw.githubusercontent.com/streamguysng-dev/PlaymodeAfrica-TV/main/tools/workbench_motion.py').text)
+    setup()                                  # clone the repo, ffmpeg, fonts (about 20 s, once per sandbox)
+    up = upnext_video(u)                     # u = the JSON from `node tools/social_next.js upnext`
+    st = story_videos(plan)                  # plan = the JSON from `node tools/social_next.js plan`
+Each result is {'s3key', 'url'} from upload_local_file (or {'error': ...}); story_videos returns {media_id: {...}}.
+upload_local_file is a workbench helper; it exists only there."""
+import json, os, re, subprocess
+import requests
+
+REPO = 'https://github.com/streamguysng-dev/PlaymodeAfrica-TV.git'
+ENV = 'PATH=/tmp/bin:$PATH PLAYMODE_FONTS=/tmp/fonts/'
+
+def _sh(cmd, t=170):
+    r = subprocess.run(cmd, shell=True, capture_output=True, text=True, timeout=t)
+    return r.returncode, (r.stdout + r.stderr)[-600:]
+
+def setup():
+    _sh('rm -rf /tmp/pm && git clone -q --depth 1 ' + REPO + ' /tmp/pm')
+    _sh('pip install -q pillow imageio-ffmpeg')
+    import imageio_ffmpeg
+    os.makedirs('/tmp/bin', exist_ok=True)
+    if not os.path.exists('/tmp/bin/ffmpeg'): os.symlink(imageio_ffmpeg.get_ffmpeg_exe(), '/tmp/bin/ffmpeg')
+    for url, p in (('https://github.com/google/fonts/raw/main/ofl/anton/Anton-Regular.ttf', '/tmp/fonts/ofl/anton/Anton-Regular.ttf'),
+                   ('https://github.com/google/fonts/raw/main/ofl/montserrat/Montserrat%5Bwght%5D.ttf', '/tmp/fonts/ofl/montserrat/Montserrat[wght].ttf')):
+        os.makedirs(os.path.dirname(p), exist_ok=True)
+        if not os.path.exists(p): open(p, 'wb').write(requests.get(url, timeout=60).content)
+    return os.path.exists('/tmp/pm/tools/motion.py')
+
+def _upload(path):
+    r, e = upload_local_file(path)  # noqa: F821 (workbench helper)
+    return {'error': str(e)} if e else {'s3key': r.get('s3key'), 'url': r.get('s3_url')}
+
+def upnext_video(u):
+    json.dump(u, open('/tmp/u.json', 'w'))
+    code, log = _sh(f'cd /tmp/pm && {ENV} python3 tools/upnext_motion.py /tmp/u.json /tmp/upnext.mp4')
+    return _upload('/tmp/upnext.mp4') if code == 0 else {'error': log}
+
+def story_videos(plan):
+    """Fetches thumbnails straight from YouTube, renders one 8 s vertical video per planned item, uploads each."""
+    json.dump(plan, open('/tmp/plan.json', 'w'))
+    code, ids = _sh(f'cd /tmp/pm && {ENV} python3 tools/story_card.py /tmp/plan.json --ids')
+    os.makedirs('/tmp/pm/site/social/thumbs', exist_ok=True)
+    for vid in (json.loads(ids.strip().splitlines()[-1]) if code == 0 else []):
+        for q in ('maxresdefault', 'hqdefault'):
+            r = requests.get(f'https://i.ytimg.com/vi/{vid}/{q}.jpg', timeout=20)
+            if r.ok and len(r.content) > 5000: open(f'/tmp/pm/site/social/thumbs/{vid}.jpg', 'wb').write(r.content); break
+    code, log = _sh(f'cd /tmp/pm && {ENV} python3 tools/story_card.py /tmp/plan.json --motion > /tmp/stories.json')
+    if code: return {'error': log}
+    out = {}
+    for e in json.load(open('/tmp/stories.json')):
+        if e['media_id'] in out or not e.get('video'): continue
+        out[e['media_id']] = _upload('/tmp/pm/site/' + e['video'])
+    return out
