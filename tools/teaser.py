@@ -6,7 +6,7 @@ usage: teaser.py --src in.mp4 --id m-xxx --title "..." [--artist ..] [--category
 Outputs: <id>-v.mp4 (1080x1920 Reels/TikTok/Shorts), <id>-h.mp4 (1280x720 Facebook/X), <id>-card.jpg (1080x1350)."""
 import argparse, os, subprocess, json, textwrap
 from PIL import Image, ImageDraw, ImageFont, ImageFilter
-F = '/usr/share/fonts/truetype/google-fonts/'
+F = os.environ.get('PLAYMODE_FONTS', '/usr/share/fonts/truetype/google-fonts/')
 ANTON = F + 'ofl/anton/Anton-Regular.ttf'; MONT = F + 'ofl/montserrat/Montserrat[wght].ttf'
 LOGO = os.path.join(os.path.dirname(__file__), 'logo.png')
 RED, CRIM, ORG, CREAM = (227, 20, 28), (142, 11, 19), (255, 122, 26), (255, 244, 230)
