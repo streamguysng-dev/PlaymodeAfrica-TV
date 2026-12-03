@@ -4,7 +4,7 @@
   "updatedBy": "Claude",
   "settings": {
     "channelName": "PlayMode 24",
-    "siteUrl": "https://playmodeafrica.netlify.app",
+    "siteUrl": "https://playmodeafrica-tv.streamguysng.workers.dev",
     "timezone": "Africa/Lagos",
     "pollSeconds": 60,
     "youtube": {
