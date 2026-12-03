@@ -4926,8 +4926,8 @@
     },
     "hashtags": "#PlayModeTV #SwitchToYourPlayMode",
     "caps": {
-      "perPagePerDay": 14,
-      "minGapMinutes": 0
+      "perPagePerHour": 5,
+      "minGapMinutes": 9
     },
     "quiet": {
       "from": "00:30",

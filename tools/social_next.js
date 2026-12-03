@@ -1,6 +1,6 @@
 #!/usr/bin/env node
 // PlayMode social: what to post next, and a log of what was posted.
-//   node tools/social_next.js plan [--from-min 12] [--to-min 72]  -> JSON: paced Facebook posts (max one item per Page per hour;
+//   node tools/social_next.js plan [--from-min 12] [--to-min 72]  -> JSON: paced Facebook posts (up to 5 items per Page per hour, 9+ min apart;
 //                                                                    bumpers and montages never posted)
 //   node tools/social_next.js upnext [--from-min 12]               -> JSON for the hourly "Coming up" card (feed to upnext_card.py)
 //   node tools/social_next.js log --media ID --at ISO --page PAGEID --post POSTID [--status posted|failed]
@@ -28,24 +28,32 @@ if (cmd === 'plan') {
   for (const t of [pages.main, pages.gospel].filter(Boolean)) {
     const mine = air.filter(a => t === pages.main || (t.sections || []).includes(a.media.section) || (t.categories || []).includes(a.media.category));
     for (let h = Math.floor(from / H) * H; h < to; h += H) {
-      if (posted.some(l => l.page === t.id && Date.parse(l.at) >= h && Date.parse(l.at) < h + H)) continue;
-      if (posted.filter(l => l.page === t.id && lagosDay(Date.parse(l.at)) === lagosDay(h)).length + out.filter(o => o.page_id === t.id && lagosDay(Date.parse(o.at)) === lagosDay(h)).length >= cap) continue;
+      const perHour = +((so.caps || {}).perPagePerHour || 5), gap = +((so.caps || {}).minGapMinutes || 9) * 60000;
+      const already = posted.filter(l => l.page === t.id && Date.parse(l.at) >= h && Date.parse(l.at) < h + H).map(l => Date.parse(l.at));
+      let room = perHour - already.length;
+      if (room <= 0) continue;
       const inHour = mine.filter(a => a.at >= Math.max(h, from) && a.at < Math.min(h + H, to));
-      if (!inHour.length) continue;
-      const recent = id => posted.concat(out).some(l => l.page === t.id || l.page_id === t.id ? ((l.mediaId || l.media_id) === id && Math.abs(Date.parse(l.at) - h) < 4 * H) : false);
+      const recent = id => posted.some(l => l.page === t.id && l.mediaId === id && Math.abs(Date.parse(l.at) - h) < 4 * H) || out.some(o => o.page_id === t.id && o.media_id === id);
       const fresh = inHour.filter(a => !recent(a.media.id));
       if (!fresh.length) continue;
       const okShow = a => t === pages.main || /gospel/i.test((shows.find(x => x.id === a.block.showId) || {}).genre || '');
-      const starts = fresh.filter(a => a.block && a.block.showId && okShow(a) && Math.abs(a.at - Date.parse(a.block.start)) < 15 * 60000 && !air.some(x => x.block === a.block && x.at < a.at));
-      const ownBulletin = fresh.filter(a => a.media.source === 'claude');
-      const live = fresh.filter(a => a.media.live);
-      const pick = live[0] || starts[0] || ownBulletin[0] || fresh.slice().sort((x, y) => Math.abs(x.at - h - H / 2) - Math.abs(y.at - h - H / 2))[0];
-      const m = pick.media, link = PlayModeSocial.watchLink(st, m, pick.at);
-      let message;
-      if (pick === starts[0] && !m.live) message = `📺 Now on PlayMode 24: ${showName(pick.block.showId)}\nStarting with ${m.title}${m.artist ? ' by ' + m.artist : ''}\nWATCH NOW 👉 ${link}\n${so.hashtags || ''}`;
-      else message = PlayModeSocial.caption(st, m, pick.at);
-      if (t === pages.gospel && !/#PlayModeGospel/.test(message)) message += ' #PlayModeGospel';
-      out.push({ page_id: t.id, page: t.name, at: new Date(pick.at).toISOString(), scheduled_publish_time: Math.floor(pick.at / 1000), media_id: m.id, message, link });
+      const isStart = a => a.block && a.block.showId && okShow(a) && Math.abs(a.at - Date.parse(a.block.start)) < 15 * 60000 && !air.some(x => x.block === a.block && x.at < a.at);
+      // priority: live events, programme starts, PlayMode's own bulletins, then the rest spread through the hour
+      const rank = a => a.media.live ? 0 : isStart(a) ? 1 : a.media.source === 'claude' ? 2 : 3;
+      const chosen = [], taken = posted.filter(l => l.page === t.id).map(l => Date.parse(l.at)).concat(out.filter(o => o.page_id === t.id).map(o => Date.parse(o.at)));
+      for (const a of fresh.slice().sort((x, y) => rank(x) - rank(y) || x.at - y.at)) {
+        if (room <= 0) break;
+        if (taken.some(t0 => Math.abs(t0 - a.at) < gap)) continue;
+        chosen.push(a); taken.push(a.at); room--;
+      }
+      for (const pick of chosen) {
+        const m = pick.media, link = PlayModeSocial.watchLink(st, m, pick.at);
+        let message;
+        if (isStart(pick) && !m.live) message = `📺 Now on PlayMode 24: ${showName(pick.block.showId)}\nStarting with ${m.title}${m.artist ? ' by ' + m.artist : ''}\nWATCH NOW 👉 ${link}\n${so.hashtags || ''}`;
+        else message = PlayModeSocial.caption(st, m, pick.at);
+        if (t === pages.gospel && !/#PlayModeGospel/.test(message)) message += ' #PlayModeGospel';
+        out.push({ page_id: t.id, page: t.name, at: new Date(pick.at).toISOString(), scheduled_publish_time: Math.floor(pick.at / 1000), media_id: m.id, message, link });
+      }
     }
   }
   console.log(JSON.stringify(out.sort((x, y) => x.scheduled_publish_time - y.scheduled_publish_time), null, 1));
