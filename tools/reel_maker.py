@@ -69,6 +69,7 @@ def main():
     tmp = a.out[:-4] + '.part.mp4'
     enc = subprocess.Popen(['ffmpeg', '-y', '-loglevel', 'error', '-f', 'rawvideo', '-pix_fmt', 'rgb24', '-s', f'{W}x{H}', '-r', str(FPS), '-i', '-',
                             '-ss', str(a.start), '-t', str(dur), '-i', a.src, '-map', '0:v', '-map', '1:a?', '-shortest',
+                            *(['-vf', 'scale=' + os.environ['REEL_OUT'] + ':flags=lanczos'] if os.environ.get('REEL_OUT') else []),
                             '-c:v', 'libx264', '-preset', 'veryfast', '-crf', '21', '-threads', '2', '-x264-params', 'rc-lookahead=8:sync-lookahead=0', '-pix_fmt', 'yuv420p', '-c:a', 'aac', '-b:a', '128k',
                             '-movflags', '+faststart', tmp], stdin=subprocess.PIPE)
     n, sz = 0, VW * VH * 3

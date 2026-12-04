@@ -11,7 +11,7 @@ import json, os, re, subprocess
 import requests
 
 REPO = 'https://github.com/streamguysng-dev/PlaymodeAfrica-TV.git'
-ENV = 'PATH=/tmp/bin:$PATH PLAYMODE_FONTS=/tmp/fonts/'
+ENV = 'PATH=/tmp/bin:$PATH PLAYMODE_FONTS=/tmp/fonts/ REEL_OUT=720:1280'  # the workbench has ~1 GB RAM: encode Reels at 720p
 
 def _sh(cmd, t=170):
     r = subprocess.run(cmd, shell=True, capture_output=True, text=True, timeout=t)
