@@ -1,0 +1,13 @@
+{
+  "_note": "What the engine may clip as video. 'own' = PlayMode's own material. 'permitted' = the owner gave written permission (record where and when). Anything else: no video clips; use a quote card with credit, or share the creator's official post.",
+  "own": ["site/media/*.mp4 (bulletins, News Jollof, gists, Ofala, montages, bumpers)", "PlayMode motion cards"],
+  "permitted": [
+    {"name": "Pastor Samuel Obiorah / Life of Faith Gospel Assembly", "channels": ["UCfD4LtRjR6OByQjbhdfIYtw", "UCKL-UIYBCVoxSJu4pQlMFtQ"], "basis": "Ifeanyi is General Director of Media Production for Life of Faith Gospel Assembly (confirm church sign-off)", "since": "2026-12-04"}
+  ],
+  "requested": [
+    {"name": "KaaTruths", "channel": "UCflF8HioIvtxyCiQ8EJWAfg", "status": "permission request to send"},
+    {"name": "With Chude", "channel": "UC3C0OxzGKuFKJUpv-Dn-6fA", "status": "permission request to send"},
+    {"name": "Tea With Tay", "channel": "UClga-D_n8Ut3fvfkCzBMRZg", "status": "permission request to send"},
+    {"name": "Glitch Africa", "channel": "UCjzMxK80T1QVR7SbJ5iuC7Q", "status": "permission request to send"}
+  ]
+}

@@ -53,3 +53,21 @@ def story_videos(plan):
         if e['media_id'] in out or not e.get('video'): continue
         out[e['media_id']] = _upload('/tmp/pm/site/' + e['video'])
     return out
+
+def reel(src, start, dur, hook, kicker='NOW SHOWING ON PLAYMODE 24', sub='', credit='', cta='Watch free on PlayMode TV · link in comments'):
+    """Split-screen Reel. src: a path in the repo (e.g. 'site/media/news-jollof.mp4') or a local file in the sandbox.
+    Only our own material or a permitted source (tools/viral/sources.json)."""
+    import shlex
+    p = src if os.path.isabs(src) else '/tmp/pm/' + src
+    args = ' '.join(f'--{k} {shlex.quote(str(v))}' for k, v in (('src', p), ('start', start), ('dur', dur), ('hook', hook), ('kicker', kicker),
+                                                                ('sub', sub), ('credit', credit), ('cta', cta), ('out', '/tmp/reel.mp4')))
+    code, log = _sh(f'cd /tmp/pm && {ENV} python3 tools/reel_maker.py {args}', t=175)
+    return _upload('/tmp/reel.mp4') if code == 0 else {'error': log}
+
+def quote(quote, speaker, show='', kicker='ON PLAYMODE PODCASTS', credit='', cta='Watch the full conversation free on PlayMode TV'):
+    """Motion quote card plus a still; returns {'video': {...}, 'still': {...}}."""
+    import shlex
+    args = ' '.join(f'--{k} {shlex.quote(str(v))}' for k, v in (('quote', quote), ('speaker', speaker), ('show', show), ('kicker', kicker),
+                                                                ('credit', credit), ('cta', cta), ('still', '/tmp/quote.jpg'), ('out', '/tmp/quote.mp4')))
+    code, log = _sh(f'cd /tmp/pm && {ENV} python3 tools/quote_card.py {args}')
+    return {'video': _upload('/tmp/quote.mp4'), 'still': _upload('/tmp/quote.jpg')} if code == 0 else {'error': log}

@@ -1,0 +1,24 @@
+{
+  "_note": "Daily posting plan (Lagos time). Facebook total 18-21 a day across both Pages, most of it Stories. Links never go in the post body: put the watch link in the first comment. Groups: Facebook's API cannot post to Groups, so the engine sends Ifeanyi a daily share pack instead.",
+  "slots": {
+    "07:20": [{"page": "main", "kind": "story", "what": "today's lineup motion card"},
+              {"page": "gospel", "kind": "story", "what": "morning worship / NSPPD moment"}],
+    "09:20": [{"page": "main", "kind": "reel", "what": "best own clip: headlines or sports bulletin, split-screen Reel"},
+              {"page": "main", "kind": "story", "what": "same Reel to Story"}],
+    "12:20": [{"page": "main", "kind": "reel", "what": "News Jollof Pidgin Reel (own)"},
+              {"page": "main", "kind": "story", "what": "News Jollof to Story"},
+              {"page": "gospel", "kind": "feed", "what": "gospel quote card (sermon or gospel artist interview)"}],
+    "15:20": [{"page": "main", "kind": "feed", "what": "quote card from a podcast/interview, or an engagement question post (no link)"},
+              {"page": "main", "kind": "story", "what": "Sports Desk at 4 teaser"}],
+    "17:00": [{"page": "main", "kind": "feed", "what": "PlayMode Prime 'tonight' motion card"},
+              {"page": "main", "kind": "story", "what": "tonight motion card"},
+              {"page": "gospel", "kind": "story", "what": "evening gospel highlight"}],
+    "19:20": [{"page": "main", "kind": "reel", "what": "strongest clip of the day (own or permitted), split-screen Reel"},
+              {"page": "main", "kind": "story", "what": "8pm movie teaser"}],
+    "21:20": [{"page": "main", "kind": "feed", "what": "engagement post: poll/question about tonight's movie or the day's hot topic (no link)"},
+              {"page": "main", "kind": "story", "what": "late-night podcast quote"},
+              {"page": "gospel", "kind": "feed", "what": "gospel Reel or quote (Sunday: Pastor Sam Obiorah 5pm clip)"}]
+  },
+  "instagram": {"reels_per_day": 2, "stories_per_day": 6, "use": "the two highest-scoring Reels of the day, and Stories at 07:20, 12:20, 17:00, 19:20, 21:20"},
+  "min_viral_score": 75
+}
