@@ -355,5 +355,122 @@
    "ig_story_media": "18116535391887447"
   },
   "status": "posted (Facebook video Story, processing at log time + Instagram Story #3 today)"
+ },
+ {
+  "at": "2026-12-04T16:25:00+01:00",
+  "slot": "16:20",
+  "page": "main",
+  "kind": "feed",
+  "format": "motion tonight card (upnext_motion.py layout with hook headline, 10 s, music bed, 1080x1350)",
+  "material": "Tonight on PlayMode 24: The Experience 21 LIVE 18:00 till dawn (site/station.json exp21), then Morning Worship, News Hour; this hour PlayMode Prime (Davido, Sabinus, Prospa Ochimana)",
+  "hook": "You no fit reach Onikan tonight? No wahala 😄",
+  "caption": "You no fit reach Onikan tonight? No wahala 😄\nThe Experience 21 is live on PlayMode 24 from 6pm till dawn. Jesus, The Rock. Free, on your phone or TV.\nWhich worship song you want hear first tonight? 👇\n#PlayModeTV #SwitchToYourPlayMode #TheExperience21 #JesusTheRock",
+  "variants": [
+   [
+    "COMING UP NEXT lineup card, caption 'Tonight on PlayMode 24'",
+    58
+   ],
+   [
+    "12 hours of worship. Live. Free. The Experience 21 starts 6pm",
+    84
+   ],
+   [
+    "You no fit reach Onikan tonight? No wahala 😄 (card: NO REACH ONIKAN?)",
+    88
+   ],
+   [
+    "From Davido to Davidic worship: tonight on PlayMode 24",
+    70
+   ],
+   [
+    "Onikan traffic don start? Stay for house, watch The Experience live free",
+    82
+   ]
+  ],
+  "score": 88,
+  "ids": {
+   "video_id": "1890115702001206",
+   "post_id": "417390175104899_1459204326340991",
+   "first_comment": "1459204326340991_1150154977945994",
+   "permalink": "https://www.facebook.com/reel/1890115702001206/"
+  },
+  "status": "posted (Facebook video post; first comment added on 2nd attempt once video finished processing)"
+ },
+ {
+  "at": "2026-12-04T16:25:00+01:00",
+  "slot": "16:20",
+  "page": "main",
+  "kind": "story",
+  "format": "motion story card (story_card.card_motion, 8 s, branded 6PM panel)",
+  "material": "The Experience 21 live 6pm (exp21)",
+  "hook": "No reach Onikan? Watch am live for here",
+  "caption": "(Story: no caption) sub: The Experience 21 · 6pm till dawn · free",
+  "variants": [
+   [
+    "The Experience 21 starts 6PM · Live & free",
+    80
+   ],
+   [
+    "No reach Onikan? Watch am live for here",
+    85
+   ],
+   [
+    "Countdown: 6PM. Lagos go shake 🙌",
+    78
+   ],
+   [
+    "Tonight's lineup",
+    58
+   ],
+   [
+    "12 hours of worship. Free. From 6pm",
+    81
+   ]
+  ],
+  "score": 85,
+  "ids": {
+   "fb_story_post": "2372915153248553",
+   "fb_video": "1488772155917201",
+   "ig_story": "17904425388674690"
+  },
+  "status": "posted (Facebook video Story, processing at log time + Instagram Story #4 today)"
+ },
+ {
+  "at": "2026-12-04T16:25:00+01:00",
+  "slot": "16:20",
+  "page": "gospel",
+  "kind": "story",
+  "format": "motion story card (story_card.card_motion, 8 s, branded TONIGHT panel)",
+  "material": "The Experience 21 live 6pm till dawn, theme Jesus, The Rock (exp21)",
+  "hook": "Your seat for The Experience 21 is free tonight",
+  "caption": "(Story: no caption) sub: Jesus, The Rock · live 6pm till dawn",
+  "variants": [
+   [
+    "Tonight we worship till dawn 🙏",
+    83
+   ],
+   [
+    "Jesus, The Rock. 12 hours. Live from 6pm",
+    82
+   ],
+   [
+    "Evening gospel: Out Of My Belly, Prospa Ochimana 5:24pm",
+    68
+   ],
+   [
+    "Your seat for The Experience 21 is free tonight",
+    84
+   ],
+   [
+    "Wherever you are tonight, worship with Lagos",
+    80
+   ]
+  ],
+  "score": 84,
+  "ids": {
+   "fb_story_post": "1136279189196406",
+   "fb_video": "1811722739898649"
+  },
+  "status": "posted (Facebook video Story, processing at log time)"
  }
 ]
