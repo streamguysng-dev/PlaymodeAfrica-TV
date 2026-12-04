@@ -1,79 +1,157 @@
 [
- {
-  "at": "2026-12-04T07:30:00+01:00",
-  "slot": "07:20",
-  "page": "main",
-  "kind": "story",
-  "format": "motion story card (story_card.py, 8 s)",
-  "material": "The Experience 21 live tonight 6pm (site/station.json exp21)",
-  "hook": "Where will you watch The Experience tonight?",
-  "caption": "(Story: no caption) sub: Live and free on PlayMode 24 · 6pm till dawn",
-  "variants": [
-   [
-    "COMING UP NEXT lineup card (NSPPD, News Hour, Daytime)",
-    58
-   ],
-   [
-    "The Experience 21 is TONIGHT · 6pm till dawn, live and free",
-    81
-   ],
-   [
-    "Where will you watch The Experience tonight? · Live and free on PlayMode 24",
-    84
-   ],
-   [
-    "The Experience don land! Tonight 6pm, watch am free",
-    80
-   ],
-   [
-    "12 hours of worship tonight. Free.",
-    79
-   ]
-  ],
-  "score": 84,
-  "ids": {
-   "fb_story_post": "4515680738748373",
-   "fb_video": "1712250513951351",
-   "ig_story": "18226854799342131"
+  {
+    "at": "2026-12-04T07:30:00+01:00",
+    "slot": "07:20",
+    "page": "main",
+    "kind": "story",
+    "format": "motion story card (story_card.py, 8 s)",
+    "material": "The Experience 21 live tonight 6pm (site/station.json exp21)",
+    "hook": "Where will you watch The Experience tonight?",
+    "caption": "(Story: no caption) sub: Live and free on PlayMode 24 · 6pm till dawn",
+    "variants": [
+      [
+        "COMING UP NEXT lineup card (NSPPD, News Hour, Daytime)",
+        58
+      ],
+      [
+        "The Experience 21 is TONIGHT · 6pm till dawn, live and free",
+        81
+      ],
+      [
+        "Where will you watch The Experience tonight? · Live and free on PlayMode 24",
+        84
+      ],
+      [
+        "The Experience don land! Tonight 6pm, watch am free",
+        80
+      ],
+      [
+        "12 hours of worship tonight. Free.",
+        79
+      ]
+    ],
+    "score": 84,
+    "ids": {
+      "fb_story_post": "4515680738748373",
+      "fb_video": "1712250513951351",
+      "ig_story": "18226854799342131"
+    },
+    "status": "posted (Facebook Story + Instagram Story)"
   },
-  "status": "posted (Facebook Story + Instagram Story)"
- },
- {
-  "at": "2026-12-04T07:30:00+01:00",
-  "slot": "07:20",
-  "page": "gospel",
-  "kind": "story",
-  "format": "motion story card (story_card.py, 8 s)",
-  "material": "NSPPD Live with Pastor Jerry Eze, 07:00-09:00 on PlayMode 24",
-  "hook": "Have you prayed today? NSPPD is LIVE now",
-  "caption": "(Story: no caption) sub: Pastor Jerry Eze · live on PlayMode Gospel till 9am",
-  "variants": [
-   [
-    "NSPPD Live with Pastor Jerry Eze",
-    62
-   ],
-   [
-    "Have you prayed today? NSPPD is LIVE now",
-    83
-   ],
-   [
-    "7am prayers: NSPPD live now",
-    70
-   ],
-   [
-    "Make we pray together. NSPPD dey live now",
-    80
-   ],
-   [
-    "Start your Friday with prayer. NSPPD LIVE",
-    81
-   ]
-  ],
-  "score": 83,
-  "ids": {
-   "fb_story_post": "1639166501589040",
-   "fb_video": "1790399806422262"
+  {
+    "at": "2026-12-04T07:30:00+01:00",
+    "slot": "07:20",
+    "page": "gospel",
+    "kind": "story",
+    "format": "motion story card (story_card.py, 8 s)",
+    "material": "NSPPD Live with Pastor Jerry Eze, 07:00-09:00 on PlayMode 24",
+    "hook": "Have you prayed today? NSPPD is LIVE now",
+    "caption": "(Story: no caption) sub: Pastor Jerry Eze · live on PlayMode Gospel till 9am",
+    "variants": [
+      [
+        "NSPPD Live with Pastor Jerry Eze",
+        62
+      ],
+      [
+        "Have you prayed today? NSPPD is LIVE now",
+        83
+      ],
+      [
+        "7am prayers: NSPPD live now",
+        70
+      ],
+      [
+        "Make we pray together. NSPPD dey live now",
+        80
+      ],
+      [
+        "Start your Friday with prayer. NSPPD LIVE",
+        81
+      ]
+    ],
+    "score": 83,
+    "ids": {
+      "fb_story_post": "1639166501589040",
+      "fb_video": "1790399806422262"
+    },
+    "status": "posted (Facebook Story)"
   },
-  "status": "posted (Facebook Story)"
- }
+  {
+    "at": "2026-12-04T09:25:00+01:00",
+    "slot": "09:20",
+    "page": "main",
+    "material": "site/media/headlines-today.mp4 7.0-42.0 s (petrol cut, Christmas airfares, revised budget); own",
+    "hook": "Petrol don drop... but see Christmas flight price! 😳",
+    "caption": "Petrol don drop... but see Christmas flight price! 😳\nDangote and NNPC cut pump prices this week, but a one-way Lagos to Asaba seat for 21 December now costs about ₦337,500.\nHow you go travel this Christmas: road, air or you dey Lagos? 👇\n#PlayModeTV #SwitchToYourPlayMode #ChristmasTravel #FuelPrice #NigeriaNews",
+    "variants": [
+      [
+        "Petrol don drop... but see Christmas flight price! 😳",
+        86
+      ],
+      [
+        "₦337,500 to fly Lagos to Asaba one way?! 😳",
+        84
+      ],
+      [
+        "Good news at the pump, bad news at the airport ✈️",
+        80
+      ],
+      [
+        "Your December journey home just got more expensive",
+        74
+      ],
+      [
+        "Today's PlayMode Headlines: fuel, flights, budget",
+        58
+      ]
+    ],
+    "score": 86,
+    "kind": "reel",
+    "format": "split-screen Reel (reel_maker.py, 35 s, own sound)",
+    "ids": {
+      "video_id": "2160110717980608",
+      "post_id": "417390175104899_1458844176377006",
+      "first_comment": "1458844176377006_28580368244971076",
+      "permalink": "https://www.facebook.com/reel/2160110717980608/"
+    },
+    "status": "posted (Facebook Reel + link first comment)"
+  },
+  {
+    "at": "2026-12-04T09:25:00+01:00",
+    "slot": "09:20",
+    "page": "main",
+    "material": "site/media/headlines-today.mp4 7.0-42.0 s (petrol cut, Christmas airfares, revised budget); own",
+    "hook": "Petrol don drop... but see Christmas flight price! 😳",
+    "caption": "Petrol don drop... but see Christmas flight price! 😳\nDangote and NNPC cut pump prices this week, but a one-way Lagos to Asaba seat for 21 December now costs about ₦337,500.\nHow you go travel this Christmas: road, air or you dey Lagos? 👇\n#PlayModeTV #SwitchToYourPlayMode #ChristmasTravel #FuelPrice #NigeriaNews",
+    "variants": [
+      [
+        "Petrol don drop... but see Christmas flight price! 😳",
+        86
+      ],
+      [
+        "₦337,500 to fly Lagos to Asaba one way?! 😳",
+        84
+      ],
+      [
+        "Good news at the pump, bad news at the airport ✈️",
+        80
+      ],
+      [
+        "Your December journey home just got more expensive",
+        74
+      ],
+      [
+        "Today's PlayMode Headlines: fuel, flights, budget",
+        58
+      ]
+    ],
+    "score": 86,
+    "kind": "story",
+    "format": "video Story (same Reel, 35 s)",
+    "ids": {
+      "video_id": "1668907754930825",
+      "post_id": "2248755086055335"
+    },
+    "status": "posted (Facebook video Story; processing at log time). Instagram Reel version rendered (link in bio CTA) but not posted: kept the 2 daily IG Reels for the afternoon/evening slots per learnings."
+  }
 ]
