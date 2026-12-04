@@ -71,7 +71,7 @@ def main():
             'category': ev.get('category', 'Live'), 'section': ev.get('section', 'live'), 'source': 'youtube', 'channel': ev.get('channel', ''),
             'status': 'ready', 'added': now, 'rights': 'link', 'social': 'always', 'airs': ev.get('airs', ''),
             'event': {'start': ev['start'], 'end': ev['end']}, 'expires': ev['end']}
-
+    if 'news_jollof' in durs:
         own('m-news-jollof', title=f"News Jollof at 12: {day:%A %-d %B}", artist='PlayMode News', src=f'media/news-jollof.mp4?d={tag}', thumb=f'media/news-jollof.jpg?d={tag}',
             dur=durs['news_jollof'], category='News', section='news', added=now, daily=True, social='auto')
     exp = (day + dt.timedelta(days=2)).isoformat()

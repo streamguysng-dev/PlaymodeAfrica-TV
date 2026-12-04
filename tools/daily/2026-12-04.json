@@ -1,19 +1,155 @@
 {
   "date": "2026-12-04",
   "weather": {
-    "Lagos": [[55, 51], [30, 30], [28, 26], [94, 72]],
-    "Abuja": [[3, 2], [34, 33], [25, 25], [0, 0]],
-    "Onitsha": [[3, 3], [35, 34], [26, 26], [4, 0]],
-    "Port Harcourt": [[3, 51], [35, 35], [26, 26], [33, 13]],
-    "Enugu": [[3, 3], [34, 34], [24, 24], [0, 0]],
-    "Kano": [[0, 3], [32, 30], [19, 19], [0, 0]],
-    "Ibadan": [[55, 51], [33, 33], [26, 25], [78, 9]],
-    "Benin City": [[53, 51], [33, 32], [25, 24], [78, 24]]
+    "Lagos": [
+      [
+        55,
+        51
+      ],
+      [
+        30,
+        30
+      ],
+      [
+        28,
+        26
+      ],
+      [
+        94,
+        72
+      ]
+    ],
+    "Abuja": [
+      [
+        3,
+        2
+      ],
+      [
+        34,
+        33
+      ],
+      [
+        25,
+        25
+      ],
+      [
+        0,
+        0
+      ]
+    ],
+    "Onitsha": [
+      [
+        3,
+        3
+      ],
+      [
+        35,
+        34
+      ],
+      [
+        26,
+        26
+      ],
+      [
+        4,
+        0
+      ]
+    ],
+    "Port Harcourt": [
+      [
+        3,
+        51
+      ],
+      [
+        35,
+        35
+      ],
+      [
+        26,
+        26
+      ],
+      [
+        33,
+        13
+      ]
+    ],
+    "Enugu": [
+      [
+        3,
+        3
+      ],
+      [
+        34,
+        34
+      ],
+      [
+        24,
+        24
+      ],
+      [
+        0,
+        0
+      ]
+    ],
+    "Kano": [
+      [
+        0,
+        3
+      ],
+      [
+        32,
+        30
+      ],
+      [
+        19,
+        19
+      ],
+      [
+        0,
+        0
+      ]
+    ],
+    "Ibadan": [
+      [
+        55,
+        51
+      ],
+      [
+        33,
+        33
+      ],
+      [
+        26,
+        25
+      ],
+      [
+        78,
+        9
+      ]
+    ],
+    "Benin City": [
+      [
+        53,
+        51
+      ],
+      [
+        33,
+        32
+      ],
+      [
+        25,
+        24
+      ],
+      [
+        78,
+        24
+      ]
+    ]
   },
   "weather_say": [
     "Good morning, it's Friday the fourth of December. Here is your PlayMode weather across Nigeria.",
     "Today, drizzle in Lagos with a high chance of rain and thirty degrees. Showers too in Ibadan and Benin City. Abuja stays dry at thirty-four, and Onitsha and Port Harcourt are hottest at thirty-five.",
-    "Tomorrow, light drizzle again in Lagos at thirty degrees. Abuja is dry at thirty-three, Port Harcourt holds at thirty-five, and Kano stays sunny with cool nights of nineteen degrees.",
+    "Tomorrow, light drizzle again in Lagos at thirty degrees. Abuja is dry at thirty-three, Port Harcourt holds at thirty-five, and Kano is cloudy at thirty with cool nights of nineteen degrees.",
     "Carry an umbrella in the south-west and stay cool everywhere else. Switch to your PlayMode."
   ],
   "news_clips": [],
@@ -38,7 +174,7 @@
         "say": "Some relief at the pump. Dangote Refinery has cut its petrol price, and NNPC now sells at one thousand, one hundred and ninety naira a litre in Abuja."
       },
       {
-        "kicker": "Christmas travel",
+        "kicker": "Travel",
         "title": "Christmas airfares double on busy routes",
         "when": "",
         "body": "Domestic fares have risen by up to 100 percent in three weeks. A Lagos to Asaba one-way seat for 21 December now costs about N337,500.",
@@ -104,7 +240,7 @@
         "say": "The big one this weekend. Chelsea host Liverpool at Stamford Bridge on Saturday, kick-off at one thirty p.m. Nigerian time."
       },
       {
-        "kicker": "Premier League",
+        "kicker": "EPL",
         "title": "Leaders Arsenal visit Spurs on Sunday",
         "when": "Sunday 6 Dec, 5:30pm WAT",
         "body": "Arsenal top the table on 30 points but have drawn three in a row. Second-placed Man City go to Brentford on Saturday at 9pm.",
@@ -122,7 +258,7 @@
         "say": "In Spain, Barcelona beat Atletico Madrid two goals to one, but Lamine Yamal picked up a hamstring injury and should miss the rest of the year."
       },
       {
-        "kicker": "Nigerians abroad",
+        "kicker": "Naija abroad",
         "title": "Lookman out until mid-January",
         "when": "",
         "body": "Atletico boss Diego Simeone hopes Ademola Lookman can return around 10 to 15 January after a knee injury picked up with the Super Eagles.",
@@ -161,11 +297,11 @@
     "say_outro": "That's your Gospel Gist for today. Be blessed, and switch to your PlayMode.",
     "cards": [
       {
-        "kicker": "Tonight in Lagos",
+        "kicker": "Tonight",
         "title": "The Experience 21: Jesus, The Rock",
         "when": "Friday 4 Dec, from 6pm till dawn",
         "body": "Free all-night worship at Tafawa Balewa Square and Onikan Stadium, two venues for the first time, hosted by Pastor Paul Adefarasin.",
-        "cta": "Free entry",
+        "cta": "Free entry. Live on PlayMode 24 from 6pm",
         "source": "Source: Legit.ng, GMusicPlus",
         "say": "Tonight is The Experience in Lagos. The free all-night worship concert runs from six p.m. at Tafawa Balewa Square and Onikan Stadium."
       },
@@ -188,7 +324,7 @@
         "say": "Next week, the Redeemed Christian Church of God holds its Holy Ghost Congress at Redemption City, from Monday the seventh to Saturday the twelfth."
       },
       {
-        "kicker": "Winners' Chapel",
+        "kicker": "Shiloh",
         "title": "Shiloh 2026 theme is Far Above",
         "when": "December, Canaanland, Ota",
         "body": "Bishop David Oyedepo announced Far Above as the theme for this year's Shiloh at the church's headquarters in Ota, Ogun State.",
@@ -218,7 +354,7 @@
     "say_outro": "That's the gist for today. Stay tuned and switch to your PlayMode.",
     "cards": [
       {
-        "kicker": "Spotify Wrapped",
+        "kicker": "Charts",
         "title": "Asake runs Nigeria's Spotify Wrapped",
         "when": "",
         "body": "Asake is Nigeria's top artist with seven of the top ten songs, M$NEY is top album, and Wizkid and Asake's Jogodo is song of the year.",
@@ -236,7 +372,7 @@
         "say": "Spotify also says Nigerians streamed forty-four percent more local music this year. Wizkid and Seyi Vibez follow Asake in the artist chart."
       },
       {
-        "kicker": "Detty December",
+        "kicker": "Detty Dec",
         "title": "Davido, Wizkid, Asake set for Lagos shows",
         "when": "17 to 28 December",
         "body": "Davido has a three-night residency at the National Theatre from 17 December, Wizkid opens Detty December Fest on the 18th and Asake plays on the 20th.",
@@ -284,7 +420,7 @@
         "say": "Good news for motorists! Dangote don reduce petrol price, and NNPC for Abuja now dey sell one thousand, one hundred and ninety naira per litre."
       },
       {
-        "kicker": "Christmas travel",
+        "kicker": "Travel",
         "title": "Flight ticket don double for December",
         "when": "",
         "body": "Some airfare don rise reach 100 percent. Lagos to Asaba one-way for 21 December now dey about N337,500.",
@@ -326,7 +462,7 @@
     "Petrol prices ease: NNPC sells at N1,190 in Abuja after Dangote's N99 cut",
     "Christmas airfares up to double on busy domestic routes",
     "Chelsea vs Liverpool, Saturday 1:30pm WAT; Spurs vs Arsenal, Sunday 5:30pm",
-    "The Experience 21 tonight from 6pm at TBS and Onikan Stadium, Lagos, free entry",
+    "The Experience 21 tonight from 6pm at TBS and Onikan Stadium, Lagos, live on PlayMode 24",
     "Asake tops Nigeria's Spotify Wrapped 2026",
     "On PlayMode 24 today: Sports Desk at 4pm, PlayMode Prime 5 to 8pm, and the 8pm movie",
     "News Jollof at 12 noon, the gist wey matter, for Pidgin"
