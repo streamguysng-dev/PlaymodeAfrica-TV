@@ -1,0 +1,334 @@
+{
+  "date": "2026-12-04",
+  "weather": {
+    "Lagos": [[55, 51], [30, 30], [28, 26], [94, 72]],
+    "Abuja": [[3, 2], [34, 33], [25, 25], [0, 0]],
+    "Onitsha": [[3, 3], [35, 34], [26, 26], [4, 0]],
+    "Port Harcourt": [[3, 51], [35, 35], [26, 26], [33, 13]],
+    "Enugu": [[3, 3], [34, 34], [24, 24], [0, 0]],
+    "Kano": [[0, 3], [32, 30], [19, 19], [0, 0]],
+    "Ibadan": [[55, 51], [33, 33], [26, 25], [78, 9]],
+    "Benin City": [[53, 51], [33, 32], [25, 24], [78, 24]]
+  },
+  "weather_say": [
+    "Good morning, it's Friday the fourth of December. Here is your PlayMode weather across Nigeria.",
+    "Today, drizzle in Lagos with a high chance of rain and thirty degrees. Showers too in Ibadan and Benin City. Abuja stays dry at thirty-four, and Onitsha and Port Harcourt are hottest at thirty-five.",
+    "Tomorrow, light drizzle again in Lagos at thirty degrees. Abuja is dry at thirty-three, Port Harcourt holds at thirty-five, and Kano stays sunny with cool nights of nineteen degrees.",
+    "Carry an umbrella in the south-west and stay cool everywhere else. Switch to your PlayMode."
+  ],
+  "news_clips": [],
+  "sports_clips": [],
+  "headlines": {
+    "big": "PLAYMODE HEADLINES",
+    "tag": "PLAYMODE NEWS",
+    "header": "PLAYMODE HEADLINES",
+    "sub": "The stories Nigeria is talking about today",
+    "date": "Friday 4 December 2026",
+    "outro": "News every day at 9am, noon and 6pm",
+    "say_intro": "Good morning, it's Friday the fourth of December. Here are your PlayMode headlines.",
+    "say_outro": "Those are your headlines for this Friday. Stay with us for more through the day. Switch to your PlayMode.",
+    "cards": [
+      {
+        "kicker": "Fuel prices",
+        "title": "Petrol prices ease after Dangote and NNPC cuts",
+        "when": "This week",
+        "body": "Dangote Refinery cut its gantry price by N99 a litre, and NNPC now sells at N1,190 in Abuja after two cuts totalling N110.",
+        "cta": "",
+        "source": "Source: Legit.ng",
+        "say": "Some relief at the pump. Dangote Refinery has cut its petrol price, and NNPC now sells at one thousand, one hundred and ninety naira a litre in Abuja."
+      },
+      {
+        "kicker": "Christmas travel",
+        "title": "Christmas airfares double on busy routes",
+        "when": "",
+        "body": "Domestic fares have risen by up to 100 percent in three weeks. A Lagos to Asaba one-way seat for 21 December now costs about N337,500.",
+        "cta": "",
+        "source": "Source: Leadership, citing BusinessDay",
+        "say": "Christmas travel is getting expensive. Domestic airfares have doubled on some routes, with a one-way Lagos to Asaba seat near three hundred and thirty-seven thousand naira."
+      },
+      {
+        "kicker": "Economy",
+        "title": "Revised 2026 budget of N66.46 trillion passed",
+        "when": "",
+        "body": "The National Assembly passed the revised budget and extended capital spending to 31 March 2027. The naira traded near N1,443 to the dollar on the parallel market.",
+        "cta": "",
+        "source": "Source: The Nigeria Brief, Arbiterz",
+        "say": "The National Assembly has passed a revised budget of sixty-six point four six trillion naira, with capital spending now running until the end of March next year."
+      },
+      {
+        "kicker": "Power",
+        "title": "Work starts on 660MW coal power plant in Enugu",
+        "when": "",
+        "body": "Ground was broken for the first phase of a planned 3,600MW project. The state says steadier electricity could follow within 18 to 24 months.",
+        "cta": "",
+        "source": "Source: The Nigeria Brief",
+        "say": "In Enugu, work has begun on a six hundred and sixty megawatt coal power plant, the first phase of a much bigger project to improve electricity supply."
+      },
+      {
+        "kicker": "Elections",
+        "title": "INEC warns against fake results and AI fakes",
+        "when": "Presidential poll: 16 January 2027",
+        "body": "INEC asked the media to help stop fake results and AI-made misinformation ahead of the 2027 general elections.",
+        "cta": "",
+        "source": "Source: Naija News",
+        "say": "The electoral commission has warned against fake results and misinformation made with artificial intelligence, and asked the media to help voters get verified information."
+      },
+      {
+        "kicker": "Football",
+        "title": "Lagos hosts CAF Awards, Flamingos honoured",
+        "when": "Held Wednesday 2 December",
+        "body": "Achraf Hakimi and Temwa Chawinga won Player of the Year. Nigeria's under-17 women, the Flamingos, took the Women's Youth award.",
+        "cta": "",
+        "source": "Source: Nigeria Info FM",
+        "say": "Lagos hosted the CAF Awards, where Achraf Hakimi and Temwa Chawinga were crowned, and Nigeria's under-seventeen Flamingos won the women's youth award."
+      }
+    ]
+  },
+  "sports": {
+    "big": "PLAYMODE SPORTS",
+    "tag": "PLAYMODE SPORTS",
+    "header": "PLAYMODE SPORTS",
+    "sub": "Fixtures, results and the big sports stories",
+    "date": "Friday 4 December 2026",
+    "outro": "Sports Desk daily at 4pm, Sports Weekend from 2pm",
+    "say_intro": "Good morning, it's Friday the fourth of December. This is PlayMode Sports, with the big matches and the latest news.",
+    "say_outro": "That's your sports for now. Catch Sports Desk at four p.m. Switch to your PlayMode.",
+    "cards": [
+      {
+        "kicker": "Big match",
+        "title": "Chelsea vs Liverpool at Stamford Bridge",
+        "when": "Saturday 5 Dec, 1:30pm WAT",
+        "body": "The Premier League weekend opens with Chelsea hosting Liverpool, who sit third on 25 points.",
+        "cta": "",
+        "source": "Source: Sport News Africa",
+        "say": "The big one this weekend. Chelsea host Liverpool at Stamford Bridge on Saturday, kick-off at one thirty p.m. Nigerian time."
+      },
+      {
+        "kicker": "Premier League",
+        "title": "Leaders Arsenal visit Spurs on Sunday",
+        "when": "Sunday 6 Dec, 5:30pm WAT",
+        "body": "Arsenal top the table on 30 points but have drawn three in a row. Second-placed Man City go to Brentford on Saturday at 9pm.",
+        "cta": "",
+        "source": "Source: Sport News Africa",
+        "say": "Leaders Arsenal visit Tottenham on Sunday at five thirty p.m., while Manchester City travel to Brentford on Saturday night at nine."
+      },
+      {
+        "kicker": "LaLiga",
+        "title": "Barcelona edge Atletico, Yamal injured",
+        "when": "Wednesday 2 Dec",
+        "body": "Barcelona beat Atletico Madrid 2-1, but Lamine Yamal hurt his hamstring and is expected to miss the rest of the year.",
+        "cta": "",
+        "source": "Source: Naija News",
+        "say": "In Spain, Barcelona beat Atletico Madrid two goals to one, but Lamine Yamal picked up a hamstring injury and should miss the rest of the year."
+      },
+      {
+        "kicker": "Nigerians abroad",
+        "title": "Lookman out until mid-January",
+        "when": "",
+        "body": "Atletico boss Diego Simeone hopes Ademola Lookman can return around 10 to 15 January after a knee injury picked up with the Super Eagles.",
+        "cta": "",
+        "source": "Source: Legit.ng",
+        "say": "Super Eagles forward Ademola Lookman is out with a knee injury. Atletico boss Diego Simeone hopes he returns in the middle of January."
+      },
+      {
+        "kicker": "NPFL",
+        "title": "Kun Khalifat host Nasarawa United today",
+        "when": "Friday 4 Dec, 4pm, Owerri",
+        "body": "Matchday 16 of the NPFL kicks off at the Dan Anyiam Stadium, with fifth-placed Nasarawa United chasing a rare away win.",
+        "cta": "",
+        "source": "Source: Complete Sports",
+        "say": "At home, NPFL matchday sixteen starts today in Owerri, where Kun Khalifat host Nasarawa United at four p.m."
+      },
+      {
+        "kicker": "CAF Awards",
+        "title": "Hakimi and Chawinga crowned in Lagos",
+        "when": "",
+        "body": "Hakimi won again, Temwa Chawinga took the women's prize, Mamelodi Sundowns were Club of the Year and Sadio Mane got the Excellence Award.",
+        "cta": "",
+        "source": "Source: Nigeria Info FM",
+        "say": "And at the CAF Awards in Lagos, Achraf Hakimi and Temwa Chawinga were named African Players of the Year."
+      }
+    ]
+  },
+  "gospel_gist": {
+    "big": "GOSPEL GIST",
+    "tag": "PLAYMODE GOSPEL",
+    "header": "PLAYMODE GOSPEL GIST",
+    "sub": "Church news, events and gist from across Nigeria",
+    "date": "Friday 4 December 2026",
+    "outro": "PlayMode Gospel, daily on PlayMode 24",
+    "say_intro": "Good morning, it's Friday the fourth of December. Welcome to Gospel Gist, the church news and events from across Nigeria.",
+    "say_outro": "That's your Gospel Gist for today. Be blessed, and switch to your PlayMode.",
+    "cards": [
+      {
+        "kicker": "Tonight in Lagos",
+        "title": "The Experience 21: Jesus, The Rock",
+        "when": "Friday 4 Dec, from 6pm till dawn",
+        "body": "Free all-night worship at Tafawa Balewa Square and Onikan Stadium, two venues for the first time, hosted by Pastor Paul Adefarasin.",
+        "cta": "Free entry",
+        "source": "Source: Legit.ng, GMusicPlus",
+        "say": "Tonight is The Experience in Lagos. The free all-night worship concert runs from six p.m. at Tafawa Balewa Square and Onikan Stadium."
+      },
+      {
+        "kicker": "The lineup",
+        "title": "Mercy Chinwo, Moses Bliss, Travis Greene",
+        "when": "",
+        "body": "Ministers include Nathaniel Bassey, Dunsin Oyekan, Tim Godfrey, Israel Houghton, Sonnie Badu, and first-timers Joe Mettle and Sunmisola Agbebi.",
+        "cta": "",
+        "source": "Source: GMusicPlus",
+        "say": "On stage tonight are Mercy Chinwo, Moses Bliss, Nathaniel Bassey, Dunsin Oyekan, Israel Houghton and Travis Greene, with Joe Mettle making his debut."
+      },
+      {
+        "kicker": "Coming up",
+        "title": "Holy Ghost Congress: The Lord of Hosts",
+        "when": "Monday 7 to Saturday 12 Dec",
+        "body": "RCCG's annual congress holds at Redemption City on the Lagos-Ibadan Expressway. Entry is free, in person or online.",
+        "cta": "",
+        "source": "Source: RCCG via Timilegit",
+        "say": "Next week, the Redeemed Christian Church of God holds its Holy Ghost Congress at Redemption City, from Monday the seventh to Saturday the twelfth."
+      },
+      {
+        "kicker": "Winners' Chapel",
+        "title": "Shiloh 2026 theme is Far Above",
+        "when": "December, Canaanland, Ota",
+        "body": "Bishop David Oyedepo announced Far Above as the theme for this year's Shiloh at the church's headquarters in Ota, Ogun State.",
+        "cta": "",
+        "source": "Source: Legit.ng",
+        "say": "Winners' Chapel has named Far Above as the theme for Shiloh twenty twenty-six, at Canaanland in Ota this December."
+      },
+      {
+        "kicker": "Abroad",
+        "title": "Judikay leads thanksgiving in Accra",
+        "when": "Friday 4 Dec, 6am to noon",
+        "body": "Nigerian gospel singer Judikay headlines Shiloh, the annual thanksgiving service of Cedar Mountain Chapel in East Legon, Accra.",
+        "cta": "",
+        "source": "Source: Graphic Online",
+        "say": "And in Ghana this morning, Nigerian gospel singer Judikay headlines a thanksgiving service at Cedar Mountain Chapel in Accra."
+      }
+    ]
+  },
+  "vibe_gist": {
+    "big": "THE VIBE HQ GIST",
+    "tag": "THE VIBE HQ",
+    "header": "THE VIBE HQ GIST",
+    "sub": "What Nigeria is talking about on X, Google and TikTok",
+    "date": "Friday 4 December 2026",
+    "outro": "The Vibe HQ, every day on PlayMode 24",
+    "say_intro": "Hey, it's Friday the fourth of December! This is The Vibe HQ Gist, what Nigeria is talking about today.",
+    "say_outro": "That's the gist for today. Stay tuned and switch to your PlayMode.",
+    "cards": [
+      {
+        "kicker": "Spotify Wrapped",
+        "title": "Asake runs Nigeria's Spotify Wrapped",
+        "when": "",
+        "body": "Asake is Nigeria's top artist with seven of the top ten songs, M$NEY is top album, and Wizkid and Asake's Jogodo is song of the year.",
+        "cta": "",
+        "source": "Source: The Guardian Nigeria",
+        "say": "Asake owns Spotify Wrapped in Nigeria this year, with seven of the top ten songs. Jogodo with Wizkid is the most streamed song."
+      },
+      {
+        "kicker": "Local is lit",
+        "title": "Nigerians streamed 44% more local music",
+        "when": "",
+        "body": "Spotify says listening to Nigerian music at home rose 44 percent this year, with Wizkid and Seyi Vibez behind Asake in the artist chart.",
+        "cta": "",
+        "source": "Source: The Guardian Nigeria",
+        "say": "Spotify also says Nigerians streamed forty-four percent more local music this year. Wizkid and Seyi Vibez follow Asake in the artist chart."
+      },
+      {
+        "kicker": "Detty December",
+        "title": "Davido, Wizkid, Asake set for Lagos shows",
+        "when": "17 to 28 December",
+        "body": "Davido has a three-night residency at the National Theatre from 17 December, Wizkid opens Detty December Fest on the 18th and Asake plays on the 20th.",
+        "cta": "",
+        "source": "Source: The Will",
+        "say": "Detty December is loading. Davido plays three nights at the National Theatre, Wizkid opens Detty December Fest, and Asake brings his show on the twentieth."
+      },
+      {
+        "kicker": "Global stars",
+        "title": "Lauryn Hill and Brandy coming to Lagos",
+        "when": "20 and 21 December",
+        "body": "Brandy headlines House of R&B at Eko Convention Centre on 20 December, and Lauryn Hill plays Detty December Fest on the 21st.",
+        "cta": "",
+        "source": "Source: The Will",
+        "say": "And the global stars are coming. Brandy sings at Eko Convention Centre on the twentieth, and Lauryn Hill takes the stage on the twenty-first."
+      },
+      {
+        "kicker": "Real talk",
+        "title": "2Baba on fame and family time",
+        "when": "",
+        "body": "Speaking on Channels Television, 2Baba said fame cost him privacy and time with his children, and he wishes he could make up for it.",
+        "cta": "",
+        "source": "Source: Naija News",
+        "say": "Music legend 2Baba got real on Channels Television, saying fame cost him privacy and precious time with his children."
+      }
+    ]
+  },
+  "news_jollof": {
+    "big": "NEWS JOLLOF",
+    "tag": "AT 12",
+    "header": "NEWS JOLLOF AT 12",
+    "sub": "The gist wey matter, for Pidgin",
+    "date": "Friday 4 December 2026",
+    "outro": "News Jollof, every day for 12 noon on PlayMode 24",
+    "say_intro": "Good afternoon o! Na News Jollof at twelve, the gist wey matter today, Friday fourth December. Make we enter am!",
+    "say_outro": "Na so we dey for today. Make you no comot, switch to your PlayMode!",
+    "cards": [
+      {
+        "kicker": "Fuel matter",
+        "title": "Petrol price don come down small",
+        "when": "",
+        "body": "Dangote cut im price by N99 for litre. NNPC for Abuja don drop to N1,190, after two cuts wey reach N110.",
+        "cta": "",
+        "source": "Source: Legit.ng",
+        "say": "Good news for motorists! Dangote don reduce petrol price, and NNPC for Abuja now dey sell one thousand, one hundred and ninety naira per litre."
+      },
+      {
+        "kicker": "Christmas travel",
+        "title": "Flight ticket don double for December",
+        "when": "",
+        "body": "Some airfare don rise reach 100 percent. Lagos to Asaba one-way for 21 December now dey about N337,500.",
+        "cta": "",
+        "source": "Source: Leadership, citing BusinessDay",
+        "say": "If you wan travel go village for Christmas, hold your pocket well. Flight ticket don double for some routes."
+      },
+      {
+        "kicker": "Light matter",
+        "title": "Enugu start work on new power plant",
+        "when": "",
+        "body": "Dem don break ground for 660 megawatt coal power plant for Enugu. Government talk say better light fit come within 18 to 24 months.",
+        "cta": "",
+        "source": "Source: The Nigeria Brief",
+        "say": "For Enugu, work don start on one big power plant. Government talk say steady light fit come within two years."
+      },
+      {
+        "kicker": "Ball gist",
+        "title": "Chelsea and Liverpool go clash Saturday",
+        "when": "Saturday, 1:30pm",
+        "body": "Chelsea go host Liverpool for Stamford Bridge. Arsenal, wey dey top, go visit Spurs on Sunday 5:30pm.",
+        "cta": "",
+        "source": "Source: Sport News Africa",
+        "say": "Football lovers, Chelsea and Liverpool go face each other on Saturday by one thirty. Arsenal go visit Spurs on Sunday evening."
+      },
+      {
+        "kicker": "Weather",
+        "title": "Rain dey for Lagos, sun dey Abuja",
+        "when": "",
+        "body": "Small rain go fall for Lagos, Ibadan and Benin today. Abuja dry for 34 degrees, Onitsha and Port Harcourt hot reach 35.",
+        "cta": "",
+        "source": "Source: Open-Meteo",
+        "say": "Weather side, carry umbrella for Lagos, Ibadan and Benin. Abuja dry, and Port Harcourt and Onitsha go hot reach thirty-five degrees."
+      }
+    ]
+  },
+  "live_events": [],
+  "ticker": [
+    "Petrol prices ease: NNPC sells at N1,190 in Abuja after Dangote's N99 cut",
+    "Christmas airfares up to double on busy domestic routes",
+    "Chelsea vs Liverpool, Saturday 1:30pm WAT; Spurs vs Arsenal, Sunday 5:30pm",
+    "The Experience 21 tonight from 6pm at TBS and Onikan Stadium, Lagos, free entry",
+    "Asake tops Nigeria's Spotify Wrapped 2026",
+    "On PlayMode 24 today: Sports Desk at 4pm, PlayMode Prime 5 to 8pm, and the 8pm movie",
+    "News Jollof at 12 noon, the gist wey matter, for Pidgin"
+  ]
+}
