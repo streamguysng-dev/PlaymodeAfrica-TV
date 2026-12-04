@@ -6,6 +6,17 @@ from PIL import Image, ImageChops, ImageDraw
 
 FPS = 30
 
+def bed(dur):
+    """An original PlayMode music bed (no samples, no licence needed): 120 bpm Afro-style kick, shaker and clap
+    over a warm C-Am-F-G pad. Returns ffmpeg input args and an audio filter with soft fades."""
+    chord = "if(lt(mod(t,8),2),261.63,if(lt(mod(t,8),4),220,if(lt(mod(t,8),6),174.61,196)))"
+    expr = ("0.42*sin(2*PI*(52+60*exp(-25*mod(t,0.5)))*t)*exp(-9*mod(t,0.5))"            # kick on every beat
+            "+0.05*(random(0)*2-1)*exp(-70*mod(t,0.125))"                                 # shaker, 16ths
+            "+0.10*(random(1)*2-1)*exp(-28*mod(t+0.5,1))"                                  # clap on 2 and 4
+            f"+0.055*sin(2*PI*{chord}*t)+0.04*sin(2*PI*{chord}*1.5*t)+0.035*sin(2*PI*{chord}*0.5*t)")  # pad
+    return (['-f', 'lavfi', '-i', f"aevalsrc='{expr}':s=44100:c=stereo:d={dur}"],
+            f'lowpass=f=9000,afade=t=in:d=0.4,afade=t=out:st={max(0, dur - 0.7)}:d=0.7,volume=0.9')
+
 def ease(x): x = max(0.0, min(1.0, x)); return 1 - (1 - x) ** 3
 
 class Layer:
@@ -28,7 +39,7 @@ def render(size, bg, layers, out, dur=10.0, out_at=8.8, glints=(), pulse=None):
     W, H = size; strip = sweep_strip(220, H)
     tmp = out[:-4] + '.part.mp4'
     cmd = ['ffmpeg', '-y', '-loglevel', 'error', '-f', 'rawvideo', '-pix_fmt', 'rgb24', '-s', f'{W}x{H}', '-r', str(FPS), '-i', '-',
-           '-f', 'lavfi', '-i', 'anullsrc=r=44100:cl=stereo', '-map', '0:v', '-map', '1:a', '-shortest',
+           *bed(dur)[0], '-map', '0:v', '-map', '1:a', '-af', bed(dur)[1], '-shortest',
            '-c:v', 'libx264', '-preset', 'veryfast', '-crf', '20', '-pix_fmt', 'yuv420p', '-c:a', 'aac', '-b:a', '64k', '-movflags', '+faststart', tmp]
     p = subprocess.Popen(cmd, stdin=subprocess.PIPE)
     n_layers = len(layers)

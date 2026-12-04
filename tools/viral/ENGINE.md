@@ -17,7 +17,9 @@ quote under 25 words, the speaker, the show, a credit line) or a share of their 
 crop, re-speed or overlay other people's video to avoid detection, whatever is written on the card.
 
 Moments that hook: a strong opinion, a surprising fact or number, a laugh line, a goal, a big emotional beat, a
-question people want answered. Clips 15-35 seconds. The hook must be clear without sound (most people scroll muted).
+question people want answered. Reels run 30-60 seconds and always keep the clip's own sound (reel_maker keeps it; check
+every render has an audio stream with ffprobe before posting). Motion cards carry the PlayMode music bed. The hook must
+still be clear without sound (many people scroll muted).
 
 ## 1b. Transcripts (for quote cards and for finding the best moment)
 

@@ -58,10 +58,10 @@ def put(base, lay, dx=0, dy=0, alpha=1.0):
 
 def main():
     ap = argparse.ArgumentParser()
-    ap.add_argument('--src', required=True); ap.add_argument('--start', type=float, default=0); ap.add_argument('--dur', type=float, default=20)
+    ap.add_argument('--src', required=True); ap.add_argument('--start', type=float, default=0); ap.add_argument('--dur', type=float, default=40)
     ap.add_argument('--hook', required=True); ap.add_argument('--kicker', default='NOW SHOWING ON PLAYMODE 24'); ap.add_argument('--sub', default='')
     ap.add_argument('--credit', default=''); ap.add_argument('--cta', default='Watch free on PlayMode TV · link in comments'); ap.add_argument('--out', required=True)
-    a = ap.parse_args(); dur = min(max(a.dur, 5), 60)
+    a = ap.parse_args(); dur = min(max(a.dur, 5), 60)  # Reels: 30-60 s with the clip's own sound
     bg, top, kick, hook, sub, foot = layers(a)
     dec = subprocess.Popen(['ffmpeg', '-loglevel', 'error', '-ss', str(a.start), '-t', str(dur), '-i', a.src,
                             '-vf', f'scale={VW}:{VH}:force_original_aspect_ratio=increase,crop={VW}:{VH},fps={FPS}', '-f', 'rawvideo', '-pix_fmt', 'rgb24', '-'],
