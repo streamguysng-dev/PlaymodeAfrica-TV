@@ -1,1 +1,79 @@
-[]
+[
+ {
+  "at": "2026-12-04T07:30:00+01:00",
+  "slot": "07:20",
+  "page": "main",
+  "kind": "story",
+  "format": "motion story card (story_card.py, 8 s)",
+  "material": "The Experience 21 live tonight 6pm (site/station.json exp21)",
+  "hook": "Where will you watch The Experience tonight?",
+  "caption": "(Story: no caption) sub: Live and free on PlayMode 24 · 6pm till dawn",
+  "variants": [
+   [
+    "COMING UP NEXT lineup card (NSPPD, News Hour, Daytime)",
+    58
+   ],
+   [
+    "The Experience 21 is TONIGHT · 6pm till dawn, live and free",
+    81
+   ],
+   [
+    "Where will you watch The Experience tonight? · Live and free on PlayMode 24",
+    84
+   ],
+   [
+    "The Experience don land! Tonight 6pm, watch am free",
+    80
+   ],
+   [
+    "12 hours of worship tonight. Free.",
+    79
+   ]
+  ],
+  "score": 84,
+  "ids": {
+   "fb_story_post": "4515680738748373",
+   "fb_video": "1712250513951351",
+   "ig_story": "18226854799342131"
+  },
+  "status": "posted (Facebook Story + Instagram Story)"
+ },
+ {
+  "at": "2026-12-04T07:30:00+01:00",
+  "slot": "07:20",
+  "page": "gospel",
+  "kind": "story",
+  "format": "motion story card (story_card.py, 8 s)",
+  "material": "NSPPD Live with Pastor Jerry Eze, 07:00-09:00 on PlayMode 24",
+  "hook": "Have you prayed today? NSPPD is LIVE now",
+  "caption": "(Story: no caption) sub: Pastor Jerry Eze · live on PlayMode Gospel till 9am",
+  "variants": [
+   [
+    "NSPPD Live with Pastor Jerry Eze",
+    62
+   ],
+   [
+    "Have you prayed today? NSPPD is LIVE now",
+    83
+   ],
+   [
+    "7am prayers: NSPPD live now",
+    70
+   ],
+   [
+    "Make we pray together. NSPPD dey live now",
+    80
+   ],
+   [
+    "Start your Friday with prayer. NSPPD LIVE",
+    81
+   ]
+  ],
+  "score": 83,
+  "ids": {
+   "fb_story_post": "1639166501589040",
+   "fb_video": "1790399806422262"
+  },
+  "status": "posted (Facebook Story)"
+ }
+]
