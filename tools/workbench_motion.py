@@ -87,3 +87,13 @@ def quote(quote, speaker, show='', kicker='ON PLAYMODE PODCASTS', credit='', cta
                                                                 ('credit', credit), ('cta', cta), ('still', '/tmp/quote.jpg'), ('out', '/tmp/quote.mp4')))
     code, log = _sh(f'cd /tmp/pm && {ENV} python3 tools/quote_card.py {args}')
     return {'video': _upload('/tmp/quote.mp4'), 'still': _upload('/tmp/quote.jpg')} if code == 0 else {'error': log}
+
+def fetch(sha, names):
+    """Bring renders pushed by tools/viral/push_renders.sh into Composio storage.
+    Returns {name: {'s3key', 'url'}} ready for FACEBOOK_CREATE_VIDEO_POST (video s3key) or Instagram (video_url)."""
+    out = {}
+    for n in names:
+        r = requests.get(f'https://raw.githubusercontent.com/streamguysng-dev/PlaymodeAfrica-TV/{sha}/{n}', timeout=90)
+        if not r.ok: out[n] = {'error': f'HTTP {r.status_code}'}; continue
+        open('/tmp/' + n, 'wb').write(r.content); out[n] = _upload('/tmp/' + n)
+    return out
