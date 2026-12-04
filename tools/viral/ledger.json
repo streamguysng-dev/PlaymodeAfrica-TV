@@ -273,5 +273,87 @@
    "permalink": "https://www.facebook.com/reel/2688547764907521/"
   },
   "status": "posted (Facebook video post + link first comment)"
+ },
+ {
+  "at": "2026-12-04T15:35:00+01:00",
+  "slot": "15:20",
+  "page": "main",
+  "kind": "feed",
+  "format": "split-screen Reel as engagement (score prediction) post (reel_maker.py, 30 s, own sound); same cut to Instagram Reel #1 today",
+  "material": "site/media/sports-today.mp4 7.5-37.7 s (Chelsea vs Liverpool, Arsenal vs Spurs, Barca/Yamal)",
+  "hook": "Chelsea ? - ? Liverpool. Drop your score below",
+  "caption": "Chelsea ? - ? Liverpool. Drop your score 👇\n\nSaturday, 1:30pm WAT at Stamford Bridge. Liverpool sit third on 25 points, and leaders Arsenal visit Spurs on Sunday.\n\nWho takes it: Chelsea, Liverpool or a draw?\n\n#PlayModeTV #SwitchToYourPlayMode #CHELIV #PremierLeague #NaijaFootball",
+  "variants": [
+   [
+    "Chelsea ? - ? Liverpool. Drop your score below",
+    88
+   ],
+   [
+    "Liverpool third on 25 points. Can Chelsea stop them at the Bridge?",
+    82
+   ],
+   [
+    "Weekend wahala: Chelsea vs Liverpool, Arsenal vs Spurs. Which one you go watch?",
+    80
+   ],
+   [
+    "Arsenal don draw three straight. Spurs go punish them?",
+    77
+   ],
+   [
+    "Big weekend: Chelsea vs Liverpool, Saturday 1:30pm",
+    64
+   ]
+  ],
+  "score": 88,
+  "ids": {
+   "video_id": "1623946452377865",
+   "post_id": "417390175104899_1459153593012731",
+   "first_comment": "1459153593012731_1074794158967878",
+   "permalink": "https://www.facebook.com/reel/1623946452377865/",
+   "ig_container": "17930090001442051",
+   "ig_reel_media": "18140416402660597"
+  },
+  "status": "posted (Facebook video/Reel + watch link first comment; Instagram Reel #1 today, link-in-bio cut). Engagement post chosen over a quote card: no verified transcripts yet for exact quotes."
+ },
+ {
+  "at": "2026-12-04T15:35:00+01:00",
+  "slot": "15:20",
+  "page": "main",
+  "kind": "story",
+  "format": "video Story (reel_maker.py split-screen, 19.5 s, own sound)",
+  "material": "site/media/sports-today.mp4 37.7-57.2 s (Lookman injury, NPFL matchday 16 in Owerri)",
+  "hook": "Lookman out till January. Who go carry the Eagles attack?",
+  "caption": "(story, no caption) card CTA: Sports Desk at 4pm · free on PlayMode TV",
+  "variants": [
+   [
+    "Lookman out till January. Who go carry the Eagles attack?",
+    83
+   ],
+   [
+    "Super Eagles blow: Lookman out till mid-January",
+    80
+   ],
+   [
+    "Sports Desk at 4: Lookman injury + NPFL today",
+    70
+   ],
+   [
+    "NPFL matchday 16 starts today in Owerri",
+    66
+   ],
+   [
+    "Coming up: PlayMode Sports Desk, 4pm",
+    55
+   ]
+  ],
+  "score": 83,
+  "ids": {
+   "fb_story_video": "2205639380826904",
+   "fb_story_post": "2229791077890783",
+   "ig_container": "17930090043442051",
+   "ig_story_media": "18116535391887447"
+  },
+  "status": "posted (Facebook video Story, processing at log time + Instagram Story #3 today)"
  }
 ]
