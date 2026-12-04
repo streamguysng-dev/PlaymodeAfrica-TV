@@ -19,6 +19,17 @@ crop, re-speed or overlay other people's video to avoid detection, whatever is w
 Moments that hook: a strong opinion, a surprising fact or number, a laugh line, a goal, a big emotional beat, a
 question people want answered. Clips 15-35 seconds. The hook must be clear without sound (most people scroll muted).
 
+## 1b. Transcripts (for quote cards and for finding the best moment)
+
+`tools/workbench_transcribe.py` runs open-source Whisper (faster-whisper "base") in the Composio workbench on any
+broadcast item: our own videos (`transcribe('site/media/<file>.mp4')`) and YouTube items (`transcribe('yt:<id>',
+start, dur)`, 8 minutes per call). Use a fresh workbench cell for it and do not render videos in the same workbench
+session (memory). YouTube sometimes refuses cloud servers ("confirm you're not a bot"): then skip that item; never use
+cookies or other tricks to get past that check. Save what you transcribe to `tools/transcripts/<id>.json`
+([[start, end, text], ...]) and add it to `tools/transcripts/index.json` ({id: {title, show, source, done_until}}) so
+nothing is transcribed twice. Whisper mishears names and Pidgin: use a quote only when the wording is clear, keep it
+exact, and never put a misheard name on a card.
+
 ## 2. Write variants and score them
 
 Write at least 5 hook variants for the card and the caption (Pidgin or English to fit the content and audience).
