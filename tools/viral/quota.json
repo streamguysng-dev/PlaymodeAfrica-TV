@@ -10,7 +10,7 @@
               {"page": "gospel", "kind": "feed", "what": "gospel quote card (sermon or gospel artist interview)"}],
     "15:20": [{"page": "main", "kind": "feed", "what": "quote card from a podcast/interview, or an engagement question post (no link)"},
               {"page": "main", "kind": "story", "what": "Sports Desk at 4 teaser"}],
-    "17:00": [{"page": "main", "kind": "feed", "what": "PlayMode Prime 'tonight' motion card"},
+    "16:20": [{"page": "main", "kind": "feed", "what": "PlayMode Prime 'tonight' motion card"},
               {"page": "main", "kind": "story", "what": "tonight motion card"},
               {"page": "gospel", "kind": "story", "what": "evening gospel highlight"}],
     "19:20": [{"page": "main", "kind": "reel", "what": "strongest clip of the day (own or permitted), split-screen Reel"},
