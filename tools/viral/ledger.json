@@ -554,5 +554,129 @@
    "ig_story_media": "18215808784368603"
   },
   "status": "posted (Facebook video Story, ready + Instagram Story #5 today)"
+ },
+ {
+  "at": "2026-12-04T21:25:00+01:00",
+  "slot": "21:20",
+  "page": "main",
+  "kind": "feed",
+  "format": "engagement question motion card (story_card.card_motion, 8 s, LIVE NOW, branded background, music bed)",
+  "material": "PlayMode motion card (own); topic: The Experience 21 live now",
+  "hook": "ONE song wey MUST play for The Experience tonight?",
+  "caption": "ONE song wey MUST play for The Experience tonight? 🎶🔥\nMercy Chinwo, Nathaniel Bassey, Moses Bliss, Dunsin Oyekan and more dey on stage till dawn.\nDrop the song title below 👇 Make we see which one carry the most votes.\n#PlayModeTV #SwitchToYourPlayMode #TheExperience21 #GospelMusic #Lagos",
+  "variants": [
+   [
+    "ONE song wey MUST play for The Experience tonight? (song-vote, live now)",
+    86
+   ],
+   [
+    "You dey Onikan or you dey watch from house tonight?",
+    83
+   ],
+   [
+    "Mercy Chinwo or Nathaniel Bassey: who go shake Onikan pass?",
+    81
+   ],
+   [
+    "Which worship song carry you through 2026?",
+    80
+   ],
+   [
+    "Tonight's Experience lineup: who you wan hear?",
+    68
+   ]
+  ],
+  "score": 86,
+  "ids": {
+   "video_id": "2218127702461032",
+   "post_id": "417390175104899_1459439839650773",
+   "first_comment": "1459439839650773_1142254308441734",
+   "permalink": "https://www.facebook.com/reel/2218127702461032/"
+  },
+  "status": "posted (Facebook video post + watch link first comment)"
+ },
+ {
+  "at": "2026-12-04T21:25:00+01:00",
+  "slot": "21:20",
+  "page": "main",
+  "kind": "story",
+  "format": "motion story card (same question card, 8 s)",
+  "material": "PlayMode motion card (own)",
+  "hook": "ONE song wey MUST play for The Experience tonight?",
+  "caption": "",
+  "variants": [
+   [
+    "ONE song wey MUST play for The Experience tonight? (song-vote, live now)",
+    86
+   ],
+   [
+    "You dey Onikan or you dey watch from house tonight?",
+    83
+   ],
+   [
+    "Mercy Chinwo or Nathaniel Bassey: who go shake Onikan pass?",
+    81
+   ],
+   [
+    "Which worship song carry you through 2026?",
+    80
+   ],
+   [
+    "Tonight's Experience lineup: who you wan hear?",
+    68
+   ],
+   [
+    "Late-night podcast quote card",
+    0
+   ]
+  ],
+  "score": 84,
+  "ids": {
+   "fb_story_video_id": "2295866797640878",
+   "fb_story_post_id": "3447638218759445",
+   "ig_container": "17930125833442051",
+   "ig_story_media": "17914309173666194"
+  },
+  "status": "posted (Facebook video Story, processing at log time + Instagram Story #6 today). Planned late-night podcast quote skipped: no verified transcripts yet (tools/transcripts/index.json empty), so no exact quote could be used; question card used instead."
+ },
+ {
+  "at": "2026-12-04T21:25:00+01:00",
+  "slot": "21:20",
+  "page": "gospel",
+  "kind": "reel",
+  "format": "split-screen Reel (reel_maker.py, 30 s, own sound)",
+  "material": "site/media/gospel-gist.mp4 19.4-49.4 s (lineup, Holy Ghost Congress 7-12 Dec, Shiloh 'Far Above'); own",
+  "hook": "3 big church programmes this December. Which one you no go miss?",
+  "caption": "3 big church programmes this December. Which one you no go miss? 🙏\nThe Experience 21 is on tonight, Holy Ghost Congress starts Monday at Redemption City, and Shiloh 2026 theme na 'Far Above'.\nExperience, Holy Ghost Congress or Shiloh? Tell us below 👇\n#PlayModeTV #SwitchToYourPlayMode #HolyGhostCongress #Shiloh2026 #TheExperience21",
+  "variants": [
+   [
+    "3 big church programmes this December. Which one you no go miss? (number + choice)",
+    86
+   ],
+   [
+    "December na church month: Experience, HGC or Shiloh?",
+    84
+   ],
+   [
+    "Holy Ghost Congress starts Monday. You ready?",
+    80
+   ],
+   [
+    "Mercy Chinwo, Moses Bliss, Travis Greene on stage tonight",
+    78
+   ],
+   [
+    "Gospel Gist: church news this week",
+    62
+   ]
+  ],
+  "score": 86,
+  "ids": {
+   "video_id": "2148676245750874",
+   "post_id": "905776926115007_1596254219213364",
+   "first_comment": "1596254219213364_1476241171292802",
+   "permalink": "https://www.facebook.com/reel/2148676245750874/"
+  },
+  "status": "posted (Facebook Reel + watch link first comment)"
  }
 ]
