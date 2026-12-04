@@ -472,5 +472,87 @@
    "fb_video": "1811722739898649"
   },
   "status": "posted (Facebook video Story, processing at log time)"
+ },
+ {
+  "at": "2026-12-04T19:27:00+01:00",
+  "slot": "19:20",
+  "page": "main",
+  "kind": "reel",
+  "format": "split-screen Reel (reel_maker.py, 38.4 s, own sound); IG Reel #2 today (link-in-bio cut)",
+  "material": "site/media/vibe-gist.mp4 8.6-47.0 s (Asake Spotify Wrapped, +44% local streams, Detty December shows, Lauryn Hill/Brandy); own. Cut before the 2Baba card.",
+  "hook": "7 of Nigeria's top 10 songs na Asake!",
+  "caption": "7 of Nigeria's top 10 songs on Spotify this year na Asake 😳\nJogodo with Wizkid na song of the year, and Detty December don load: Davido, Wizkid, Asake and Lauryn Hill all for Lagos.\nWho be YOUR No.1 artist this year? Drop am below 👇\n#PlayModeTV #SwitchToYourPlayMode #SpotifyWrapped #Asake #DettyDecember",
+  "variants": [
+   [
+    "7 of Nigeria's top 10 songs na Asake! (number hook, Spotify Wrapped, 'who be your No.1?')",
+    87
+   ],
+   [
+    "Your Spotify Wrapped vs Nigeria's: who be your No.1?",
+    84
+   ],
+   [
+    "Davido or Wizkid: whose Detty December show you dey buy ticket for?",
+    83
+   ],
+   [
+    "Detty December lineup is CRAZY: Davido, Wizkid, Asake, Lauryn Hill",
+    82
+   ],
+   [
+    "Spotify Wrapped don land: na Asake run Naija 2026",
+    80
+   ]
+  ],
+  "score": 87,
+  "ids": {
+   "video_id": "1899701161193518",
+   "post_id": "417390175104899_1459357519659005",
+   "first_comment": "1459357519659005_1168897502250707",
+   "permalink": "https://www.facebook.com/reel/1899701161193518/",
+   "ig_container": "17930117640442051",
+   "ig_reel_media": "17980801152160583"
+  },
+  "status": "posted (Facebook Reel + link first comment; Instagram Reel #2 today). Emoji removed from the on-card hook (font renders it as a box); kept in caption."
+ },
+ {
+  "at": "2026-12-04T19:27:00+01:00",
+  "slot": "19:20",
+  "page": "main",
+  "kind": "story",
+  "format": "motion story card (story_card.card_motion, 8 s, LIVE NOW panel)",
+  "material": "The Experience 21 live now (exp21; lineup from tools/daily gospel_gist). No 8pm movie tonight: The Experience 21 holds the schedule from 18:00 till dawn, so the movie-teaser slot became a live-now story.",
+  "hook": "The Experience 21 is LIVE. You dey watch?",
+  "caption": "",
+  "variants": [
+   [
+    "The Experience 21 is LIVE. You dey watch? (Mercy Chinwo, Moses Bliss, Nathaniel Bassey)",
+    84
+   ],
+   [
+    "Mercy Chinwo don mount stage? Watch The Experience live",
+    80
+   ],
+   [
+    "No reach TBS tonight? The Experience dey live for PlayMode 24",
+    79
+   ],
+   [
+    "All-night worship, live now, free",
+    74
+   ],
+   [
+    "The Experience 21 live on PlayMode 24",
+    62
+   ]
+  ],
+  "score": 84,
+  "ids": {
+   "fb_video": "1633667335231321",
+   "fb_story_post": "1812419823312712",
+   "ig_container": "17930117643442051",
+   "ig_story_media": "18215808784368603"
+  },
+  "status": "posted (Facebook video Story, ready + Instagram Story #5 today)"
  }
 ]
