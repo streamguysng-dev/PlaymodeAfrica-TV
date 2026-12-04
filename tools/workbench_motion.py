@@ -1,7 +1,8 @@
 """Motion cards rendered in the Composio workbench (it has open internet; the videos never go into git).
 In COMPOSIO_REMOTE_WORKBENCH:
     import requests; exec(requests.get('https://raw.githubusercontent.com/streamguysng-dev/PlaymodeAfrica-TV/main/tools/workbench_motion.py').text)
-    setup()                                  # clone the repo, ffmpeg, fonts (about 20 s, once per sandbox)
+    setup(); exec(open('/tmp/pm/tools/workbench_motion.py').read())   # clone, ffmpeg, fonts; then load the latest helper
+    r = reel('site/media/news-jollof.mp4', 0, 25, 'Hook...'); r = reel_result()   # call reel_result() again while pending
     up = upnext_video(u)                     # u = the JSON from `node tools/social_next.js upnext`
     st = story_videos(plan)                  # plan = the JSON from `node tools/social_next.js plan`
 Each result is {'s3key', 'url'} from upload_local_file (or {'error': ...}); story_videos returns {media_id: {...}}.
@@ -61,8 +62,23 @@ def reel(src, start, dur, hook, kicker='NOW SHOWING ON PLAYMODE 24', sub='', cre
     p = src if os.path.isabs(src) else '/tmp/pm/' + src
     args = ' '.join(f'--{k} {shlex.quote(str(v))}' for k, v in (('src', p), ('start', start), ('dur', dur), ('hook', hook), ('kicker', kicker),
                                                                 ('sub', sub), ('credit', credit), ('cta', cta), ('out', '/tmp/reel.mp4')))
-    code, log = _sh(f'cd /tmp/pm && {ENV} python3 tools/reel_maker.py {args}', t=175)
-    return _upload('/tmp/reel.mp4') if code == 0 else {'error': log}
+    # Reels take longer than one workbench cell allows, so this starts the render in the background.
+    # Call reel_result() in the next cell(s) until it returns the upload (or an error).
+    for f in ('/tmp/reel.mp4', '/tmp/reel.log', '/tmp/reel.done'):
+        if os.path.exists(f): os.remove(f)
+    subprocess.Popen(f'cd /tmp/pm && ({ENV} python3 tools/reel_maker.py {args} > /tmp/reel.log 2>&1; echo $? > /tmp/reel.done)', shell=True, start_new_session=True)
+    return {'pending': True}
+
+def reel_result(wait=150):
+    """Waits up to `wait` seconds for the background Reel; returns the upload, {'pending': True} or {'error': ...}."""
+    import time
+    t0 = time.time()
+    while time.time() - t0 < wait:
+        if os.path.exists('/tmp/reel.done'):
+            code = open('/tmp/reel.done').read().strip()
+            return _upload('/tmp/reel.mp4') if code == '0' else {'error': open('/tmp/reel.log').read()[-600:]}
+        time.sleep(3)
+    return {'pending': True}
 
 def quote(quote, speaker, show='', kicker='ON PLAYMODE PODCASTS', credit='', cta='Watch the full conversation free on PlayMode TV'):
     """Motion quote card plus a still; returns {'video': {...}, 'still': {...}}."""
