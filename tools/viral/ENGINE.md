@@ -3,7 +3,7 @@
 The engine decides what PlayMode posts, scores every idea for viral potential before it goes out, rewrites until the
 score is high enough, posts it, then learns from the numbers. Files in this folder:
 
-- `quota.json`: the daily slots (Lagos time) and what each slot posts. Facebook total 18-21 a day, most of it Stories.
+- `quota.json`: the daily slots (Lagos time) and what each slot posts. Stories are kept light (main 4, gospel 2, Instagram 4 a day; Ifeanyi said they were overloaded): post only the Stories quota.json lists.
 - `sources.json`: what may be clipped as video (our own material and creators who gave permission).
 - `ledger.json`: every post: slot, page, kind, hook, variants tried, scores, post ids, then its results.
 - `learnings.md`: what has worked and what has not, rewritten each morning from the results. Read it before writing.
