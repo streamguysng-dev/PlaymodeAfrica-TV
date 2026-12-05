@@ -678,5 +678,45 @@
    "permalink": "https://www.facebook.com/reel/2148676245750874/"
   },
   "status": "posted (Facebook Reel + watch link first comment)"
+ },
+ {
+  "at": "2026-12-05T19:30:00+01:00",
+  "slot": "19:20",
+  "page": "main",
+  "kind": "reel",
+  "format": "split-screen Reel (reel_maker.py, 30 s, own sound); IG Reel #1 today (link-in-bio cut)",
+  "material": "site/media/headlines-today.mp4 53.5-83.5 s (INEC warning on fake results/AI fakes, CAF Awards in Lagos + Flamingos, outro); own. Bulletins were not refreshed on 5 Dec (still 4 Dec files); this was the strongest segment not yet used.",
+  "hook": "Before you forward that election 'result'...",
+  "caption": "Before you forward that election \"result\" to your family WhatsApp group... 🛑\n\nSix weeks to the 16 January presidential poll, and INEC is warning about fake results and AI-made videos. Plus: Lagos hosted the CAF Awards, and our Flamingos took home the Women's Youth award 🇳🇬🏆\n\nHave you seen an AI fake video in your group chat yet? Tell us below 👇\n\n#PlayModeTV #SwitchToYourPlayMode #Nigeria2027 #INEC #CAFAwards",
+  "variants": [
+   [
+    "Before you forward that election 'result'... (kicker: 6 WEEKS TO THE POLL)",
+    84
+   ],
+   [
+    "That 'result' wey dey your WhatsApp fit be AI 👀",
+    82
+   ],
+   [
+    "6 weeks to the presidential poll. INEC's warning about AI fakes",
+    74
+   ],
+   [
+    "AI fake results don land? INEC don warn",
+    76
+   ],
+   [
+    "Our Flamingos just won in Lagos 🇳🇬🏆 (CAF Awards lead)",
+    70
+   ]
+  ],
+  "score": 84,
+  "ids": {
+   "facebook_reel_video": "1775630173989447",
+   "facebook_first_comment": "1775630173989447_1888461005813724",
+   "instagram_container": "17930223951442051",
+   "instagram_media": "18115893713247948"
+  },
+  "status": "posted (Facebook Reel + watch link first comment; Instagram Reel #1 today). No engine posts logged earlier today (07:20-16:20 runs absent from ledger)."
  }
 ]
