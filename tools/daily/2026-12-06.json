@@ -1,0 +1,470 @@
+{
+ "date": "2026-12-06",
+ "weather": {
+  "Lagos": [
+   [
+    51,
+    51
+   ],
+   [
+    30,
+    30
+   ],
+   [
+    27,
+    26
+   ],
+   [
+    72,
+    78
+   ]
+  ],
+  "Abuja": [
+   [
+    3,
+    3
+   ],
+   [
+    32,
+    34
+   ],
+   [
+    24,
+    24
+   ],
+   [
+    0,
+    0
+   ]
+  ],
+  "Onitsha": [
+   [
+    3,
+    3
+   ],
+   [
+    35,
+    35
+   ],
+   [
+    25,
+    25
+   ],
+   [
+    0,
+    0
+   ]
+  ],
+  "Port Harcourt": [
+   [
+    51,
+    3
+   ],
+   [
+    34,
+    34
+   ],
+   [
+    26,
+    26
+   ],
+   [
+    49,
+    14
+   ]
+  ],
+  "Enugu": [
+   [
+    3,
+    3
+   ],
+   [
+    33,
+    34
+   ],
+   [
+    23,
+    22
+   ],
+   [
+    0,
+    0
+   ]
+  ],
+  "Kano": [
+   [
+    3,
+    3
+   ],
+   [
+    30,
+    30
+   ],
+   [
+    19,
+    19
+   ],
+   [
+    0,
+    0
+   ]
+  ],
+  "Ibadan": [
+   [
+    53,
+    51
+   ],
+   [
+    32,
+    34
+   ],
+   [
+    25,
+    25
+   ],
+   [
+    29,
+    6
+   ]
+  ],
+  "Benin City": [
+   [
+    3,
+    1
+   ],
+   [
+    33,
+    34
+   ],
+   [
+    25,
+    24
+   ],
+   [
+    12,
+    12
+   ]
+  ]
+ },
+ "weather_say": [
+  "Good morning, it's Sunday the sixth of December. Here is your PlayMode weather across Nigeria.",
+  "Today, light drizzle in Lagos at thirty degrees, with drizzle too in Port Harcourt and Ibadan. Abuja stays dry at thirty-two, and Onitsha is hottest at thirty-five.",
+  "Tomorrow, more drizzle in Lagos at thirty degrees. Abuja warms to thirty-four, Onitsha holds at thirty-five, and Kano stays dry with cool nights of nineteen degrees.",
+  "Keep an umbrella close in Lagos and stay cool everywhere else. Switch to your PlayMode."
+ ],
+ "news_clips": [],
+ "sports_clips": [],
+ "headlines": {
+  "big": "PLAYMODE HEADLINES",
+  "tag": "PLAYMODE NEWS",
+  "header": "PLAYMODE HEADLINES",
+  "sub": "The stories Nigeria is talking about today",
+  "date": "Sunday 6 December 2026",
+  "outro": "News every day at 9am, noon and 6pm",
+  "say_intro": "Good morning, it's Sunday the sixth of December. Here are your PlayMode headlines.",
+  "say_outro": "Those are your headlines for this Sunday. Stay with us for more through the day. Switch to your PlayMode.",
+  "cards": [
+   {
+    "kicker": "Elections",
+    "title": "PVC collection moves to wards from Monday",
+    "when": "7 to 13 December, 9am to 3pm daily",
+    "body": "INEC says voters can collect their cards at ward level for one week, including weekends, before collection returns to LGA offices.",
+    "cta": "",
+    "source": "Source: INEC via Okay News",
+    "say": "From Monday, voters can collect their voter cards at ward level. The electoral commission says collection runs for one week, from nine a.m. to three p.m. daily."
+   },
+   {
+    "kicker": "Elections",
+    "title": "INEC begins moving election materials",
+    "when": "Presidential poll: 16 January 2027",
+    "body": "INEC has started sending ballot papers and result sheets to nine states, with the Central Bank helping to move them securely.",
+    "cta": "",
+    "source": "Source: Naija News",
+    "say": "The electoral commission has started moving ballot papers and result sheets to nine states, with the Central Bank helping to keep them secure."
+   },
+   {
+    "kicker": "2027 race",
+    "title": "Campaigns heat up across the country",
+    "when": "",
+    "body": "Former President Obasanjo has endorsed NDC candidate Peter Obi, while the APC held a rally in Asaba, Delta State, on Saturday.",
+    "cta": "",
+    "source": "Source: Naija News",
+    "say": "The campaigns are heating up. Former President Obasanjo has endorsed Peter Obi of the N D C, while the A P C held a big rally in Asaba on Saturday."
+   },
+   {
+    "kicker": "Fuel prices",
+    "title": "Petrol cheaper, but pump prices still vary",
+    "when": "This week",
+    "body": "NNPC sells at N1,190 a litre in Abuja after a N50 cut. Lagos prices sit near N1,289 as depot cuts reach pumps slowly.",
+    "cta": "",
+    "source": "Source: WithinNigeria",
+    "say": "Petrol has become a little cheaper. N N P C now sells at one thousand, one hundred and ninety naira a litre in Abuja, though prices still vary from station to station."
+   },
+   {
+    "kicker": "Students",
+    "title": "NELFUND clarifies when loan repayment starts",
+    "when": "",
+    "body": "The student loan fund says repayment begins two years after NYSC service or exemption, easing fears among new graduates.",
+    "cta": "",
+    "source": "Source: Naija News",
+    "say": "Good news for graduates. The student loan fund says repayment only begins two years after national youth service or exemption."
+   },
+   {
+    "kicker": "Football",
+    "title": "Chelsea thrash Liverpool 3-0",
+    "when": "Saturday 5 December",
+    "body": "Caicedo, Emegha and Estevao scored at Stamford Bridge after Liverpool's Barcola was sent off.",
+    "cta": "",
+    "source": "Source: ESPN",
+    "say": "Chelsea beat Liverpool three nil at Stamford Bridge, with goals from Caicedo, Emegha and Estevao. Liverpool finished with ten men."
+   }
+  ]
+ },
+ "sports": {
+  "big": "PLAYMODE SPORTS",
+  "tag": "PLAYMODE SPORTS",
+  "header": "PLAYMODE SPORTS",
+  "sub": "Fixtures, results and the big sports stories",
+  "date": "Sunday 6 December 2026",
+  "outro": "Sports Desk daily at 4pm, Sports Weekend from 2pm",
+  "say_intro": "Good morning, it's Sunday the sixth of December. This is PlayMode Sports, with today's big matches and last night's results.",
+  "say_outro": "That's your sports for now. Catch Sports Weekend from two p.m. Switch to your PlayMode.",
+  "cards": [
+   {
+    "kicker": "Derby day",
+    "title": "Tottenham vs Arsenal, north London derby",
+    "when": "Today, 5:30pm WAT",
+    "body": "Leaders Arsenal have dropped points in four straight games. Rice returns, but Saka and Zubimendi are out injured.",
+    "cta": "",
+    "source": "Source: Pain in the Arsenal, Naija News",
+    "say": "It's derby day. Tottenham host leaders Arsenal this evening, kick-off at five thirty p.m. Arsenal have dropped points in four games in a row."
+   },
+   {
+    "kicker": "EPL result",
+    "title": "Chelsea 3-0 Liverpool",
+    "when": "Saturday 5 December",
+    "body": "Caicedo, Emegha and Estevao scored. Liverpool, down to ten men, stay third on 25 points.",
+    "cta": "",
+    "source": "Source: ESPN",
+    "say": "Chelsea beat Liverpool three nil at Stamford Bridge. Emegha scored again, and Liverpool stay third on twenty-five points."
+   },
+   {
+    "kicker": "EPL results",
+    "title": "City held at Brentford, United win",
+    "when": "Saturday 5 December",
+    "body": "Igor Thiago's 88th-minute goal earned Brentford a 1-1 draw with Man City. Man United beat Coventry 3-1 at Old Trafford.",
+    "cta": "",
+    "source": "Source: Sky Sports, Naija News",
+    "say": "Manchester City were held one all at Brentford after a late equaliser, while Manchester United beat Coventry three one."
+   },
+   {
+    "kicker": "LaLiga",
+    "title": "Athletic Club vs Real Madrid",
+    "when": "Today, 4:15pm WAT",
+    "body": "Second-placed Real Madrid, on 36 points, visit Bilbao. Atletico Madrid host Real Betis at 9pm.",
+    "cta": "",
+    "source": "Source: Sport News Africa",
+    "say": "In Spain, Real Madrid visit Athletic Club this afternoon, kick-off at four fifteen p.m. Atletico Madrid host Real Betis at nine."
+   },
+   {
+    "kicker": "NPFL",
+    "title": "Kano derby headlines Matchday 16",
+    "when": "Today, 4pm WAT",
+    "body": "Barau FC host Kano Pillars, and Bendel Insurance face Enyimba. Enugu Rangers top the table on 28 points.",
+    "cta": "",
+    "source": "Source: Nigfooty",
+    "say": "In the N P F L, Barau host Kano Pillars in the Kano derby at four p.m., while Bendel Insurance take on Enyimba."
+   },
+   {
+    "kicker": "Super Falcons",
+    "title": "Falcons lose 3-1 to Algeria in friendly",
+    "when": "Friday 4 December",
+    "body": "Nigeria had won the first friendly 2-0. Next up is an Olympic qualifier against Morocco in February.",
+    "cta": "",
+    "source": "Source: Naija News",
+    "say": "The Super Falcons lost three one to Algeria in their second friendly. Next up is an Olympic qualifier against Morocco in February."
+   }
+  ]
+ },
+ "gospel_gist": {
+  "big": "GOSPEL GIST",
+  "tag": "PLAYMODE GOSPEL",
+  "header": "PLAYMODE GOSPEL GIST",
+  "sub": "Church news, events and gist from across Nigeria",
+  "date": "Sunday 6 December 2026",
+  "outro": "PlayMode Gospel, daily on PlayMode 24",
+  "say_intro": "Good morning, it's Sunday the sixth of December. Welcome to PlayMode Gospel Gist, your church news and events.",
+  "say_outro": "That's your Gospel Gist for today. Have a blessed Sunday. Switch to your PlayMode.",
+  "cards": [
+   {
+    "kicker": "Congress",
+    "title": "RCCG Holy Ghost Congress starts Monday",
+    "when": "7 to 13 December",
+    "body": "The Redeemed Christian Church of God holds its annual Holy Ghost Congress in Nigeria this week.",
+    "cta": "",
+    "source": "Source: RCCG Central Office",
+    "say": "The Redeemed Christian Church of God begins its annual Holy Ghost Congress tomorrow. It runs from the seventh to the thirteenth of December."
+   },
+   {
+    "kicker": "Shiloh",
+    "title": "Winners' Shiloh 2026 opens Tuesday",
+    "when": "8 to 13 December",
+    "body": "Bishop Oyedepo's six-day Shiloh holds at Canaanland, Ota, at The Arks or Faith Tabernacle.",
+    "cta": "",
+    "source": "Source: Felix Omoko",
+    "say": "Shiloh twenty twenty-six opens on Tuesday at Canaanland, Ota. The six-day gathering runs from the eighth to the thirteenth of December."
+   },
+   {
+    "kicker": "Concert",
+    "title": "The Experience 21 lights up Lagos",
+    "when": "Held Friday 4 December",
+    "body": "The all-night concert ran at TBS and Onikan Stadium with Nathaniel Bassey, Mercy Chinwo, Moses Bliss and more.",
+    "cta": "",
+    "source": "Source: Legit.ng",
+    "say": "The Experience lit up Lagos on Friday night, at two venues for the first time, with Nathaniel Bassey, Mercy Chinwo, Moses Bliss and many more."
+   },
+   {
+    "kicker": "Coming up",
+    "title": "Unusual Praise returns to TBS",
+    "when": "Friday 11 December",
+    "body": "Hosted by the Catholic Church of Divine Mercy, Lekki, with Moses Bliss, Bidemi Olaoba and Peterson Okopi.",
+    "cta": "",
+    "source": "Source: ThisDay",
+    "say": "Unusual Praise returns to Tafawa Balewa Square on Friday the eleventh, with Moses Bliss, Bidemi Olaoba and Peterson Okopi."
+   },
+   {
+    "kicker": "New music",
+    "title": "Promise Keeper keeps blessing playlists",
+    "when": "",
+    "body": "Mercy Chinwo and Nathaniel Bassey's duet celebrates God's faithfulness, a fitting song for the season.",
+    "cta": "",
+    "source": "Source: BellaNaija",
+    "say": "Still on repeat this season, Promise Keeper by Mercy Chinwo and Nathaniel Bassey, a song about God's faithfulness."
+   }
+  ]
+ },
+ "vibe_gist": {
+  "big": "THE VIBE HQ GIST",
+  "tag": "THE VIBE HQ",
+  "header": "THE VIBE HQ GIST",
+  "sub": "What Nigeria is talking about on X, Google and TikTok",
+  "date": "Sunday 6 December 2026",
+  "outro": "The Vibe HQ, every day on PlayMode 24",
+  "say_intro": "Hey, it's Sunday the sixth of December. This is The Vibe HQ Gist, what Nigeria is talking about online.",
+  "say_outro": "That's the gist for today. Stay with The Vibe HQ. Switch to your PlayMode.",
+  "cards": [
+   {
+    "kicker": "Trending",
+    "title": "Asake is Nigeria's year on Spotify",
+    "when": "Spotify Wrapped 2026",
+    "body": "Asake is the most-streamed artist in Nigeria, with seven of the top ten songs. Jogodo with Wizkid is number one.",
+    "cta": "",
+    "source": "Source: ThisDay",
+    "say": "Asake owns twenty twenty-six. He is Nigeria's most-streamed artist on Spotify, with seven of the top ten songs, led by Jogodo with Wizkid."
+   },
+   {
+    "kicker": "Music",
+    "title": "Don Jazzy: Big 3, support each other",
+    "when": "",
+    "body": "The Mavin boss urged Wizkid, Davido and Burna Boy to put rivalry aside and promote each other's music.",
+    "cta": "",
+    "source": "Source: The Sun",
+    "say": "Don Jazzy has a message for Wizkid, Davido and Burna Boy. Put the rivalry aside and support each other's music."
+   },
+   {
+    "kicker": "Detty December",
+    "title": "Lagos December calendar is loaded",
+    "when": "Wizkid opens Detty December Fest, 18 Dec",
+    "body": "Shows include YBNL The Reunion, Asake in Lagos on 20 Dec, Flytime Fest from 22 Dec and Seyi Vibez at TBS on 29 Dec.",
+    "cta": "",
+    "source": "Source: Arise News",
+    "say": "Detty December is loaded. Wizkid opens Detty December Fest on the eighteenth, Asake plays Lagos on the twentieth, and Flytime Fest starts on the twenty-second."
+   },
+   {
+    "kicker": "Concert",
+    "title": "Davido's ORIADE residency next week",
+    "when": "17 to 19 December",
+    "body": "Davido takes over the Wole Soyinka Centre in Iganmu for three nights.",
+    "cta": "",
+    "source": "Source: Arise News",
+    "say": "Davido's Oriade residency runs for three nights, from the seventeenth to the nineteenth of December, at the Wole Soyinka Centre."
+   },
+   {
+    "kicker": "Comedy",
+    "title": "Kennyblaq's Musicomedy fest on 12 Dec",
+    "when": "Saturday 12 December",
+    "body": "Kennyblaq brings his Reckless Musicomedy Festival to the Mobolaji Johnson Arena, TBS.",
+    "cta": "",
+    "source": "Source: Arise News",
+    "say": "Comedy lovers, Kennyblaq brings his Musicomedy Festival to Tafawa Balewa Square on Saturday the twelfth."
+   }
+  ]
+ },
+ "news_jollof": {
+  "big": "NEWS JOLLOF",
+  "tag": "AT 12",
+  "header": "NEWS JOLLOF AT 12",
+  "sub": "The gist wey matter, for Pidgin",
+  "date": "Sunday 6 December 2026",
+  "outro": "News Jollof, every day for 12 noon on PlayMode 24",
+  "say_intro": "Good afternoon o! Na News Jollof at twelve, the gist wey matter today. Make we enter am!",
+  "say_outro": "Na so we go reach for today. Stay with us. Switch to your PlayMode.",
+  "cards": [
+   {
+    "kicker": "Fuel",
+    "title": "Fuel price don come down small",
+    "when": "This week",
+    "body": "NNPC dey sell N1,190 per litre for Abuja now. For Lagos, e dey around N1,289, but price no be the same for every station.",
+    "cta": "",
+    "source": "Source: WithinNigeria",
+    "say": "Fuel price don come down small. N N P C dey sell one thousand, one hundred and ninety naira for Abuja, but check your station well well."
+   },
+   {
+    "kicker": "PVC",
+    "title": "Go collect your PVC for your ward",
+    "when": "7 to 13 December, 9am to 3pm",
+    "body": "INEC don carry PVC collection go ward level for one week, even for weekend. After that, na LGA office.",
+    "cta": "",
+    "source": "Source: INEC via Okay News",
+    "say": "If you never collect your voter card, from Monday you fit collect am for your ward. E go run for one week, nine a.m. to three p.m."
+   },
+   {
+    "kicker": "Students",
+    "title": "Student loan: payment no go start now",
+    "when": "",
+    "body": "NELFUND talk say repayment go start two years after NYSC or exemption. So new graduates, make una no fear.",
+    "cta": "",
+    "source": "Source: Naija News",
+    "say": "Graduates, make una relax. The student loan fund talk say payment go start two years after youth service."
+   },
+   {
+    "kicker": "Football",
+    "title": "Arsenal and Spurs go clash today",
+    "when": "Today, 5:30pm WAT",
+    "body": "Na north London derby! Chelsea don beat Liverpool 3-0 yesterday, now Arsenal wan stop their bad run.",
+    "cta": "",
+    "source": "Source: Naija News, ESPN",
+    "say": "Football lovers, Tottenham and Arsenal go clash today by five thirty. Yesterday, Chelsea beat Liverpool three nil!"
+   },
+   {
+    "kicker": "Weather",
+    "title": "Small rain for Lagos, heat for Onitsha",
+    "when": "Today",
+    "body": "Lagos go see drizzle with thirty degrees. Abuja dry, Onitsha hot reach thirty-five.",
+    "cta": "",
+    "source": "Source: Open-Meteo",
+    "say": "For weather, small rain fit fall for Lagos, while Onitsha go hot reach thirty-five degrees. Carry umbrella o!"
+   }
+  ]
+ },
+ "live_events": [],
+ "ticker": [
+  "PVC collection moves to wards from Monday, 7 to 13 December, 9am to 3pm",
+  "Chelsea 3-0 Liverpool, Brentford 1-1 Man City, Man United 3-1 Coventry",
+  "Today: Tottenham vs Arsenal, kick-off 5:30pm WAT",
+  "Today: Athletic Club vs Real Madrid 4:15pm, NPFL Kano derby Barau vs Pillars 4pm",
+  "NNPC petrol now N1,190 a litre in Abuja",
+  "RCCG Holy Ghost Congress starts Monday, Shiloh 2026 opens Tuesday",
+  "On PlayMode 24 today: Sports Weekend from 2pm, PlayMode Prime 5 to 8pm, the 8pm movie"
+ ]
+}
