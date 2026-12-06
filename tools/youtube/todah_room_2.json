@@ -1,0 +1,24 @@
+{
+  "event": "TODAH Room 2.0 (Sounds of Victory)",
+  "host": "Kezzy Praiz",
+  "featuring": ["Tim Eben", "Prinx Emmanuel", "Kosie Favour", "Pst. Sam Obiorah"],
+  "date": "2026-04-26",
+  "venue": "COT Faith Cathedral, Asaba, Delta State",
+  "credits": "Video production: COT Media x StreamGuys. Post production: StreamGuys.",
+  "channel": "@playmodeafrica (UCbsUC9yk1uepbRvpggknkog)",
+  "playlist": "TODAH Room 2.0 | Sounds of Victory (Live)",
+  "release": "one per day, 18:00 WAT, as Premiere where possible",
+  "tracks": [
+    {"n":1,"file":"TRACK1 LION & THE LAMB.mp4","lead":"Tim Eben","title":"Tim Eben – Lion and the Lamb (Live) | TODAH Room 2.0"},
+    {"n":2,"file":"TRACK 2 TITILAI LAI.mp4","lead":"TBC","title":"Titilai Lai (Live) | TODAH Room 2.0 – Sounds of Victory"},
+    {"n":3,"file":"track3 favour.mp4","lead":"Kosie Favour","title":"Kosie Favour LIVE | TODAH Room 2.0 – Sounds of Victory"},
+    {"n":4,"file":"track 4 eshe oluwa favour.mp4","lead":"Kosie Favour","title":"Kosie Favour – Eshe Oluwa (Live) | TODAH Room 2.0"},
+    {"n":5,"file":"kezzy praise track 5.mp4","lead":"Kezzy Praiz","title":"Kezzy Praiz LIVE in Asaba | TODAH Room 2.0 – Sounds of Victory"},
+    {"n":6,"file":"prince emanuel 1.mp4","lead":"Prinx Emmanuel","title":"Prinx Emmanuel LIVE at TODAH Room 2.0 (Part 1)"},
+    {"n":7,"file":"princefrancis 2.mp4","lead":"Prinx Emmanuel","title":"Prinx Emmanuel LIVE at TODAH Room 2.0 (Part 2)"},
+    {"n":8,"file":"prince 3.mp4","lead":"Prinx Emmanuel","title":"Prinx Emmanuel LIVE at TODAH Room 2.0 (Part 3)"},
+    {"n":9,"file":"prince emannuel 4.mp4","lead":"Prinx Emmanuel","title":"Prinx Emmanuel LIVE at TODAH Room 2.0 (Part 4)"}
+  ],
+  "description_template": "{title}\n\nRecorded live at TODAH Room 2.0 (Sounds of Victory) with Kezzy Praiz, 26 April 2026, COT Faith Cathedral, Asaba.\nFeaturing Tim Eben, Prinx Emmanuel, Kosie Favour and Pst. Sam Obiorah.\n\nWatch the full concert playlist: {playlist_url}\nSubscribe to PlayMode Africa for live worship, African culture, news and family entertainment.\n\nVideo production: COT Media x StreamGuys | Post production: StreamGuys\n\n#TodahRoom #KezzyPraiz #PrinxEmmanuel #KosieFavour #NigerianGospel #LiveWorship #PlayModeAfrica",
+  "tags": ["Todah Room","Todah Room 2.0","Kezzy Praiz","Prinx Emmanuel","Kosie Favour","Tim Eben","Sam Obiorah","Nigerian gospel","live worship","praise and worship","Asaba","COT Faith Cathedral","gospel concert","PlayMode Africa"]
+}
