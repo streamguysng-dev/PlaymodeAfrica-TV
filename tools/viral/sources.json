@@ -1,13 +1,79 @@
 {
   "_note": "What the engine may clip as video. 'own' = PlayMode's own material. 'permitted' = the owner gave written permission (record where and when). Anything else: no video clips; use a quote card with credit, or share the creator's official post.",
-  "own": ["site/media/*.mp4 (bulletins, News Jollof, gists, Ofala, montages, bumpers)", "PlayMode motion cards"],
+  "own": [
+    "site/media/*.mp4 (bulletins, News Jollof, gists, Ofala, montages, bumpers)",
+    "PlayMode motion cards"
+  ],
   "permitted": [
-    {"name": "Pastor Samuel Obiorah / Life of Faith Gospel Assembly", "channels": ["UCfD4LtRjR6OByQjbhdfIYtw", "UCKL-UIYBCVoxSJu4pQlMFtQ"], "basis": "Ifeanyi is General Director of Media Production for Life of Faith Gospel Assembly (confirm church sign-off)", "since": "2026-12-04"}
+    {
+      "name": "Pastor Samuel Obiorah / Life of Faith Gospel Assembly",
+      "channels": [
+        "UCfD4LtRjR6OByQjbhdfIYtw",
+        "UCKL-UIYBCVoxSJu4pQlMFtQ"
+      ],
+      "basis": "Ifeanyi is General Director of Media Production for Life of Faith Gospel Assembly (confirm church sign-off)",
+      "since": "2026-12-04"
+    }
   ],
   "requested": [
-    {"name": "KaaTruths", "channel": "UCflF8HioIvtxyCiQ8EJWAfg", "status": "permission request to send"},
-    {"name": "With Chude", "channel": "UC3C0OxzGKuFKJUpv-Dn-6fA", "status": "permission request to send"},
-    {"name": "Tea With Tay", "channel": "UClga-D_n8Ut3fvfkCzBMRZg", "status": "permission request to send"},
-    {"name": "Glitch Africa", "channel": "UCjzMxK80T1QVR7SbJ5iuC7Q", "status": "permission request to send"}
+    {
+      "name": "KaaTruths",
+      "channel": "UCflF8HioIvtxyCiQ8EJWAfg",
+      "email": "Host@kaatruthspodcast.com",
+      "status": "emailed 2026-12-06, awaiting reply",
+      "asked": "full episodes via YouTube player + 30-60s credited social excerpts"
+    },
+    {
+      "name": "With Chude",
+      "channel": "UC3C0OxzGKuFKJUpv-Dn-6fA",
+      "email": "ceo@joyinc.xyz",
+      "status": "emailed 2026-12-06, awaiting reply",
+      "asked": "full episodes via YouTube player + 30-60s credited social excerpts"
+    },
+    {
+      "name": "Tea With Tay",
+      "channel": "UClga-D_n8Ut3fvfkCzBMRZg",
+      "email": "teawithtay@eggcorndigital.com",
+      "status": "emailed 2026-12-06, awaiting reply",
+      "asked": "full episodes via YouTube player + 30-60s credited social excerpts"
+    },
+    {
+      "name": "Glitch Africa",
+      "channel": "UCjzMxK80T1QVR7SbJ5iuC7Q",
+      "email": "bookings@glitchafrica.com",
+      "status": "emailed 2026-12-06, awaiting reply",
+      "asked": "full episodes via YouTube player + 30-60s credited social excerpts"
+    },
+    {
+      "name": "Iko Nini Podcast",
+      "channel": "UC5h4-WH0LAV4CWs380yM33A",
+      "email": "ikoninitv@gmail.com",
+      "status": "emailed 2026-12-06, awaiting reply",
+      "asked": "full episodes via YouTube player + 30-60s credited social excerpts"
+    },
+    {
+      "name": "Football Fans Tribe",
+      "channel": "UCY5WC1pD89U8qGUOrF1zXuw",
+      "email": "FansTribeinfo@gmail.com",
+      "status": "emailed 2026-12-06, awaiting reply",
+      "asked": "full episodes via YouTube player + 30-60s credited social excerpts"
+    },
+    {
+      "name": "The Hustlers Corner SA",
+      "channel": "UCNmytX4p-jp2eVatN6DJoTw",
+      "email": "soniamokheseng@gmail.com",
+      "status": "emailed 2026-12-06, awaiting reply",
+      "asked": "full episodes via YouTube player + 30-60s credited social excerpts"
+    },
+    {
+      "name": "Loose Talk",
+      "channel": "UCMUtY9AyrajDSvD4D_mQW_w",
+      "status": "no email on channel; try Instagram/X DM"
+    },
+    {
+      "name": "African Renaissance Podcast",
+      "channel": "UCz21lR8HblceBDOgi2-2enA",
+      "status": "email hidden (YouTube daily limit) - retry tomorrow"
+    }
   ]
 }
