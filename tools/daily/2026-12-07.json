@@ -1,0 +1,470 @@
+{
+ "date": "2026-12-07",
+ "weather": {
+  "Lagos": [
+   [
+    51,
+    3
+   ],
+   [
+    31,
+    33
+   ],
+   [
+    27,
+    26
+   ],
+   [
+    51,
+    8
+   ]
+  ],
+  "Abuja": [
+   [
+    3,
+    2
+   ],
+   [
+    34,
+    35
+   ],
+   [
+    24,
+    24
+   ],
+   [
+    0,
+    0
+   ]
+  ],
+  "Onitsha": [
+   [
+    2,
+    0
+   ],
+   [
+    36,
+    36
+   ],
+   [
+    25,
+    23
+   ],
+   [
+    0,
+    0
+   ]
+  ],
+  "Port Harcourt": [
+   [
+    3,
+    2
+   ],
+   [
+    35,
+    35
+   ],
+   [
+    26,
+    25
+   ],
+   [
+    4,
+    0
+   ]
+  ],
+  "Enugu": [
+   [
+    3,
+    1
+   ],
+   [
+    34,
+    35
+   ],
+   [
+    23,
+    23
+   ],
+   [
+    0,
+    0
+   ]
+  ],
+  "Kano": [
+   [
+    3,
+    1
+   ],
+   [
+    30,
+    29
+   ],
+   [
+    18,
+    18
+   ],
+   [
+    0,
+    0
+   ]
+  ],
+  "Ibadan": [
+   [
+    3,
+    0
+   ],
+   [
+    35,
+    35
+   ],
+   [
+    24,
+    24
+   ],
+   [
+    0,
+    0
+   ]
+  ],
+  "Benin City": [
+   [
+    2,
+    45
+   ],
+   [
+    34,
+    35
+   ],
+   [
+    24,
+    24
+   ],
+   [
+    0,
+    0
+   ]
+  ]
+ },
+ "weather_say": [
+  "Good morning, it's Monday the seventh of December. Here is your PlayMode weather across Nigeria.",
+  "Today, a chance of drizzle in Lagos at thirty-one degrees. Abuja is dry at thirty-four, and Onitsha is hottest at thirty-six.",
+  "Tomorrow, Lagos dries out and warms to thirty-three. Abuja reaches thirty-five, and Kano stays dry with cool nights of eighteen degrees.",
+  "Drink plenty of water and stay cool. Switch to your PlayMode."
+ ],
+ "news_clips": [],
+ "sports_clips": [],
+ "headlines": {
+  "big": "PLAYMODE HEADLINES",
+  "tag": "PLAYMODE NEWS",
+  "header": "PLAYMODE HEADLINES",
+  "sub": "The stories Nigeria is talking about today",
+  "date": "Monday 7 December 2026",
+  "outro": "News every day at 9am, noon and 6pm",
+  "say_intro": "Good morning, it's Monday the seventh of December. Here are your PlayMode headlines.",
+  "say_outro": "Those are your headlines for this Monday. Stay with us for more through the day. Switch to your PlayMode.",
+  "cards": [
+   {
+    "kicker": "Security",
+    "title": "Tinubu orders probe into Plateau attacks",
+    "when": "",
+    "body": "The President ordered an investigation and arrests after attacks in Barkin Ladi. A local youth group says over 1,000 homes were burned.",
+    "cta": "",
+    "source": "Source: Naija News, The Sun",
+    "say": "President Tinubu has ordered an investigation into the deadly attacks in Barkin Ladi, Plateau State, and the arrest of those responsible."
+   },
+   {
+    "kicker": "Fuel prices",
+    "title": "Petrol pump prices fall again",
+    "when": "Survey: Saturday 5 December",
+    "body": "MRS, Ranoil and others now sell at N1,255 to N1,260 a litre, while NNPC sells at N1,190, after Dangote refinery price cuts.",
+    "cta": "",
+    "source": "Source: Legit.ng",
+    "say": "Petrol is getting cheaper. Many marketers now sell at about one thousand, two hundred and sixty naira a litre, and N N P C at one thousand, one hundred and ninety."
+   },
+   {
+    "kicker": "Elections",
+    "title": "Ward-level PVC collection begins today",
+    "when": "7 to 13 December, 9am to 3pm",
+    "body": "Voters can collect their permanent voter cards at ward level for one week, including weekends.",
+    "cta": "",
+    "source": "Source: INEC via Okay News",
+    "say": "From today, voters can collect their voter cards at ward level. Collection runs for one week, from nine a.m. to three p.m. daily."
+   },
+   {
+    "kicker": "Niger Delta",
+    "title": "Navy shuts illegal refining sites in Rivers",
+    "when": "",
+    "body": "The Navy destroyed three illegal refining sites at Ndoni and Egbema, recovering about 24,000 litres of suspected stolen crude.",
+    "cta": "",
+    "source": "Source: Naija News",
+    "say": "The Navy has destroyed three illegal refining sites in Rivers State and recovered about twenty-four thousand litres of suspected stolen crude oil."
+   },
+   {
+    "kicker": "Football",
+    "title": "Premier League publishes Man City verdict",
+    "when": "Released Saturday 6 December",
+    "body": "The full 958-page judgment on Manchester City's rule breaches is out. City are appealing and sanctions will come later.",
+    "cta": "",
+    "source": "Source: Sky Sports",
+    "say": "The Premier League has published its full judgment on Manchester City's financial rule breaches. City are appealing, and any punishment will be decided later."
+   },
+   {
+    "kicker": "Derby",
+    "title": "Spurs 1-1 Arsenal",
+    "when": "Sunday 6 December",
+    "body": "Kudus volleyed Spurs ahead before Gabriel headed in Rice's free kick. Arsenal stay four points clear at the top.",
+    "cta": "",
+    "source": "Source: Al Jazeera",
+    "say": "The north London derby ended one all. Kudus scored for Spurs, Gabriel equalised for Arsenal, who stay four points clear at the top."
+   }
+  ]
+ },
+ "sports": {
+  "big": "PLAYMODE SPORTS",
+  "tag": "PLAYMODE SPORTS",
+  "header": "PLAYMODE SPORTS",
+  "sub": "Fixtures, results and the big sports stories",
+  "date": "Monday 7 December 2026",
+  "outro": "Sports Desk daily at 4pm, Sports Weekend from 2pm",
+  "say_intro": "Good morning, it's Monday the seventh of December. This is PlayMode Sports, with the weekend results and a big Champions League week ahead.",
+  "say_outro": "That's your sports for now. Catch Sports Desk at four p.m. Switch to your PlayMode.",
+  "cards": [
+   {
+    "kicker": "Derby result",
+    "title": "Spurs 1-1 Arsenal",
+    "when": "Sunday 6 December",
+    "body": "Kudus scored a stunning volley, Gabriel headed the equaliser. Leaders Arsenal are four points ahead of Man City.",
+    "cta": "",
+    "source": "Source: Al Jazeera, Sky Sports",
+    "say": "The north London derby finished one all. Arsenal stay top, four points ahead of Manchester City, with Liverpool six behind."
+   },
+   {
+    "kicker": "EPL weekend",
+    "title": "Chelsea 3-0 Liverpool, City held",
+    "when": "5 and 6 December",
+    "body": "Brentford 1-1 Man City, Man United 3-1 Coventry, and Sunderland won 1-0 at Newcastle.",
+    "cta": "",
+    "source": "Source: World in Sport",
+    "say": "Around the Premier League, Chelsea beat Liverpool three nil, Brentford held Manchester City, and Sunderland won the Tyne-Wear derby at Newcastle."
+   },
+   {
+    "kicker": "Champions League",
+    "title": "Barcelona vs Man City",
+    "when": "Tuesday 8 December, 9pm WAT",
+    "body": "Also at 9pm: Man United vs RB Leipzig, Aston Villa vs PSG, Napoli vs Club Brugge, Bayern vs Slavia Praha.",
+    "cta": "",
+    "source": "Source: Paramount Plus schedule",
+    "say": "Champions League football is back tomorrow. Barcelona host Manchester City, and Manchester United face Leipzig, both at nine p.m."
+   },
+   {
+    "kicker": "Champions League",
+    "title": "Arsenal vs Real Madrid",
+    "when": "Wednesday 9 December, 9pm WAT",
+    "body": "Also at 9pm: Liverpool vs Porto, Dortmund vs Inter, PSV vs Atletico Madrid.",
+    "cta": "",
+    "source": "Source: Paramount Plus schedule",
+    "say": "On Wednesday, the big one. Arsenal welcome Real Madrid at nine p.m., while Liverpool host Porto."
+   },
+   {
+    "kicker": "NPFL",
+    "title": "Pillars win Kano derby",
+    "when": "Sunday 6 December",
+    "body": "Kano Pillars beat Barau 1-0 to sit second on 29 points, two behind leaders Rangers. Bendel Insurance beat Enyimba 1-0.",
+    "cta": "",
+    "source": "Source: Premium Times",
+    "say": "In the N P F L, Kano Pillars won the Kano derby one nil against Barau. Pillars are second, two points behind leaders Rangers."
+   },
+   {
+    "kicker": "Nigerians abroad",
+    "title": "Osimhen still out for Galatasaray",
+    "when": "",
+    "body": "He is recovering from knee surgery and has missed five straight games, but has 10 goals in 11 appearances this season.",
+    "cta": "",
+    "source": "Source: Pulse Nigeria",
+    "say": "Victor Osimhen is still recovering from knee surgery. He has missed five games in a row, but already has ten goals this season."
+   }
+  ]
+ },
+ "gospel_gist": {
+  "big": "GOSPEL GIST",
+  "tag": "PLAYMODE GOSPEL",
+  "header": "PLAYMODE GOSPEL GIST",
+  "sub": "Church news, events and gist from across Nigeria",
+  "date": "Monday 7 December 2026",
+  "outro": "PlayMode Gospel, daily on PlayMode 24",
+  "say_intro": "Good morning, it's Monday the seventh of December. Here is your PlayMode Gospel Gist, with a big week of worship ahead.",
+  "say_outro": "That's your Gospel Gist. Have a blessed week. Switch to your PlayMode.",
+  "cards": [
+   {
+    "kicker": "Congress",
+    "title": "Holy Ghost Congress starts today",
+    "when": "7 to 12 December",
+    "body": "RCCG's congress, themed The Lord of Hosts, holds at Redemption City with Pastor Adeboye. Entry is free.",
+    "cta": "",
+    "source": "Source: City People, RCCG",
+    "say": "The R C C G Holy Ghost Congress begins today at Redemption City. This year's theme is The Lord of Hosts, and it runs until Saturday."
+   },
+   {
+    "kicker": "Hallelujah",
+    "title": "Hallelujah Festival on Thursday",
+    "when": "Thursday 10 December, 11pm",
+    "body": "The congress youth praise night holds at the Youth Centre, Redemption City.",
+    "cta": "",
+    "source": "Source: City People",
+    "say": "Young people, mark Thursday night. The Hallelujah Festival holds at the Youth Centre in Redemption City from eleven p.m."
+   },
+   {
+    "kicker": "Shiloh",
+    "title": "Shiloh 2026 opens Tuesday",
+    "when": "8 to 13 December",
+    "body": "Living Faith Church's Shiloh, themed Far Above, holds at Faith Tabernacle, Canaanland, Ota, with Bishop Oyedepo.",
+    "cta": "",
+    "source": "Source: City People",
+    "say": "Shiloh twenty twenty-six opens tomorrow at Canaanland, Ota. The theme is Far Above, and it runs until Sunday."
+   },
+   {
+    "kicker": "Coming up",
+    "title": "Unusual Praise returns to TBS",
+    "when": "Friday 11 December",
+    "body": "Hosted by Catholic Church of Divine Mercy, Lekki, with Moses Bliss, Bidemi Olaoba and Peterson Okopi.",
+    "cta": "",
+    "source": "Source: ThisDay",
+    "say": "Unusual Praise returns to Tafawa Balewa Square on Friday, with Moses Bliss, Bidemi Olaoba and Peterson Okopi."
+   },
+   {
+    "kicker": "Later this month",
+    "title": "Young Ministers Retreat turns ten",
+    "when": "26 to 30 December",
+    "body": "The tenth Young Ministers Retreat, themed City Takers, holds at Redemption City, convened by Pastor Daniel Olawande.",
+    "cta": "",
+    "source": "Source: City People",
+    "say": "And later this month, the Young Ministers Retreat celebrates ten years, from the twenty-sixth to the thirtieth of December at Redemption City."
+   }
+  ]
+ },
+ "vibe_gist": {
+  "big": "THE VIBE HQ GIST",
+  "tag": "THE VIBE HQ",
+  "header": "THE VIBE HQ GIST",
+  "sub": "What Nigeria is talking about on X, Google and TikTok",
+  "date": "Monday 7 December 2026",
+  "outro": "The Vibe HQ, every day on PlayMode 24",
+  "say_intro": "Hey hey, it's Monday the seventh of December. Welcome to The Vibe H Q Gist, here's what everybody is talking about.",
+  "say_outro": "That's the gist for today. Keep it locked. Switch to your PlayMode.",
+  "cards": [
+   {
+    "kicker": "Still trending",
+    "title": "Spotify Wrapped: Asake runs 2026",
+    "when": "Spotify Wrapped 2026",
+    "body": "Asake tops Nigeria's list with seven of the top ten songs. Local streaming grew 44 percent this year.",
+    "cta": "",
+    "source": "Source: BellaNaija",
+    "say": "Spotify Wrapped is still the talk of the town. Asake is Nigeria's top artist, and local music streaming grew forty-four percent this year."
+   },
+   {
+    "kicker": "Nollywood",
+    "title": "Clarissa wins at the Gotham Awards",
+    "when": "",
+    "body": "The Esiri brothers' Lagos-set film won a screenplay award in New York and has a Spirit Awards nomination.",
+    "cta": "",
+    "source": "Source: Nollywood Distilled",
+    "say": "Big win for Nollywood. Clarissa, by the Esiri brothers, won a screenplay award at the Gotham Awards in New York."
+   },
+   {
+    "kicker": "Comedy",
+    "title": "Mr G wants to trademark Gerrout",
+    "when": "",
+    "body": "Actor Francis Odega says he lost money because others used his famous catchphrase. He is now registering it.",
+    "cta": "",
+    "source": "Source: Naija News",
+    "say": "Actor Francis Odega, the famous Mr G, says he lost money because he never trademarked his catchphrase, Gerrout. Now he is registering it."
+   },
+   {
+    "kicker": "Free to watch",
+    "title": "Tunde Kelani drops a classic online",
+    "when": "",
+    "body": "The veteran director made his 2014 drama Dazzling Mirage free on his YouTube channel.",
+    "cta": "",
+    "source": "Source: Nollywood Distilled",
+    "say": "Movie lovers, Tunde Kelani has made his twenty fourteen drama, Dazzling Mirage, free to watch on his YouTube channel."
+   },
+   {
+    "kicker": "Coming soon",
+    "title": "Agba Nanny cast revealed",
+    "when": "In cinemas 26 February 2027",
+    "body": "Biodun Stephen's new film stars Stan Nze, Efe Irele, Deyemi Okanlawon and Richard Mofe-Damijo.",
+    "cta": "",
+    "source": "Source: Nollywood Distilled",
+    "say": "Biodun Stephen has revealed the star cast of her new comedy, Agba Nanny, coming to cinemas in February."
+   }
+  ]
+ },
+ "news_jollof": {
+  "big": "NEWS JOLLOF",
+  "tag": "AT 12",
+  "header": "NEWS JOLLOF AT 12",
+  "sub": "The gist wey matter, for Pidgin",
+  "date": "Monday 7 December 2026",
+  "outro": "News Jollof, every day for 12 noon on PlayMode 24",
+  "say_intro": "Good afternoon o! Na News Jollof at twelve, the gist wey matter today. Make we enter am!",
+  "say_outro": "Na so we go do am today. News Jollof go dey here tomorrow for twelve. Switch to your PlayMode!",
+  "cards": [
+   {
+    "kicker": "Fuel",
+    "title": "Fuel price don come down again",
+    "when": "This week",
+    "body": "MRS and others dey sell N1,255 to N1,260 per litre now. NNPC dey sell N1,190.",
+    "cta": "",
+    "source": "Source: Legit.ng",
+    "say": "Fuel price don come down again. Many stations dey sell one thousand, two hundred and sixty naira, N N P C dey sell one thousand, one hundred and ninety."
+   },
+   {
+    "kicker": "PVC",
+    "title": "Go collect your PVC for your ward",
+    "when": "7 to 13 December, 9am to 3pm",
+    "body": "From today, you fit collect your voter card for ward level. E go run for one week, even weekend.",
+    "cta": "",
+    "source": "Source: INEC via Okay News",
+    "say": "If you never collect your voter card, today na the day. Go your ward from nine for morning till three for afternoon."
+   },
+   {
+    "kicker": "Plateau",
+    "title": "Tinubu say make dem find Plateau attackers",
+    "when": "",
+    "body": "President don order investigation and arrest after the attacks for Barkin Ladi. Plenty houses don burn.",
+    "cta": "",
+    "source": "Source: Naija News",
+    "say": "President Tinubu don order investigation into the attacks for Barkin Ladi, Plateau. E say make dem arrest the people wey do am."
+   },
+   {
+    "kicker": "Football",
+    "title": "Arsenal and Spurs share point",
+    "when": "Sunday 6 December",
+    "body": "Kudus score for Spurs, Gabriel equalise. Arsenal still dey top with four points.",
+    "cta": "",
+    "source": "Source: Al Jazeera",
+    "say": "Arsenal and Spurs play one all. Arsenal still dey top of the table, four points clear."
+   },
+   {
+    "kicker": "Weather",
+    "title": "Lagos fit drizzle small today",
+    "when": "Today",
+    "body": "Lagos go reach 31 degrees with small rain. Onitsha go hot pass, 36 degrees.",
+    "cta": "",
+    "source": "Source: Open-Meteo",
+    "say": "Weather side, Lagos fit drizzle small today. Onitsha go hot well well, thirty-six degrees. Drink water o!"
+   }
+  ]
+ },
+ "live_events": [],
+ "ticker": [
+  "Tinubu orders probe into Plateau attacks in Barkin Ladi",
+  "Ward-level PVC collection runs 7 to 13 December, 9am to 3pm",
+  "Petrol now N1,255 to N1,260 at many stations, NNPC N1,190",
+  "Spurs 1-1 Arsenal: Gunners stay four points clear",
+  "Champions League: Barcelona vs Man City Tuesday 9pm, Arsenal vs Real Madrid Wednesday 9pm WAT",
+  "RCCG Holy Ghost Congress starts today, Shiloh 2026 opens Tuesday",
+  "On PlayMode 24 today: Sports Desk at 4pm, PlayMode Prime 5 to 8pm, the 8pm movie"
+ ]
+}
