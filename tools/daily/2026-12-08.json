@@ -1,0 +1,461 @@
+{
+ "date": "2026-12-08",
+ "weather": {
+  "Lagos": [
+   [
+    2,
+    3
+   ],
+   [
+    33,
+    33
+   ],
+   [
+    26,
+    26
+   ],
+   [
+    0,
+    0
+   ]
+  ],
+  "Abuja": [
+   [
+    3,
+    0
+   ],
+   [
+    34,
+    34
+   ],
+   [
+    23,
+    23
+   ],
+   [
+    0,
+    0
+   ]
+  ],
+  "Onitsha": [
+   [
+    3,
+    3
+   ],
+   [
+    35,
+    36
+   ],
+   [
+    24,
+    22
+   ],
+   [
+    0,
+    0
+   ]
+  ],
+  "Port Harcourt": [
+   [
+    3,
+    3
+   ],
+   [
+    34,
+    35
+   ],
+   [
+    25,
+    25
+   ],
+   [
+    2,
+    0
+   ]
+  ],
+  "Enugu": [
+   [
+    3,
+    3
+   ],
+   [
+    34,
+    34
+   ],
+   [
+    23,
+    22
+   ],
+   [
+    0,
+    0
+   ]
+  ],
+  "Kano": [
+   [
+    3,
+    3
+   ],
+   [
+    28,
+    29
+   ],
+   [
+    18,
+    18
+   ],
+   [
+    0,
+    0
+   ]
+  ],
+  "Ibadan": [
+   [
+    3,
+    2
+   ],
+   [
+    34,
+    34
+   ],
+   [
+    23,
+    24
+   ],
+   [
+    0,
+    0
+   ]
+  ],
+  "Benin City": [
+   [
+    3,
+    3
+   ],
+   [
+    34,
+    35
+   ],
+   [
+    22,
+    22
+   ],
+   [
+    0,
+    0
+   ]
+  ]
+ },
+ "weather_say": [
+  "Good morning, it's Tuesday the eighth of December. Here is your PlayMode weather across Nigeria.",
+  "Today is dry everywhere. Lagos reaches thirty-three degrees, Abuja thirty-four, and Onitsha is hottest at thirty-five.",
+  "Tomorrow stays dry and hot. Onitsha climbs to thirty-six, Lagos holds at thirty-three, and Kano has cool nights of eighteen degrees.",
+  "Drink plenty of water and stay cool. Switch to your PlayMode."
+ ],
+ "news_clips": [],
+ "sports_clips": [],
+ "headlines": {
+  "big": "PLAYMODE HEADLINES",
+  "tag": "PLAYMODE NEWS",
+  "header": "PLAYMODE HEADLINES",
+  "sub": "The stories Nigeria is talking about today",
+  "date": "Tuesday 8 December 2026",
+  "outro": "News every day at 9am, noon and 6pm",
+  "say_intro": "Good morning, it's Tuesday the eighth of December. Here are your PlayMode headlines.",
+  "say_outro": "Those are your headlines for this Tuesday. Stay with us through the day. Switch to your PlayMode.",
+  "cards": [
+   {
+    "kicker": "Health",
+    "title": "Nigeria declared Ebola-free",
+    "when": "Announced Monday 7 December",
+    "body": "Health Minister Muhammad Pate made the declaration in Abuja, 42 days after the country's only confirmed case.",
+    "cta": "",
+    "source": "Source: Naija News, Sahara Reporters",
+    "say": "Nigeria has been declared Ebola-free. Health Minister Muhammad Pate made the announcement in Abuja, forty-two days after the country's only confirmed case."
+   },
+   {
+    "kicker": "Security",
+    "title": "Plateau governor briefs Tinubu",
+    "when": "Monday 7 December",
+    "body": "Governor Mutfwang briefed the President on the Barkin Ladi killings. More security and intelligence officers have been deployed.",
+    "cta": "",
+    "source": "Source: Naija News",
+    "say": "Plateau Governor Caleb Mutfwang met President Tinubu to brief him on the Barkin Ladi killings. More security personnel have been sent to the area."
+   },
+   {
+    "kicker": "Economy",
+    "title": "Trade surplus jumps to N9.57trn",
+    "when": "Third quarter of 2026",
+    "body": "Exports rose 19 percent to N27.25 trillion, led by crude oil. Imports grew 4 percent to N17.68 trillion.",
+    "cta": "",
+    "source": "Source: BusinessDay, NBS",
+    "say": "Nigeria's trade surplus rose sixty-three percent to nine point five seven trillion naira in the third quarter, as exports grew faster than imports."
+   },
+   {
+    "kicker": "Economy",
+    "title": "Oyedele defends government borrowing",
+    "when": "",
+    "body": "He said stopping borrowing would hurt pensioners and banks that rely on government securities.",
+    "cta": "",
+    "source": "Source: Naija News",
+    "say": "Finance Minister Taiwo Oyedele says stopping government borrowing could hurt pensioners and banks that rely on government securities."
+   },
+   {
+    "kicker": "Elections",
+    "title": "Ward-level PVC collection continues",
+    "when": "Until 13 December, 9am to 3pm",
+    "body": "Voters can still collect their permanent voter cards at ward level, including at weekends.",
+    "cta": "",
+    "source": "Source: INEC via Okay News",
+    "say": "Voters can still collect their voter cards at ward level until Sunday the thirteenth, from nine a.m. to three p.m. daily."
+   },
+   {
+    "kicker": "Football",
+    "title": "Barcelona host Man City tonight",
+    "when": "Tuesday 8 December, 9pm WAT",
+    "body": "Maresca says Haaland is happy at City despite talk linking him to Barcelona.",
+    "cta": "",
+    "source": "Source: UEFA, Naija News",
+    "say": "Barcelona host Manchester City in the Champions League tonight at nine p.m. City boss Enzo Maresca says Erling Haaland is happy at the club."
+   }
+  ]
+ },
+ "sports": {
+  "big": "PLAYMODE SPORTS",
+  "tag": "PLAYMODE SPORTS",
+  "header": "PLAYMODE SPORTS",
+  "sub": "Fixtures, results and the big sports stories",
+  "date": "Tuesday 8 December 2026",
+  "outro": "Sports Desk daily at 4pm, Sports Weekend from 2pm",
+  "say_intro": "Good morning, it's Tuesday the eighth of December. This is PlayMode Sports, and it is Champions League week.",
+  "say_outro": "That's your sports for now. Catch Sports Desk at four p.m. Switch to your PlayMode.",
+  "cards": [
+   {
+    "kicker": "Champions League",
+    "title": "Barcelona vs Man City",
+    "when": "Tonight, 9pm WAT",
+    "body": "Barca have scored 25 goals in five league games. Hansi Flick takes charge of his 50th Champions League match.",
+    "cta": "",
+    "source": "Source: UEFA",
+    "say": "Tonight at nine p.m., Barcelona host Manchester City. Barca have scored twenty-five goals in five league phase games."
+   },
+   {
+    "kicker": "Champions League",
+    "title": "Man United vs Leipzig",
+    "when": "Tonight, 9pm WAT",
+    "body": "Also at 9pm: Aston Villa vs PSG, Napoli vs Club Brugge, Bayern vs Slavia Praha, Roma vs Sporting.",
+    "cta": "",
+    "source": "Source: UEFA",
+    "say": "Also at nine tonight, Manchester United face Leipzig, Aston Villa host Paris Saint-Germain, and Bayern take on Slavia Praha."
+   },
+   {
+    "kicker": "Nigerians abroad",
+    "title": "Galatasaray at AEK Athens",
+    "when": "Tonight, 9pm WAT",
+    "body": "Victor Osimhen's club can set a Turkish record of 12 points after six league phase games with a win.",
+    "cta": "",
+    "source": "Source: UEFA",
+    "say": "Victor Osimhen's Galatasaray visit A E K Athens tonight. A win would give them a Turkish record of twelve points after six games."
+   },
+   {
+    "kicker": "Champions League",
+    "title": "Arsenal vs Real Madrid",
+    "when": "Wednesday 9 December, 9pm WAT",
+    "body": "Also at 9pm: Liverpool vs Porto, Dortmund vs Inter, PSV vs Atletico Madrid. Mbappe is one goal from Messi's 77.",
+    "cta": "",
+    "source": "Source: UEFA",
+    "say": "Tomorrow at nine p.m., Arsenal host Real Madrid, and Liverpool face Porto. Mbappe needs one goal to equal Messi's seventy-seven."
+   },
+   {
+    "kicker": "Early games",
+    "title": "Villarreal and Viking kick off early",
+    "when": "Tonight, 6:45pm WAT",
+    "body": "Viking host Feyenoord and Villarreal face Sabah. Wednesday's early games: Betis vs Como, Slovan vs Shakhtar.",
+    "cta": "",
+    "source": "Source: UEFA",
+    "say": "The early games kick off at six forty-five tonight. Viking host Feyenoord, and Villarreal take on Sabah."
+   }
+  ]
+ },
+ "gospel_gist": {
+  "big": "GOSPEL GIST",
+  "tag": "PLAYMODE GOSPEL",
+  "header": "PLAYMODE GOSPEL GIST",
+  "sub": "Church news, events and gist from across Nigeria",
+  "date": "Tuesday 8 December 2026",
+  "outro": "PlayMode Gospel, daily on PlayMode 24",
+  "say_intro": "Good morning, it's Tuesday the eighth of December. Here is your PlayMode Gospel Gist.",
+  "say_outro": "That's your Gospel Gist for today. Stay blessed. Switch to your PlayMode.",
+  "cards": [
+   {
+    "kicker": "Shiloh",
+    "title": "Shiloh 2026 opens today",
+    "when": "8 to 13 December",
+    "body": "Living Faith Church's Shiloh, themed Far Above, holds at Faith Tabernacle, Canaanland, Ota, with Bishop Oyedepo.",
+    "cta": "",
+    "source": "Source: City People",
+    "say": "Shiloh twenty twenty-six opens today at Canaanland, Ota. Living Faith Church's gathering, themed Far Above, runs until Sunday."
+   },
+   {
+    "kicker": "Congress",
+    "title": "Holy Ghost Congress continues",
+    "when": "7 to 12 December",
+    "body": "RCCG's congress, themed The Lord of Hosts, is on at Redemption City with Pastor Adeboye. Entry is free.",
+    "cta": "",
+    "source": "Source: City People, RCCG",
+    "say": "The R C C G Holy Ghost Congress continues at Redemption City with Pastor Adeboye. Entry is free, and it runs until Saturday."
+   },
+   {
+    "kicker": "Praise night",
+    "title": "Hallelujah Festival on Thursday",
+    "when": "Thursday 10 December, 11pm",
+    "body": "The congress youth praise night holds at the Youth Centre, Redemption City.",
+    "cta": "",
+    "source": "Source: City People",
+    "say": "The Hallelujah Festival, the congress youth praise night, holds this Thursday from eleven p.m. at Redemption City."
+   },
+   {
+    "kicker": "Coming up",
+    "title": "Unusual Praise at TBS on Friday",
+    "when": "Friday 11 December",
+    "body": "Over 80,000 worshippers expected, with Moses Bliss, Bidemi Olaoba, Sunmisola Agbebi and Chinyere Udoma.",
+    "cta": "",
+    "source": "Source: ThisDay",
+    "say": "Unusual Praise returns to Tafawa Balewa Square this Friday, with Moses Bliss, Bidemi Olaoba and Chinyere Udoma. Over eighty thousand worshippers are expected."
+   },
+   {
+    "kicker": "Recap",
+    "title": "The Experience 21 lit up Lagos",
+    "when": "Held Friday 4 December",
+    "body": "House On The Rock's free all-night concert used two venues for the first time: TBS and Onikan Stadium.",
+    "cta": "",
+    "source": "Source: Legit.ng",
+    "say": "Last Friday, The Experience twenty-one filled two venues in Lagos for the first time, with Mercy Chinwo, Nathaniel Bassey and Travis Greene on the lineup."
+   }
+  ]
+ },
+ "vibe_gist": {
+  "big": "THE VIBE HQ GIST",
+  "tag": "THE VIBE HQ",
+  "header": "THE VIBE HQ GIST",
+  "sub": "What Nigeria is talking about on X, Google and TikTok",
+  "date": "Tuesday 8 December 2026",
+  "outro": "The Vibe HQ, every day on PlayMode 24",
+  "say_intro": "Good morning, it's Tuesday the eighth of December. Welcome to The Vibe H Q Gist, with what Nigeria is talking about.",
+  "say_outro": "That's the gist for today. Stay with The Vibe H Q. Switch to your PlayMode.",
+  "cards": [
+   {
+    "kicker": "Trending",
+    "title": "Simi explains her concert pause",
+    "when": "",
+    "body": "The singer said on X she paused her show to feed her baby, who was upset backstage.",
+    "cta": "",
+    "source": "Source: Naija News",
+    "say": "Simi is trending after explaining on X that she paused her concert to feed her baby, who was upset backstage."
+   },
+   {
+    "kicker": "Detty December",
+    "title": "Davido's ORIADE residency",
+    "when": "17 to 19 December, Lagos",
+    "body": "Three nights at the Wole Soyinka Centre, Iganmu, marking fifteen years since his first release.",
+    "cta": "",
+    "source": "Source: Rio Times",
+    "say": "Davido's Oriade residency is coming. Three nights in Lagos, from the seventeenth to the nineteenth of December, celebrating fifteen years of music."
+   },
+   {
+    "kicker": "Detty December",
+    "title": "Wizkid opens Detty December Fest",
+    "when": "Friday 18 December",
+    "body": "The fest runs 18 to 30 December in Lagos, with Lauryn Hill billed for 21 December.",
+    "cta": "",
+    "source": "Source: Rio Times",
+    "say": "Wizkid opens the Detty December Fest in Lagos on the eighteenth, and Lauryn Hill is billed for the twenty-first."
+   },
+   {
+    "kicker": "Festival",
+    "title": "Flytime Fest returns",
+    "when": "22 to 24 December",
+    "body": "Eko Convention Centre, Victoria Island. Latto and A Boogie wit da Hoodie are billed for opening night.",
+    "cta": "",
+    "source": "Source: Rio Times",
+    "say": "Flytime Fest returns to Eko Convention Centre from the twenty-second to the twenty-fourth of December."
+   },
+   {
+    "kicker": "Still trending",
+    "title": "Spotify Wrapped: Asake runs 2026",
+    "when": "",
+    "body": "Asake tops Nigeria's list with seven of the top ten songs. Local streaming grew 44 percent this year.",
+    "cta": "",
+    "source": "Source: BellaNaija",
+    "say": "Spotify Wrapped is still the talk. Asake has seven of Nigeria's top ten songs this year."
+   }
+  ]
+ },
+ "news_jollof": {
+  "big": "NEWS JOLLOF",
+  "tag": "AT 12",
+  "header": "NEWS JOLLOF AT 12",
+  "sub": "The gist wey matter, for Pidgin",
+  "date": "Tuesday 8 December 2026",
+  "outro": "News Jollof, every day for 12 noon on PlayMode 24",
+  "say_intro": "Good afternoon o! Na News Jollof at twelve, the gist wey matter today. Make we enter am!",
+  "say_outro": "Na so we see am today. Make you no comot, Switch to your PlayMode!",
+  "cards": [
+   {
+    "kicker": "Good news",
+    "title": "Ebola don comot Nigeria",
+    "when": "Monday 7 December",
+    "body": "Government don declare say Nigeria free from Ebola, 42 days after the only case.",
+    "cta": "",
+    "source": "Source: Naija News",
+    "say": "Good news! Government don declare say Ebola don comot Nigeria, forty-two days after the only case."
+   },
+   {
+    "kicker": "Voter card",
+    "title": "PVC collection still dey go on",
+    "when": "Until Sunday 13 December",
+    "body": "Go your ward collect your voter card, from 9am to 3pm every day.",
+    "cta": "",
+    "source": "Source: INEC via Okay News",
+    "say": "If you never collect your voter card, e still dey. Go your ward from nine for morning reach three, until Sunday."
+   },
+   {
+    "kicker": "Fuel",
+    "title": "Fuel price don come down",
+    "when": "Survey of Saturday 5 December",
+    "body": "Many stations dey sell between N1,255 and N1,260 per litre, NNPC dey N1,190.",
+    "cta": "",
+    "source": "Source: Legit.ng",
+    "say": "Fuel price don come down small. Many stations dey sell about one thousand, two hundred and sixty naira per litre."
+   },
+   {
+    "kicker": "Plateau",
+    "title": "Governor see Tinubu on Plateau",
+    "when": "",
+    "body": "Mutfwang brief President on Barkin Ladi attacks, more security don go the area.",
+    "cta": "",
+    "source": "Source: Naija News",
+    "say": "Plateau governor don see President Tinubu about the Barkin Ladi attacks, and more security don go there."
+   },
+   {
+    "kicker": "Weather",
+    "title": "Sun go hot well well",
+    "when": "Today",
+    "body": "Everywhere dry. Lagos 33, Abuja 34, Onitsha 35 degrees. Drink water!",
+    "cta": "",
+    "source": "Source: Open-Meteo",
+    "say": "Weather today na dry and hot. Lagos thirty-three degrees, Onitsha thirty-five. Drink water o!"
+   }
+  ]
+ },
+ "live_events": [],
+ "ticker": [
+  "Nigeria declared Ebola-free, 42 days after the only case",
+  "Plateau governor briefs Tinubu on Barkin Ladi killings",
+  "Trade surplus rises 63% to N9.57 trillion in Q3",
+  "Champions League tonight 9pm WAT: Barcelona vs Man City, Man United vs Leipzig",
+  "Arsenal vs Real Madrid, Wednesday 9pm WAT",
+  "Shiloh 2026 opens today; Unusual Praise at TBS on Friday",
+  "On PlayMode 24 today: Sports Desk at 4pm, PlayMode Prime 5 to 8pm, the 8pm movie"
+ ]
+}
