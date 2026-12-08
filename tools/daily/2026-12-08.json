@@ -231,7 +231,7 @@
   "say_outro": "That's your sports for now. Catch Sports Desk at four p.m. Switch to your PlayMode.",
   "cards": [
    {
-    "kicker": "Champions League",
+    "kicker": "UCL",
     "title": "Barcelona vs Man City",
     "when": "Tonight, 9pm WAT",
     "body": "Barca have scored 25 goals in five league games. Hansi Flick takes charge of his 50th Champions League match.",
@@ -240,7 +240,7 @@
     "say": "Tonight at nine p.m., Barcelona host Manchester City. Barca have scored twenty-five goals in five league phase games."
    },
    {
-    "kicker": "Champions League",
+    "kicker": "UCL",
     "title": "Man United vs Leipzig",
     "when": "Tonight, 9pm WAT",
     "body": "Also at 9pm: Aston Villa vs PSG, Napoli vs Club Brugge, Bayern vs Slavia Praha, Roma vs Sporting.",
@@ -249,7 +249,7 @@
     "say": "Also at nine tonight, Manchester United face Leipzig, Aston Villa host Paris Saint-Germain, and Bayern take on Slavia Praha."
    },
    {
-    "kicker": "Nigerians abroad",
+    "kicker": "Naija abroad",
     "title": "Galatasaray at AEK Athens",
     "when": "Tonight, 9pm WAT",
     "body": "Victor Osimhen's club can set a Turkish record of 12 points after six league phase games with a win.",
@@ -258,7 +258,7 @@
     "say": "Victor Osimhen's Galatasaray visit A E K Athens tonight. A win would give them a Turkish record of twelve points after six games."
    },
    {
-    "kicker": "Champions League",
+    "kicker": "UCL",
     "title": "Arsenal vs Real Madrid",
     "when": "Wednesday 9 December, 9pm WAT",
     "body": "Also at 9pm: Liverpool vs Porto, Dortmund vs Inter, PSV vs Atletico Madrid. Mbappe is one goal from Messi's 77.",
@@ -354,7 +354,7 @@
     "say": "Simi is trending after explaining on X that she paused her concert to feed her baby, who was upset backstage."
    },
    {
-    "kicker": "Detty December",
+    "kicker": "Detty Dec",
     "title": "Davido's ORIADE residency",
     "when": "17 to 19 December, Lagos",
     "body": "Three nights at the Wole Soyinka Centre, Iganmu, marking fifteen years since his first release.",
@@ -363,7 +363,7 @@
     "say": "Davido's Oriade residency is coming. Three nights in Lagos, from the seventeenth to the nineteenth of December, celebrating fifteen years of music."
    },
    {
-    "kicker": "Detty December",
+    "kicker": "Detty Dec",
     "title": "Wizkid opens Detty December Fest",
     "when": "Friday 18 December",
     "body": "The fest runs 18 to 30 December in Lagos, with Lauryn Hill billed for 21 December.",
@@ -381,7 +381,7 @@
     "say": "Flytime Fest returns to Eko Convention Centre from the twenty-second to the twenty-fourth of December."
    },
    {
-    "kicker": "Still trending",
+    "kicker": "Trending",
     "title": "Spotify Wrapped: Asake runs 2026",
     "when": "",
     "body": "Asake tops Nigeria's list with seven of the top ten songs. Local streaming grew 44 percent this year.",
