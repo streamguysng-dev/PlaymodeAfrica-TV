@@ -1,0 +1,452 @@
+{
+ "date": "2026-12-09",
+ "weather": {
+  "Lagos": [
+   [
+    3,
+    2
+   ],
+   [
+    33,
+    32
+   ],
+   [
+    26,
+    25
+   ],
+   [
+    0,
+    2
+   ]
+  ],
+  "Abuja": [
+   [
+    1,
+    1
+   ],
+   [
+    34,
+    34
+   ],
+   [
+    23,
+    23
+   ],
+   [
+    0,
+    0
+   ]
+  ],
+  "Onitsha": [
+   [
+    3,
+    2
+   ],
+   [
+    34,
+    35
+   ],
+   [
+    23,
+    22
+   ],
+   [
+    0,
+    0
+   ]
+  ],
+  "Port Harcourt": [
+   [
+    3,
+    1
+   ],
+   [
+    34,
+    35
+   ],
+   [
+    24,
+    25
+   ],
+   [
+    0,
+    16
+   ]
+  ],
+  "Enugu": [
+   [
+    3,
+    2
+   ],
+   [
+    34,
+    34
+   ],
+   [
+    22,
+    22
+   ],
+   [
+    0,
+    0
+   ]
+  ],
+  "Kano": [
+   [
+    1,
+    3
+   ],
+   [
+    29,
+    30
+   ],
+   [
+    18,
+    17
+   ],
+   [
+    0,
+    0
+   ]
+  ],
+  "Ibadan": [
+   [
+    3,
+    3
+   ],
+   [
+    34,
+    34
+   ],
+   [
+    23,
+    22
+   ],
+   [
+    0,
+    0
+   ]
+  ],
+  "Benin City": [
+   [
+    2,
+    0
+   ],
+   [
+    34,
+    35
+   ],
+   [
+    23,
+    22
+   ],
+   [
+    0,
+    0
+   ]
+  ]
+ },
+ "weather_say": [
+  "Good morning, it's Wednesday the ninth of December. Here is your PlayMode weather across Nigeria.",
+  "Today is dry and partly cloudy everywhere. Abuja, Onitsha and Ibadan reach thirty-four degrees, and Lagos thirty-three.",
+  "Tomorrow stays mostly dry. Onitsha, Port Harcourt and Benin City climb to thirty-five, with a small chance of a shower in Port Harcourt.",
+  "Drink plenty of water and stay cool. Switch to your PlayMode."
+ ],
+ "news_clips": [],
+ "sports_clips": [],
+ "headlines": {
+  "big": "PLAYMODE HEADLINES",
+  "tag": "PLAYMODE NEWS",
+  "header": "PLAYMODE HEADLINES",
+  "sub": "The stories Nigeria is talking about today",
+  "date": "Wednesday 9 December 2026",
+  "outro": "News every day at 9am, noon and 6pm",
+  "say_intro": "Good morning, it's Wednesday the ninth of December. Here are your PlayMode headlines.",
+  "say_outro": "Those are your headlines for this Wednesday. Stay with us through the day. Switch to your PlayMode.",
+  "cards": [
+   {
+    "kicker": "Security",
+    "title": "Tinubu signs state police law",
+    "when": "Signed Tuesday 8 December",
+    "body": "States can now set up their own police. The federal police stay in every state until a state service is certified.",
+    "cta": "",
+    "source": "Source: Daily Champion, Naija News",
+    "say": "President Tinubu has signed the state police bill into law. States can now set up their own police, while the federal police remain in place until each state service is ready."
+   },
+   {
+    "kicker": "Education",
+    "title": "ASUU withheld pay to be released",
+    "when": "Announced Tuesday 8 December",
+    "body": "The President agreed to pay the three and a half months of salaries withheld from lecturers since 2022.",
+    "cta": "",
+    "source": "Source: Naija News",
+    "say": "The President has agreed to pay lecturers the three and a half months of salaries withheld since twenty twenty-two, and has dropped the no work, no pay policy."
+   },
+   {
+    "kicker": "Health",
+    "title": "30% pay rise for health workers",
+    "when": "From 1 January 2027",
+    "body": "Government and three health unions agreed an interim 30 percent rise in basic salaries and allowances.",
+    "cta": "",
+    "source": "Source: Naija News",
+    "say": "Health workers will get a thirty percent rise in basic salaries and allowances from January, under an interim deal with three health unions."
+   },
+   {
+    "kicker": "Courts",
+    "title": "Two journalists granted bail",
+    "when": "Case adjourned to 23 February",
+    "body": "A Federal High Court in Abuja granted bail to Fisayo Soyombo and Daniel Ojukwu of the FIJ.",
+    "cta": "",
+    "source": "Source: Naija News",
+    "say": "A Federal High Court in Abuja has granted bail to journalists Fisayo Soyombo and Daniel Ojukwu. The case continues in February."
+   },
+   {
+    "kicker": "Football",
+    "title": "Barcelona beat Man City 2-1",
+    "when": "Tuesday night",
+    "body": "In the Champions League, Slavia Prague stunned Bayern Munich 5-3 and Man United drew 1-1 with Leipzig.",
+    "cta": "",
+    "source": "Source: Xinhua, Africa Soccer",
+    "say": "Barcelona beat Manchester City two-one in the Champions League, Slavia Prague stunned Bayern Munich five-three, and Manchester United drew with Leipzig."
+   }
+  ]
+ },
+ "sports": {
+  "big": "PLAYMODE SPORTS",
+  "tag": "PLAYMODE SPORTS",
+  "header": "PLAYMODE SPORTS",
+  "sub": "Fixtures, results and the big sports stories",
+  "date": "Wednesday 9 December 2026",
+  "outro": "Sports Desk daily at 4pm, Sports Weekend from 2pm",
+  "say_intro": "Good morning, it's Wednesday the ninth of December. Here is your PlayMode sports bulletin.",
+  "say_outro": "That's your sports for this Wednesday. Catch Sports Desk at four. Switch to your PlayMode.",
+  "cards": [
+   {
+    "kicker": "UCL tonight",
+    "title": "Arsenal vs Real Madrid",
+    "when": "Tonight, 9pm WAT",
+    "body": "Also at 9pm: Liverpool vs Porto, Dortmund vs Inter, PSV vs Atletico Madrid. Betis vs Como starts at 6:45pm.",
+    "cta": "",
+    "source": "Source: Sports Illustrated, UEFA",
+    "say": "Tonight, Arsenal host Real Madrid at nine p.m. Liverpool face Porto and Dortmund take on Inter at the same time."
+   },
+   {
+    "kicker": "UCL results",
+    "title": "Barcelona edge Man City 2-1",
+    "when": "Tuesday night",
+    "body": "Slavia Prague won 5-3 in Munich, Napoli beat Club Brugge 2-1 and Aston Villa drew 1-1 with PSG.",
+    "cta": "",
+    "source": "Source: Xinhua, Africa Soccer",
+    "say": "Barcelona edged Manchester City two-one last night. Slavia Prague won five-three away at Bayern Munich, and Aston Villa drew with Paris Saint-Germain."
+   },
+   {
+    "kicker": "Naija abroad",
+    "title": "Galatasaray draw 3-3 in Athens",
+    "when": "Tuesday night",
+    "body": "Osimhen's Galatasaray shared six goals with AEK Athens. Man United were held 1-1 by Leipzig at Old Trafford.",
+    "cta": "",
+    "source": "Source: Xinhua",
+    "say": "Victor Osimhen's club Galatasaray drew three-all with AEK Athens, while Manchester United were held one-all by Leipzig."
+   },
+   {
+    "kicker": "NPFL",
+    "title": "Rivers United go second",
+    "when": "Played Tuesday 8 December",
+    "body": "Alex Oyowah scored twice as Rivers United beat Doma United 2-1 in Port Harcourt.",
+    "cta": "",
+    "source": "Source: Naija News",
+    "say": "In the NPFL, Alex Oyowah scored twice as Rivers United beat Doma United two-one to move up to second place."
+   },
+   {
+    "kicker": "Weekend",
+    "title": "Man City vs Chelsea on Saturday",
+    "when": "Saturday 12 December, 6:30pm WAT",
+    "body": "Sunday: Arsenal vs Bournemouth at 3pm and Crystal Palace vs Man United at 8pm WAT.",
+    "cta": "",
+    "source": "Source: Sky Sports, Fox Sports",
+    "say": "This weekend, Manchester City host Chelsea on Saturday at six-thirty p.m. On Sunday, Manchester United visit Crystal Palace at eight p.m."
+   }
+  ]
+ },
+ "gospel_gist": {
+  "big": "GOSPEL GIST",
+  "tag": "PLAYMODE GOSPEL",
+  "header": "PLAYMODE GOSPEL GIST",
+  "sub": "Church news, events and gist from across Nigeria",
+  "date": "Wednesday 9 December 2026",
+  "outro": "PlayMode Gospel, daily on PlayMode 24",
+  "say_intro": "Good morning, it's Wednesday the ninth of December. Here is your PlayMode Gospel Gist.",
+  "say_outro": "That's your Gospel Gist for today. Stay blessed. Switch to your PlayMode.",
+  "cards": [
+   {
+    "kicker": "Shiloh",
+    "title": "Shiloh 2026 enters day two",
+    "when": "8 to 13 December",
+    "body": "Living Faith Church's Shiloh, themed Far Above, continues at Faith Tabernacle, Canaanland, Ota, with Bishop Oyedepo.",
+    "cta": "",
+    "source": "Source: City People, Legit.ng",
+    "say": "Shiloh twenty twenty-six continues today at Faith Tabernacle, Canaanland, Ota, with Bishop David Oyedepo. It runs until Sunday."
+   },
+   {
+    "kicker": "Congress",
+    "title": "Holy Ghost Congress continues",
+    "when": "7 to 12 December",
+    "body": "RCCG's congress, themed The Lord of Hosts, is on at Redemption City with Pastor Adeboye. Entry is free.",
+    "cta": "",
+    "source": "Source: City People, RCCG",
+    "say": "The R C C G Holy Ghost Congress continues at Redemption City with Pastor Adeboye, through Saturday. Entry is free."
+   },
+   {
+    "kicker": "Praise night",
+    "title": "Hallelujah Festival tomorrow",
+    "when": "Thursday 10 December, 11pm",
+    "body": "The congress youth praise night holds at the Youth Centre, Redemption City.",
+    "cta": "",
+    "source": "Source: City People",
+    "say": "Tomorrow night, the Hallelujah Festival youth praise night holds at the Youth Centre in Redemption City."
+   },
+   {
+    "kicker": "Coming up",
+    "title": "Unusual Praise at TBS on Friday",
+    "when": "Friday 11 December, all night",
+    "body": "Moses Bliss, Bidemi Olaoba, Sunmisola Agbebi, Peterson Okopi and Chinyere Udoma are billed at Tafawa Balewa Square.",
+    "cta": "",
+    "source": "Source: ThisDay",
+    "say": "On Friday, Unusual Praise returns to Tafawa Balewa Square, Lagos, with Moses Bliss, Sunmisola Agbebi and more. Over eighty thousand worshippers are expected."
+   },
+   {
+    "kicker": "Gist",
+    "title": "Sinach speaks on her new season",
+    "when": "Spoke to BBC Pidgin",
+    "body": "The gospel singer said leaving Christ Embassy came from changes in her ministry, not a dispute with Pastor Chris.",
+    "cta": "",
+    "source": "Source: Naija News",
+    "say": "Gospel singer Sinach says her move from Christ Embassy came from a new season in her ministry, not any dispute with Pastor Chris Oyakhilome."
+   }
+  ]
+ },
+ "vibe_gist": {
+  "big": "THE VIBE HQ GIST",
+  "tag": "THE VIBE HQ",
+  "header": "THE VIBE HQ GIST",
+  "sub": "What Nigeria is talking about on X, Google and TikTok",
+  "date": "Wednesday 9 December 2026",
+  "outro": "The Vibe HQ, every day on PlayMode 24",
+  "say_intro": "Hey hey, it's Wednesday the ninth of December. Here's what Nigeria is talking about on The Vibe HQ.",
+  "say_outro": "That's the gist for today. Keep it locked. Switch to your PlayMode.",
+  "cards": [
+   {
+    "kicker": "Trending",
+    "title": "Davido: Western validation has to stop",
+    "when": "",
+    "body": "On the Xo podcast, Davido urged African fans to back their own artists first, saying charity begins at home.",
+    "cta": "",
+    "source": "Source: Ghanamma, Pulse",
+    "say": "Davido is trending after telling the Xo podcast that western validation has to stop, and that African fans should support their own artists first."
+   },
+   {
+    "kicker": "New music",
+    "title": "Flavour drops new EP on Friday",
+    "when": "Friday 11 December",
+    "body": "The eight-track EP is titled Mmuo, Spirituality Over Physicality. He has shared the full tracklist.",
+    "cta": "",
+    "source": "Source: BellaNaija",
+    "say": "Flavour has shared the tracklist for his new eight-track E P, Mmuo, Spirituality Over Physicality. It drops this Friday."
+   },
+   {
+    "kicker": "Trending",
+    "title": "Saheed Osupa: I'm the king of fuji",
+    "when": "Abeokuta show, Monday",
+    "body": "The fuji star crowned himself king of the genre on stage. He named no one, but fans read it as rivalry talk.",
+    "cta": "",
+    "source": "Source: Naija News",
+    "say": "Fuji star Saheed Osupa has got people talking after crowning himself king of fuji at a show in Abeokuta. He named no one."
+   },
+   {
+    "kicker": "Detty Dec",
+    "title": "Davido's ORIADE residency",
+    "when": "17 to 19 December, Lagos",
+    "body": "Three nights at the Wole Soyinka Centre, Iganmu, marking fifteen years since his first release.",
+    "cta": "",
+    "source": "Source: Rio Times",
+    "say": "Davido's ORIADE residency runs for three nights from the seventeenth of December at the Wole Soyinka Centre in Lagos."
+   },
+   {
+    "kicker": "Music",
+    "title": "Mavin unveils its first House act",
+    "when": "Announced 7 December",
+    "body": "The label introduced the duo Maze x Mxtreme, its first ever House music signing.",
+    "cta": "",
+    "source": "Source: Pulse",
+    "say": "Mavin has unveiled Maze and Mxtreme, the label's first ever House music act."
+   }
+  ]
+ },
+ "news_jollof": {
+  "big": "NEWS JOLLOF",
+  "tag": "AT 12",
+  "header": "NEWS JOLLOF AT 12",
+  "sub": "The gist wey matter, for Pidgin",
+  "date": "Wednesday 9 December 2026",
+  "outro": "News Jollof, every day for 12 noon on PlayMode 24",
+  "say_intro": "Good afternoon o! Na News Jollof at twelve, the gist wey matter today. Make we enter am!",
+  "say_outro": "Na so we see am today. Make una take care. Switch to your PlayMode.",
+  "cards": [
+   {
+    "kicker": "Security",
+    "title": "State police don become law",
+    "when": "Tuesday 8 December",
+    "body": "Tinubu don sign am. States fit get their own police, federal police still dey until dem ready.",
+    "cta": "",
+    "source": "Source: Daily Champion",
+    "say": "President Tinubu don sign state police law. Every state fit get their own police now, but federal police still dey until the state own ready."
+   },
+   {
+    "kicker": "Schools",
+    "title": "ASUU go collect their money",
+    "when": "Tuesday 8 December",
+    "body": "Government go pay lecturers the three and half months salary wey dem hold since 2022.",
+    "cta": "",
+    "source": "Source: Naija News",
+    "say": "Good news for lecturers! Government go pay the three and half months salary wey dem hold since twenty twenty-two."
+   },
+   {
+    "kicker": "Health",
+    "title": "Health workers go get 30% raise",
+    "when": "From January 2027",
+    "body": "Government and three health unions don agree on thirty percent increase for salary and allowance.",
+    "cta": "",
+    "source": "Source: Naija News",
+    "say": "Health workers, una salary go increase thirty percent from January. Government and the unions don agree."
+   },
+   {
+    "kicker": "Football",
+    "title": "Arsenal go face Real Madrid tonight",
+    "when": "Tonight, 9pm",
+    "body": "Champions League dey hot! Barca beat Man City 2-1 yesterday, Man United draw 1-1.",
+    "cta": "",
+    "source": "Source: Sports Illustrated, Xinhua",
+    "say": "Tonight na Arsenal and Real Madrid for nine o'clock! Yesterday, Barca beat Man City two-one, Man United draw one-one."
+   },
+   {
+    "kicker": "Weather",
+    "title": "Sun go shine well well",
+    "when": "Today and tomorrow",
+    "body": "No rain for most places. Lagos go reach 33 degrees, Abuja and Onitsha 34.",
+    "cta": "",
+    "source": "Source: Open-Meteo",
+    "say": "Sun go shine well well today. Lagos go reach thirty-three degrees, Abuja thirty-four. Drink water o!"
+   }
+  ]
+ },
+ "live_events": [],
+ "ticker": [
+  "Tinubu signs state police bill into law",
+  "FG to pay ASUU withheld salaries; health workers get 30% rise from January",
+  "Champions League tonight 9pm WAT: Arsenal vs Real Madrid, Liverpool vs Porto",
+  "Barcelona 2-1 Man City; Slavia Prague stun Bayern 5-3",
+  "Shiloh 2026 and Holy Ghost Congress continue; Unusual Praise at TBS on Friday",
+  "Flavour's new EP Mmuo drops Friday",
+  "On PlayMode 24 today: Sports Desk at 4pm, PlayMode Prime 5 to 8pm, the 8pm movie"
+ ]
+}
