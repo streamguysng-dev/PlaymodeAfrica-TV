@@ -1,0 +1,73 @@
+{"date": "2026-12-10",
+ "weather": {"Lagos": [[3, 51], [31, 31], [25, 27], [0, 73]], "Abuja": [[3, 2], [34, 34], [23, 25], [0, 0]], "Onitsha": [[3, 45], [35, 34], [23, 24], [0, 0]], "Port Harcourt": [[3, 1], [35, 35], [25, 26], [0, 59]], "Enugu": [[3, 0], [34, 35], [22, 22], [0, 0]], "Kano": [[3, 3], [29, 31], [17, 17], [0, 0]], "Ibadan": [[3, 3], [34, 33], [22, 24], [0, 0]], "Benin City": [[3, 1], [34, 34], [22, 24], [0, 2]]},
+ "weather_say": [
+  "Good morning, it's Thursday the tenth of December. Here is your PlayMode weather across Nigeria.",
+  "Today is dry and partly cloudy everywhere. Onitsha and Port Harcourt reach thirty-five degrees, Abuja thirty-four, and Lagos thirty-one.",
+  "Tomorrow, Lagos may see drizzle, with a seventy percent chance of rain, and showers are possible in Port Harcourt. Kano stays cool at night.",
+  "Drink plenty of water and stay cool. Switch to your PlayMode."
+ ],
+ "news_clips": [],
+ "sports_clips": [],
+ "headlines": {"big": "PLAYMODE HEADLINES", "tag": "PLAYMODE NEWS", "header": "PLAYMODE HEADLINES", "sub": "The stories Nigeria is talking about today", "date": "Thursday 10 December 2026", "outro": "News every day at 9am, noon and 6pm",
+  "say_intro": "Good morning, it's Thursday the tenth of December. Here are your PlayMode headlines.",
+  "say_outro": "Those are your headlines for this morning. Switch to your PlayMode.",
+  "cards": [
+   {"kicker": "Diplomacy", "title": "Tinubu heads to G20 summit in Miami", "when": "Summit 14 to 15 December", "body": "Nigeria attends as an invited guest for the fourth year running. The summit holds at Doral, Miami.", "cta": "", "source": "Source: Naija News", "say": "President Tinubu has left for the United States to attend the G20 Leaders' Summit in Miami. Nigeria is an invited guest for the fourth year running."},
+   {"kicker": "Security", "title": "19 students abducted in Kogi school", "when": "Tuesday 8 December", "body": "Police say gunmen took 19 students from a secondary school in Ogga, Yagba West. A teacher was killed.", "cta": "", "source": "Source: Kogi Police via Naija News", "say": "Police in Kogi State say gunmen abducted nineteen students from a secondary school in Yagba West on Tuesday. A teacher was killed."},
+   {"kicker": "Fuel", "title": "Petrol pump prices ease", "when": "This week", "body": "NNPC stations now sell at about N1,190 a litre. MRS and other marketers cut to N1,255 to N1,260.", "cta": "", "source": "Source: Legit.ng", "say": "Petrol prices are easing. N N P C stations now sell at about one thousand, one hundred and ninety naira a litre, and other marketers have cut prices too."},
+   {"kicker": "Economy", "title": "NEITI flags N11.4bn mining revenue gap", "when": "", "body": "An audit by the extractive industries watchdog found a revenue shortfall and a large export mismatch in mining.", "cta": "", "source": "Source: The Sun", "say": "The extractive industries watchdog, NEITI, says its audit found an eleven point four billion naira shortfall in mining revenue."},
+   {"kicker": "Courts", "title": "Court dismisses El-Rufai's N1bn suit", "when": "Wednesday 9 December", "body": "A Federal High Court in Abuja ruled the rights suit against the ICPC and police was filed prematurely.", "cta": "", "source": "Source: Naija News", "say": "A Federal High Court in Abuja has dismissed former Kaduna governor Nasir El-Rufai's one billion naira suit against the I C P C and the police."},
+   {"kicker": "Football", "title": "Real Madrid beat Arsenal 4-2 in London", "when": "Champions League, Wednesday", "body": "Mbappe scored twice as Madrid became the first club into the round of 16. Porto stunned Liverpool 2-1.", "cta": "", "source": "Source: UEFA.com", "say": "Real Madrid beat Arsenal four-two in London, with two goals from Mbappe, to reach the Champions League round of sixteen."}
+  ]},
+ "sports": {"big": "PLAYMODE SPORTS", "tag": "PLAYMODE SPORTS", "header": "PLAYMODE SPORTS", "sub": "Fixtures, results and the big sports stories", "date": "Thursday 10 December 2026", "outro": "Sports Desk daily at 4pm, Sports Weekend from 2pm",
+  "say_intro": "Good morning, it's Thursday the tenth of December. Welcome to PlayMode Sports.",
+  "say_outro": "That's your sports for now. Sports Desk is at four p.m. Switch to your PlayMode.",
+  "cards": [
+   {"kicker": "Champions League", "title": "Arsenal 2-4 Real Madrid", "when": "Wednesday night", "body": "Mbappe scored twice and was player of the match. Bellingham and Diomande also scored. Madrid are through.", "cta": "", "source": "Source: UEFA.com", "say": "Real Madrid won four-two at Arsenal. Kylian Mbappe scored twice, and Madrid are the first team into the round of sixteen."},
+   {"kicker": "Champions League", "title": "Porto stun Liverpool, Dortmund win late", "when": "Wednesday night", "body": "Borja Sainz hit an 89th-minute winner for Porto at Anfield. Beier struck in the 95th minute as Dortmund beat Inter 2-1.", "cta": "", "source": "Source: UEFA.com", "say": "Porto won two-one at Liverpool with a late winner, and Dortmund beat Inter two-one with a goal in the ninety-fifth minute."},
+   {"kicker": "Europa League", "title": "Ndidi's Besiktas visit Leverkusen", "when": "Tonight, 9pm WAT", "body": "Also at 9pm: AC Milan v Sunderland, Bournemouth v Plzen. At 6:45pm: Hapoel Beer Sheva v Juventus.", "cta": "", "source": "Source: Football Web Pages, Soccernet", "say": "Europa League tonight. Wilfred Ndidi's Besiktas visit Leverkusen at nine p.m., and Juventus play in Israel at six forty-five."},
+   {"kicker": "Premier League", "title": "Man City v Chelsea on Saturday", "when": "Sat 12 Dec, 6:30pm WAT", "body": "Earlier at 4pm: Liverpool v Leeds, Fulham v Brentford and Ipswich v Newcastle.", "cta": "", "source": "Source: Football Web Pages", "say": "This Saturday, Manchester City host Chelsea at six thirty p.m. Liverpool face Leeds at four."},
+   {"kicker": "VAR", "title": "Arsenal's late leveller ruled an error", "when": "Panel review", "body": "The Premier League panel said Timber's equaliser in the 2-2 with Man City should not have stood.", "cta": "", "source": "Source: Naija News", "say": "A Premier League review panel says Arsenal's late equaliser in the two-all draw with Manchester City should have been ruled out."},
+   {"kicker": "Retirement", "title": "Christian Eriksen hangs up his boots", "when": "Announced Wednesday", "body": "The former Spurs and Man United midfielder retires at 34 after 151 caps for Denmark.", "cta": "", "source": "Source: Naija News", "say": "Christian Eriksen has retired at thirty-four, after one hundred and fifty-one caps for Denmark."}
+  ]},
+ "gospel_gist": {"big": "GOSPEL GIST", "tag": "PLAYMODE GOSPEL", "header": "PLAYMODE GOSPEL GIST", "sub": "Church news, events and gist from across Nigeria", "date": "Thursday 10 December 2026", "outro": "PlayMode Gospel, daily on PlayMode 24",
+  "say_intro": "Good morning, it's Thursday the tenth of December. Here is your PlayMode Gospel Gist.",
+  "say_outro": "That's your Gospel Gist for today. Stay blessed. Switch to your PlayMode.",
+  "cards": [
+   {"kicker": "Shiloh", "title": "Shiloh 2026 enters day three", "when": "8 to 13 December", "body": "Winners' Shiloh, themed Far Above, continues at Faith Tabernacle, Canaanland, Ota, through Sunday.", "cta": "", "source": "Source: WithinNigeria, Winners Chapel", "say": "Shiloh twenty twenty-six continues today at Faith Tabernacle, Canaanland, Ota. It runs until Sunday."},
+   {"kicker": "Congress", "title": "Holy Ghost Congress final days", "when": "Ends Saturday 12 December", "body": "RCCG's congress continues at Redemption City on the Lagos-Ibadan Expressway with Pastor Adeboye.", "cta": "", "source": "Source: WithinNigeria, RCCG", "say": "The R C C G Holy Ghost Congress is in its final days at Redemption City, and ends on Saturday."},
+   {"kicker": "Tonight", "title": "Hallelujah Festival praise night", "when": "Tonight, 11pm", "body": "The congress youth praise night holds at the Youth Centre, Redemption City.", "cta": "", "source": "Source: City People", "say": "Tonight, the Hallelujah Festival youth praise night holds at the Youth Centre in Redemption City."},
+   {"kicker": "Friday", "title": "Unusual Praise at TBS tomorrow", "when": "Friday 11 December, all night", "body": "Moses Bliss, Sunmisola Agbebi, Peterson Okopi and more are billed at Tafawa Balewa Square, Lagos.", "cta": "", "source": "Source: ThisDay", "say": "Tomorrow night, Unusual Praise returns to Tafawa Balewa Square in Lagos, with Moses Bliss, Sunmisola Agbebi and more."},
+   {"kicker": "Carols", "title": "Christmas carols this Saturday", "when": "Saturday 13 December", "body": "KICC holds its carol at the Prayer Dome, Lagos, at 9am. Daystar's Gloria Christmas Carol is also on.", "cta": "", "source": "Source: WithinNigeria", "say": "Carol season is here. On Saturday, K I C C and Daystar both hold Christmas carol services in Lagos."}
+  ]},
+ "vibe_gist": {"big": "THE VIBE HQ GIST", "tag": "THE VIBE HQ", "header": "THE VIBE HQ GIST", "sub": "What Nigeria is talking about on X, Google and TikTok", "date": "Thursday 10 December 2026", "outro": "The Vibe HQ, every day on PlayMode 24",
+  "say_intro": "Hey hey, it's Thursday the tenth of December. Here's what Nigeria is talking about on The Vibe HQ.",
+  "say_outro": "That's the gist for today. Keep it locked. Switch to your PlayMode.",
+  "cards": [
+   {"kicker": "Trending", "title": "Asake and Tems on Obama's 2026 list", "when": "Shared Tuesday", "body": "Obama's favourite songs of 2026 include Asake's Forgiveness and Dave's Raindance featuring Tems.", "cta": "", "source": "Source: allAfrica", "say": "Asake and Tems are trending after making Barack Obama's favourite songs of twenty twenty-six list."},
+   {"kicker": "New music", "title": "Flavour's Mmuo EP lands tomorrow", "when": "Friday 11 December", "body": "Eight tracks, titled Mmuo, Spirituality Over Physicality.", "cta": "", "source": "Source: BellaNaija", "say": "Flavour's new eight-track E P, Mmuo, Spirituality Over Physicality, drops tomorrow."},
+   {"kicker": "Detty Dec", "title": "Davido's ORIADE residency next week", "when": "17 to 19 December, Lagos", "body": "Three nights at the Wole Soyinka Centre, Iganmu, marking fifteen years since his first release.", "cta": "", "source": "Source: Rio Times", "say": "Davido's ORIADE residency is one week away, with three nights at the Wole Soyinka Centre in Lagos from the seventeenth."},
+   {"kicker": "Trending on X", "title": "Fans react to Madrid's win at Arsenal", "when": "Wednesday night", "body": "Mbappe's double in a 4-2 win sent Real Madrid through and had football fans talking all night.", "cta": "", "source": "Source: UEFA.com", "say": "Football timelines were buzzing after Mbappe's double gave Real Madrid a four-two win at Arsenal."},
+   {"kicker": "Football", "title": "Eriksen says goodbye at 34", "when": "Announced Wednesday", "body": "Fans paid tribute as the Danish midfielder retired after 151 caps for his country.", "cta": "", "source": "Source: Naija News", "say": "Fans are paying tribute to Christian Eriksen, who has retired from football at thirty-four."}
+  ]},
+ "news_jollof": {"big": "NEWS JOLLOF", "tag": "AT 12", "header": "NEWS JOLLOF AT 12", "sub": "The gist wey matter, for Pidgin", "date": "Thursday 10 December 2026", "outro": "News Jollof, every day for 12 noon on PlayMode 24",
+  "say_intro": "Good afternoon o! Na News Jollof at twelve, the gist wey matter today. Make we enter am!",
+  "say_outro": "Na so we see am today. Make una take care. Switch to your PlayMode.",
+  "cards": [
+   {"kicker": "Fuel", "title": "Fuel price don come down small", "when": "This week", "body": "NNPC dey sell around N1,190 per litre. Other marketers don reduce their own too.", "cta": "", "source": "Source: Legit.ng", "say": "Fuel price don come down small. N N P C dey sell around one thousand, one hundred and ninety naira for one litre."},
+   {"kicker": "Security", "title": "Gunmen carry 19 students for Kogi", "when": "Tuesday 8 December", "body": "Police talk say gunmen enter school for Yagba West, carry 19 students. Dem kill one teacher.", "cta": "", "source": "Source: Kogi Police via Naija News", "say": "For Kogi, police talk say gunmen carry nineteen students from one school for Yagba West. Make we pray for their safe return."},
+   {"kicker": "Oga at the top", "title": "Tinubu don travel go G20", "when": "Summit 14 to 15 December", "body": "Nigeria na guest for the meeting for Miami, America, fourth year in a row.", "cta": "", "source": "Source: Naija News", "say": "President Tinubu don travel go America for the G20 meeting for Miami. Nigeria na invited guest."},
+   {"kicker": "Football", "title": "Madrid scatter Arsenal 4-2", "when": "Wednesday night", "body": "Mbappe score two. Porto beat Liverpool 2-1. Europa League dey tonight for 9pm.", "cta": "", "source": "Source: UEFA.com", "say": "Real Madrid beat Arsenal four-two for London, Mbappe score two! Porto beat Liverpool too. Europa League dey tonight."},
+   {"kicker": "Weather", "title": "Hot today, small rain fit fall tomorrow", "when": "Today and tomorrow", "body": "Onitsha and Port Harcourt go reach 35 degrees. Lagos fit see drizzle tomorrow.", "cta": "", "source": "Source: Open-Meteo", "say": "Sun dey shine today, Port Harcourt and Onitsha go reach thirty-five degrees. Lagos people, carry umbrella tomorrow o!"}
+  ]},
+ "live_events": [],
+ "ticker": [
+  "Real Madrid win 4-2 at Arsenal to reach Champions League last 16; Porto beat Liverpool 2-1",
+  "Europa League tonight 9pm WAT: Leverkusen v Besiktas, AC Milan v Sunderland",
+  "Tinubu departs for G20 summit in Miami, 14 to 15 December",
+  "Kogi: police confirm 19 students abducted in Yagba West",
+  "Petrol prices ease: NNPC stations at about N1,190 per litre",
+  "Flavour's new EP Mmuo drops Friday; Unusual Praise at TBS on Friday night",
+  "Saturday: Man City v Chelsea, 6:30pm WAT",
+  "On PlayMode 24 today: Sports Desk at 4pm, PlayMode Prime 5 to 8pm, the 8pm movie"
+ ]}
