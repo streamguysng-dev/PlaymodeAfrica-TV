@@ -1,0 +1,471 @@
+{
+ "date": "2026-12-11",
+ "weather": {
+  "Lagos": [
+   [
+    51,
+    51
+   ],
+   [
+    31,
+    31
+   ],
+   [
+    27,
+    27
+   ],
+   [
+    88,
+    82
+   ]
+  ],
+  "Abuja": [
+   [
+    3,
+    0
+   ],
+   [
+    34,
+    34
+   ],
+   [
+    25,
+    23
+   ],
+   [
+    0,
+    0
+   ]
+  ],
+  "Onitsha": [
+   [
+    2,
+    1
+   ],
+   [
+    35,
+    35
+   ],
+   [
+    23,
+    25
+   ],
+   [
+    0,
+    2
+   ]
+  ],
+  "Port Harcourt": [
+   [
+    55,
+    51
+   ],
+   [
+    36,
+    34
+   ],
+   [
+    25,
+    26
+   ],
+   [
+    76,
+    65
+   ]
+  ],
+  "Enugu": [
+   [
+    3,
+    0
+   ],
+   [
+    35,
+    35
+   ],
+   [
+    22,
+    24
+   ],
+   [
+    0,
+    4
+   ]
+  ],
+  "Kano": [
+   [
+    3,
+    3
+   ],
+   [
+    31,
+    31
+   ],
+   [
+    17,
+    18
+   ],
+   [
+    0,
+    0
+   ]
+  ],
+  "Ibadan": [
+   [
+    3,
+    3
+   ],
+   [
+    34,
+    34
+   ],
+   [
+    24,
+    24
+   ],
+   [
+    0,
+    0
+   ]
+  ],
+  "Benin City": [
+   [
+    3,
+    51
+   ],
+   [
+    35,
+    34
+   ],
+   [
+    24,
+    25
+   ],
+   [
+    0,
+    12
+   ]
+  ]
+ },
+ "weather_say": [
+  "Good morning, it's Friday the eleventh of December. Here is your PlayMode weather across Nigeria.",
+  "Today, drizzle is likely in Lagos and Port Harcourt. Port Harcourt is hottest at thirty-six degrees, Abuja thirty-four, and Lagos thirty-one.",
+  "Tomorrow, more drizzle for Lagos and Port Harcourt, and some for Benin City. The north stays dry, with cool nights in Kano.",
+  "Carry an umbrella in the south and stay cool. Switch to your PlayMode."
+ ],
+ "news_clips": [],
+ "sports_clips": [],
+ "headlines": {
+  "big": "PLAYMODE HEADLINES",
+  "tag": "PLAYMODE NEWS",
+  "header": "PLAYMODE HEADLINES",
+  "sub": "The stories Nigeria is talking about today",
+  "date": "Friday 11 December 2026",
+  "outro": "News every day at 9am, noon and 6pm",
+  "say_intro": "Good morning, it's Friday the eleventh of December. Here are your PlayMode headlines.",
+  "say_outro": "Those are your headlines for this morning. Switch to your PlayMode.",
+  "cards": [
+   {
+    "kicker": "Security",
+    "title": "Shettima visits Plateau after attacks",
+    "when": "Friday 11 December",
+    "body": "The Vice President goes to Jos to meet families after deadly attacks in Barkin Ladi, Bokkos and other areas.",
+    "cta": "",
+    "source": "Source: ThisDay",
+    "say": "Vice President Kashim Shettima visits Jos today to meet families affected by the recent deadly attacks in Plateau State."
+   },
+   {
+    "kicker": "Fuel",
+    "title": "MRS cuts petrol to N1,145 a litre",
+    "when": "Checks on 9 December",
+    "body": "Depot prices in Lagos fell to about N1,090 as global crude prices dropped.",
+    "cta": "",
+    "source": "Source: Legit.ng",
+    "say": "Petrol prices are falling. M R S stations now sell at one thousand, one hundred and forty-five naira a litre, down from one thousand, one hundred and ninety."
+   },
+   {
+    "kicker": "Economy",
+    "title": "Naira slips to N1,393 per dollar",
+    "when": "Official market, Wednesday",
+    "body": "The naira eased from N1,390 in the official forex market as the dollar strengthened.",
+    "cta": "",
+    "source": "Source: PM News",
+    "say": "The naira slipped slightly to one thousand, three hundred and ninety-three to the dollar in the official market on Wednesday."
+   },
+   {
+    "kicker": "Pensions",
+    "title": "Better pensions for retired police",
+    "when": "From December",
+    "body": "An advocacy group says the President approved higher pensions and gratuity for retired police officers.",
+    "cta": "",
+    "source": "Source: News Agency of Nigeria",
+    "say": "A pension advocacy group says President Tinubu has approved better pensions for retired police officers, starting this month."
+   },
+   {
+    "kicker": "Politics",
+    "title": "Opposition coalition to name candidate",
+    "when": "Sunday 4 January 2027",
+    "body": "Thirteen parties in a coalition say they will unveil a consensus presidential candidate for 2027.",
+    "cta": "",
+    "source": "Source: Naija News",
+    "say": "A coalition of thirteen opposition parties says it will unveil a consensus presidential candidate on the fourth of January."
+   },
+   {
+    "kicker": "Boxing",
+    "title": "Fury v Joshua tonight in Cardiff",
+    "when": "Ring walk about 2am WAT Saturday",
+    "body": "Anthony Joshua and Tyson Fury meet for the WBA heavyweight title at the Principality Stadium.",
+    "cta": "",
+    "source": "Source: Max Boxing",
+    "say": "Tonight, Anthony Joshua faces Tyson Fury in Cardiff. The ring walk is expected around two a.m. Nigerian time."
+   }
+  ]
+ },
+ "sports": {
+  "big": "PLAYMODE SPORTS",
+  "tag": "PLAYMODE SPORTS",
+  "header": "PLAYMODE SPORTS",
+  "sub": "Fixtures, results and the big sports stories",
+  "date": "Friday 11 December 2026",
+  "outro": "Sports Desk daily at 4pm, Sports Weekend from 2pm",
+  "say_intro": "Good morning, it's Friday the eleventh of December. Welcome to PlayMode Sports.",
+  "say_outro": "That's your sports for now. Sports Desk is at four p.m. Switch to your PlayMode.",
+  "cards": [
+   {
+    "kicker": "Boxing",
+    "title": "Joshua v Fury: fight night in Cardiff",
+    "when": "Tonight, ring walk about 2am WAT",
+    "body": "Twelve rounds for the WBA heavyweight title at the Principality Stadium, live on Netflix.",
+    "cta": "",
+    "source": "Source: Max Boxing",
+    "say": "It's fight night. Anthony Joshua and Tyson Fury meet in Cardiff, with the ring walk around two a.m. Nigerian time."
+   },
+   {
+    "kicker": "Europa",
+    "title": "Leverkusen 4-0 Besiktas",
+    "when": "Thursday night",
+    "body": "Ndidi's Besiktas were beaten in Germany. Kofane scored and Quansah struck twice off the bench.",
+    "cta": "",
+    "source": "Source: Flashscore",
+    "say": "In the Europa League, Wilfred Ndidi's Besiktas lost four-nil at Leverkusen. Jarell Quansah scored twice off the bench."
+   },
+   {
+    "kicker": "EPL",
+    "title": "Man City v Chelsea on Saturday",
+    "when": "Sat 12 Dec, 6:30pm WAT",
+    "body": "At 4pm: Liverpool v Leeds, Fulham v Brentford and Ipswich v Newcastle.",
+    "cta": "",
+    "source": "Source: Sport News Africa",
+    "say": "Saturday's big one is Manchester City against Chelsea at six thirty p.m. Liverpool host Leeds at four."
+   },
+   {
+    "kicker": "EPL",
+    "title": "Palace v Man United on Sunday",
+    "when": "Sun 13 Dec, 8pm WAT",
+    "body": "Arsenal host Bournemouth at 3pm. Coventry v Aston Villa kicks off at 5:30pm.",
+    "cta": "",
+    "source": "Source: Sport News Africa",
+    "say": "On Sunday, Arsenal host Bournemouth at three, and Manchester United visit Crystal Palace at eight p.m."
+   },
+   {
+    "kicker": "NPFL",
+    "title": "Enyimba host Rangers in Oriental derby",
+    "when": "Sun 13 Dec, 4pm",
+    "body": "Today at 4pm, Shooting Stars face Niger Tornadoes. Kano Pillars host Bendel Insurance on Sunday.",
+    "cta": "",
+    "source": "Source: Daily Sports",
+    "say": "In the N P F L, Shooting Stars play Niger Tornadoes today at four. On Sunday, Enyimba host Rangers in the Oriental derby."
+   },
+   {
+    "kicker": "Abroad",
+    "title": "Man United watch Calvin Bassey",
+    "when": "Transfer talk",
+    "body": "Flashscore says United's interest in the Fulham captain is real, but Fulham do not plan to sell in January.",
+    "cta": "",
+    "source": "Source: Flashscore",
+    "say": "Transfer talk: Flashscore says Manchester United are keen on Super Eagles defender Calvin Bassey, but Fulham are not planning to sell in January."
+   }
+  ]
+ },
+ "gospel_gist": {
+  "big": "GOSPEL GIST",
+  "tag": "PLAYMODE GOSPEL",
+  "header": "PLAYMODE GOSPEL GIST",
+  "sub": "Church news, events and gist from across Nigeria",
+  "date": "Friday 11 December 2026",
+  "outro": "PlayMode Gospel, daily on PlayMode 24",
+  "say_intro": "Good morning, it's Friday the eleventh of December. Here is your PlayMode Gospel Gist.",
+  "say_outro": "That's your Gospel Gist for today. Stay blessed. Switch to your PlayMode.",
+  "cards": [
+   {
+    "kicker": "Congress",
+    "title": "Holy Ghost Congress ends Saturday",
+    "when": "7 to 12 December",
+    "body": "RCCG's congress, themed The Lord of Hosts, wraps up at Redemption City on the Lagos-Ibadan Expressway.",
+    "cta": "",
+    "source": "Source: WithinNigeria, RCCG",
+    "say": "The R C C G Holy Ghost Congress, themed The Lord of Hosts, comes to a close on Saturday at Redemption City."
+   },
+   {
+    "kicker": "Shiloh",
+    "title": "Shiloh 2026 runs until Sunday",
+    "when": "8 to 13 December",
+    "body": "Winners' Shiloh, themed Far Above, continues at Faith Tabernacle, Canaanland, Ota.",
+    "cta": "",
+    "source": "Source: WithinNigeria, Winners Chapel",
+    "say": "Shiloh twenty twenty-six, themed Far Above, continues at Canaanland, Ota, and ends on Sunday."
+   },
+   {
+    "kicker": "Carols",
+    "title": "Christmas carols this Sunday",
+    "when": "Sunday 13 December",
+    "body": "KICC holds its Christmas Carol at 9am at the Prayer Dome, Lagos. Daystar hosts its Gloria carol too.",
+    "cta": "",
+    "source": "Source: WithinNigeria",
+    "say": "Carol season is here. On Sunday, K I C C holds its Christmas Carol in Lagos, and Daystar hosts its Gloria carol."
+   },
+   {
+    "kicker": "Music",
+    "title": "Gospel songs top Google lyrics search",
+    "when": "Year in Search 2026",
+    "body": "Lawrence Oyor's 7 Eyes, 7 Wings, 7 Scrolls and Chinyere Udoma's Ihe Di Gi Mma made Nigeria's top list.",
+    "cta": "",
+    "source": "Source: ThisDay, Google",
+    "say": "Gospel made Google's top searches this year. Lawrence Oyor and Chinyere Udoma both appear on Nigeria's most searched lyrics list."
+   },
+   {
+    "kicker": "Retreat",
+    "title": "Deeper Life December Retreat",
+    "when": "24 to 28 December",
+    "body": "Themed Fresh Focus on Jesus Our Saviour, at the conference centre on the Lagos-Ibadan Expressway.",
+    "cta": "",
+    "source": "Source: WithinNigeria",
+    "say": "Looking ahead, the Deeper Life December Retreat runs from the twenty-fourth to the twenty-eighth, on the Lagos-Ibadan Expressway."
+   }
+  ]
+ },
+ "vibe_gist": {
+  "big": "THE VIBE HQ GIST",
+  "tag": "THE VIBE HQ",
+  "header": "THE VIBE HQ GIST",
+  "sub": "What Nigeria is talking about on X, Google and TikTok",
+  "date": "Friday 11 December 2026",
+  "outro": "The Vibe HQ, every day on PlayMode 24",
+  "say_intro": "Hey hey, it's Friday the eleventh of December. Welcome to The Vibe HQ Gist.",
+  "say_outro": "That's the gist for today. Stay on the vibe. Switch to your PlayMode.",
+  "cards": [
+   {
+    "kicker": "Cinema",
+    "title": "Funke Akindele's The Four opens today",
+    "when": "In cinemas from 11 December",
+    "body": "After sold-out premieres in London and Lagos, the action-comedy lands in Nigerian cinemas nationwide.",
+    "cta": "",
+    "source": "Source: The Guardian Nigeria",
+    "say": "Funke Akindele's new film, The Four, opens in cinemas across Nigeria today, after sold-out premieres in London and Lagos."
+   },
+   {
+    "kicker": "Trending on Google",
+    "title": "Lagos Life Game tops 2026 searches",
+    "when": "Google Year in Search",
+    "body": "BLord led people searches, and Koleoso Part 10 was the most searched series in Nigeria.",
+    "cta": "",
+    "source": "Source: ThisDay, Google",
+    "say": "Google's Year in Search is out. Lagos Life Game was Nigeria's top trending search, and Koleoso Part Ten led the series list."
+   },
+   {
+    "kicker": "Detty December",
+    "title": "More Nollywood in cinemas",
+    "when": "Bestie opens 16 December",
+    "body": "Toyin Abraham's Bestie follows The Secret Lives of Baba Segi's Wives, out since 4 December.",
+    "cta": "",
+    "source": "Source: Vanguard",
+    "say": "More cinema fun this month. Toyin Abraham's Bestie opens on the sixteenth, and Baba Segi's Wives is already showing."
+   },
+   {
+    "kicker": "Trending on X",
+    "title": "Blaqbonez talks love in Nigeria",
+    "when": "Interview with Wunmi Bello",
+    "body": "The rapper says love doesn't need money, but tough times make simple romance harder.",
+    "cta": "",
+    "source": "Source: Naija News",
+    "say": "Blaqbonez has people talking. He says love doesn't need money or big gifts, but tough times make romance harder."
+   },
+   {
+    "kicker": "Music",
+    "title": "Don Jazzy: big three, support each other",
+    "when": "Afrobeat Podcast",
+    "body": "He urged Wizkid, Davido and Burna Boy to share each other's new songs to grow Nigerian music.",
+    "cta": "",
+    "source": "Source: WithinNigeria",
+    "say": "Don Jazzy wants Wizkid, Davido and Burna Boy to support each other's new songs, to push Nigerian music even further."
+   }
+  ]
+ },
+ "news_jollof": {
+  "big": "NEWS JOLLOF",
+  "tag": "AT 12",
+  "header": "NEWS JOLLOF AT 12",
+  "sub": "The gist wey matter, for Pidgin",
+  "date": "Friday 11 December 2026",
+  "outro": "News Jollof, every day for 12 noon on PlayMode 24",
+  "say_intro": "Good afternoon o! Na News Jollof at twelve, the gist wey matter today. Make we enter am!",
+  "say_outro": "Na so we see am today. Make una take care. Switch to your PlayMode.",
+  "cards": [
+   {
+    "kicker": "Fuel",
+    "title": "Fuel price don drop again",
+    "when": "This week",
+    "body": "MRS don reduce petrol to N1,145 per litre. Depot price for Lagos don fall too.",
+    "cta": "",
+    "source": "Source: Legit.ng",
+    "say": "Good news for motorists! M R S don reduce fuel to one thousand, one hundred and forty-five naira for one litre."
+   },
+   {
+    "kicker": "Naira",
+    "title": "Naira shift small for dollar",
+    "when": "Official market, Wednesday",
+    "body": "Dollar now dey around N1,393 for official market, from N1,390.",
+    "cta": "",
+    "source": "Source: PM News",
+    "say": "Naira shift small for official market. One dollar now dey around one thousand, three hundred and ninety-three naira."
+   },
+   {
+    "kicker": "Pension",
+    "title": "Retired police go smile",
+    "when": "From December",
+    "body": "Advocacy group talk say President don approve better pension for retired police.",
+    "cta": "",
+    "source": "Source: News Agency of Nigeria",
+    "say": "Retired police fit smile small. Advocacy group talk say President don approve better pension, starting this month."
+   },
+   {
+    "kicker": "Plateau",
+    "title": "Shettima don go Plateau",
+    "when": "Today",
+    "body": "Vice President go Jos to see families wey the recent attacks affect.",
+    "cta": "",
+    "source": "Source: ThisDay",
+    "say": "Vice President Shettima go Jos today to see families wey the recent attacks for Plateau affect. Make peace reign."
+   },
+   {
+    "kicker": "Weather",
+    "title": "Small rain fit fall for Lagos",
+    "when": "Today and tomorrow",
+    "body": "Drizzle fit fall for Lagos and Port Harcourt. North go dry well well.",
+    "cta": "",
+    "source": "Source: Open-Meteo",
+    "say": "Weather: small rain fit fall for Lagos and Port Harcourt. For the north, sun go shine well well."
+   }
+  ]
+ },
+ "live_events": [],
+ "ticker": [
+  "Fury v Joshua tonight in Cardiff, ring walk about 2am WAT",
+  "VP Shettima visits Plateau to meet families after deadly attacks",
+  "Petrol: MRS cuts pump price to N1,145 per litre",
+  "Naira at N1,393 per dollar in the official market",
+  "Funke Akindele's The Four opens in Nigerian cinemas today",
+  "Saturday: Man City v Chelsea, 6:30pm WAT. Sunday: Enyimba v Rangers, 4pm",
+  "Holy Ghost Congress ends Saturday; Shiloh 2026 ends Sunday",
+  "On PlayMode 24 today: Sports Desk at 4pm, PlayMode Prime 5 to 8pm, the 8pm movie"
+ ]
+}
