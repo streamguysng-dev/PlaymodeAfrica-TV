@@ -1,0 +1,471 @@
+{
+ "date": "2026-12-12",
+ "weather": {
+  "Lagos": [
+   [
+    51,
+    51
+   ],
+   [
+    31,
+    31
+   ],
+   [
+    27,
+    26
+   ],
+   [
+    84,
+    73
+   ]
+  ],
+  "Abuja": [
+   [
+    1,
+    2
+   ],
+   [
+    34,
+    34
+   ],
+   [
+    24,
+    24
+   ],
+   [
+    0,
+    0
+   ]
+  ],
+  "Onitsha": [
+   [
+    0,
+    1
+   ],
+   [
+    35,
+    35
+   ],
+   [
+    24,
+    25
+   ],
+   [
+    2,
+    0
+   ]
+  ],
+  "Port Harcourt": [
+   [
+    53,
+    1
+   ],
+   [
+    34,
+    35
+   ],
+   [
+    26,
+    26
+   ],
+   [
+    76,
+    6
+   ]
+  ],
+  "Enugu": [
+   [
+    0,
+    1
+   ],
+   [
+    35,
+    34
+   ],
+   [
+    24,
+    23
+   ],
+   [
+    2,
+    0
+   ]
+  ],
+  "Kano": [
+   [
+    3,
+    3
+   ],
+   [
+    31,
+    30
+   ],
+   [
+    18,
+    18
+   ],
+   [
+    0,
+    0
+   ]
+  ],
+  "Ibadan": [
+   [
+    3,
+    3
+   ],
+   [
+    34,
+    34
+   ],
+   [
+    24,
+    25
+   ],
+   [
+    0,
+    0
+   ]
+  ],
+  "Benin City": [
+   [
+    51,
+    3
+   ],
+   [
+    34,
+    35
+   ],
+   [
+    24,
+    25
+   ],
+   [
+    14,
+    2
+   ]
+  ]
+ },
+ "weather_say": [
+  "Good morning, it's Saturday the twelfth of December. Here is your PlayMode weather across Nigeria.",
+  "Today, drizzle is likely in Lagos and Port Harcourt. Onitsha and Enugu are hottest at thirty-five degrees, Abuja thirty-four, and Lagos thirty-one.",
+  "Tomorrow, more drizzle for Lagos, but the rest of the country stays dry. Port Harcourt and Benin City reach thirty-five, with cool nights of eighteen in Kano.",
+  "Keep an umbrella handy in Lagos and stay cool. Switch to your PlayMode."
+ ],
+ "news_clips": [],
+ "sports_clips": [],
+ "headlines": {
+  "big": "PLAYMODE HEADLINES",
+  "tag": "PLAYMODE NEWS",
+  "header": "PLAYMODE HEADLINES",
+  "sub": "The stories Nigeria is talking about today",
+  "date": "Saturday 12 December 2026",
+  "outro": "News every day at 9am, noon and 6pm",
+  "say_intro": "Good morning, it's Saturday the twelfth of December. Here are your PlayMode headlines.",
+  "say_outro": "Those are your headlines for this morning. Switch to your PlayMode.",
+  "cards": [
+   {
+    "kicker": "Boxing",
+    "title": "Joshua beats Fury in Cardiff",
+    "when": "Early Saturday",
+    "body": "Anthony Joshua won a majority decision over Tyson Fury to take the vacant WBA heavyweight title, his third world title reign.",
+    "cta": "",
+    "source": "Source: Herald.Wales, Boxing News",
+    "say": "Anthony Joshua is a three-time world champion. He beat Tyson Fury on points in Cardiff to win the vacant W B A heavyweight title."
+   },
+   {
+    "kicker": "Security",
+    "title": "Four Customs officers killed in Yobe",
+    "when": "Thursday night",
+    "body": "Suspected insurgents attacked a Customs post and police division in Garin-Alkali, Bursari. Police have ordered an investigation.",
+    "cta": "",
+    "source": "Source: Naija News",
+    "say": "In Yobe State, four Customs officers were killed when suspected insurgents attacked Garin-Alkali on Thursday night. Police say they are investigating."
+   },
+   {
+    "kicker": "Diplomacy",
+    "title": "Tinubu at G20 summit in Miami",
+    "when": "14 to 15 December",
+    "body": "Nigeria attends as a guest country for a fourth year. The President is expected to hold talks with world leaders.",
+    "cta": "",
+    "source": "Source: ThisDay",
+    "say": "President Tinubu is in the United States for the G20 leaders' summit in Miami on Monday and Tuesday, where he is expected to meet world leaders."
+   },
+   {
+    "kicker": "Fuel",
+    "title": "Petrol averages about N1,100 a litre",
+    "when": "Prices on 11 December",
+    "body": "Pump prices have eased as global crude prices fell. Diesel sells for about N1,553 a litre.",
+    "cta": "",
+    "source": "Source: DailyFuels, Legit.ng",
+    "say": "Petrol now averages about one thousand, one hundred naira a litre, as global crude prices fall. Diesel is around one thousand, five hundred and fifty naira."
+   },
+   {
+    "kicker": "Tech",
+    "title": "Interior Ministry on travel data breach",
+    "when": "Friday",
+    "body": "Minister Tunji-Ojo says a reported breach of immigration travel records came from an old weakness fixed in 2025.",
+    "cta": "",
+    "source": "Source: Naija News",
+    "say": "The Interior Minister says a reported breach of immigration travel records came from an old weakness that was fixed last year."
+   },
+   {
+    "kicker": "AFCON 2027",
+    "title": "Three opening ceremonies for AFCON",
+    "when": "19 June to 17 July 2027",
+    "body": "Kenya, Tanzania and Uganda will each host an opening ceremony at the first Nations Cup shared by three countries.",
+    "cta": "",
+    "source": "Source: Naija News, CAF",
+    "say": "The twenty twenty-seven Africa Cup of Nations will have three opening ceremonies, in Kenya, Tanzania and Uganda, the first tournament shared by three hosts."
+   }
+  ]
+ },
+ "sports": {
+  "big": "PLAYMODE SPORTS",
+  "tag": "PLAYMODE SPORTS",
+  "header": "PLAYMODE SPORTS",
+  "sub": "Fixtures, results and the big sports stories",
+  "date": "Saturday 12 December 2026",
+  "outro": "Sports Desk daily at 4pm, Sports Weekend from 2pm",
+  "say_intro": "Good morning, it's Saturday the twelfth of December. Welcome to PlayMode Sports.",
+  "say_outro": "That's your sports for now. Sports Weekend starts at two p.m. Switch to your PlayMode.",
+  "cards": [
+   {
+    "kicker": "Boxing",
+    "title": "AJ is champion again",
+    "when": "Cardiff, early Saturday",
+    "body": "Joshua beat Fury by majority decision: 116-112, 116-112 and 114-114. He takes the vacant WBA heavyweight belt.",
+    "cta": "",
+    "source": "Source: Herald.Wales",
+    "say": "Anthony Joshua beat Tyson Fury by majority decision in Cardiff. Two judges scored it for Joshua, and the third had a draw."
+   },
+   {
+    "kicker": "Africa",
+    "title": "Bakole knocks out Wilder",
+    "when": "Round three, Cardiff",
+    "body": "Congolese heavyweight Martin Bakole stopped former world champion Deontay Wilder on the Joshua v Fury undercard.",
+    "cta": "",
+    "source": "Source: Sky Sports, CBS Sports",
+    "say": "The big African story: Congo's Martin Bakole knocked out Deontay Wilder in the third round on the same card in Cardiff."
+   },
+   {
+    "kicker": "EPL",
+    "title": "Man City v Chelsea tonight",
+    "when": "Today, 6:30pm WAT",
+    "body": "At 4pm: Liverpool v Leeds, Fulham v Brentford and Ipswich v Newcastle.",
+    "cta": "",
+    "source": "Source: Sport News Africa",
+    "say": "Today's big one is Manchester City against Chelsea at six thirty p.m. Liverpool host Leeds at four."
+   },
+   {
+    "kicker": "EPL",
+    "title": "Palace v Man United on Sunday",
+    "when": "Sun 13 Dec, 8pm WAT",
+    "body": "Arsenal host Bournemouth at 3pm. Coventry v Aston Villa kicks off at 5:30pm.",
+    "cta": "",
+    "source": "Source: Sport News Africa",
+    "say": "On Sunday, Arsenal host Bournemouth at three, and Manchester United visit Crystal Palace at eight p.m."
+   },
+   {
+    "kicker": "NPFL",
+    "title": "Enyimba host Rangers on Sunday",
+    "when": "Sun 13 Dec, 4pm",
+    "body": "Oriental derby in Aba. Also at 4pm: Kano Pillars v Bendel Insurance and Inter Lagos v Rivers United.",
+    "cta": "",
+    "source": "Source: Daily Sports",
+    "say": "In the N P F L on Sunday at four, Enyimba host Rangers in the Oriental derby, and Kano Pillars welcome Bendel Insurance."
+   },
+   {
+    "kicker": "Europe",
+    "title": "Napoli v Milan, Real v Osasuna",
+    "when": "Sun 13 Dec, evening WAT",
+    "body": "Napoli v AC Milan at 8:45pm and Real Madrid v Osasuna at 9pm. Lazio v Roma derby at 12:30pm.",
+    "cta": "",
+    "source": "Source: Sky Sports",
+    "say": "In Europe on Sunday, Napoli face A C Milan at a quarter to nine, and Real Madrid host Osasuna at nine p.m."
+   }
+  ]
+ },
+ "gospel_gist": {
+  "big": "GOSPEL GIST",
+  "tag": "PLAYMODE GOSPEL",
+  "header": "PLAYMODE GOSPEL GIST",
+  "sub": "Church news, events and gist from across Nigeria",
+  "date": "Saturday 12 December 2026",
+  "outro": "PlayMode Gospel, daily on PlayMode 24",
+  "say_intro": "Good morning, it's Saturday the twelfth of December. Here is your PlayMode Gospel Gist.",
+  "say_outro": "That's your Gospel Gist for today. Stay blessed. Switch to your PlayMode.",
+  "cards": [
+   {
+    "kicker": "Congress",
+    "title": "Holy Ghost Congress ends today",
+    "when": "Saturday 12 December",
+    "body": "RCCG's week-long congress, themed The Lord of Hosts, closes at Redemption City on the Lagos-Ibadan Expressway.",
+    "cta": "",
+    "source": "Source: WithinNigeria, RCCG",
+    "say": "The Redeemed Church's Holy Ghost Congress, themed The Lord of Hosts, comes to a close today at Redemption City."
+   },
+   {
+    "kicker": "Shiloh",
+    "title": "Shiloh 2026 final day Sunday",
+    "when": "8 to 13 December",
+    "body": "Winners' Shiloh, themed Far Above, rounds off at Faith Tabernacle, Canaanland, Ota.",
+    "cta": "",
+    "source": "Source: WithinNigeria, Winners Chapel",
+    "say": "Shiloh twenty twenty-six, themed Far Above, has its final day on Sunday at Faith Tabernacle, Canaanland, Ota."
+   },
+   {
+    "kicker": "Carols",
+    "title": "Christmas carols this Sunday",
+    "when": "Sunday 13 December",
+    "body": "KICC holds its carol at 9am at the Prayer Dome, Lagos. Daystar hosts its Gloria Christmas Carol too.",
+    "cta": "",
+    "source": "Source: WithinNigeria",
+    "say": "It's carol Sunday tomorrow. K I C C sings at nine a.m. at the Prayer Dome in Lagos, and Daystar hosts its Gloria carol."
+   },
+   {
+    "kicker": "Thanksgiving",
+    "title": "Christ Embassy thanksgiving service",
+    "when": "Sunday 13 December",
+    "body": "Christ Embassy holds its end of year thanksgiving on Sunday. Check LoveWorld announcements for venues.",
+    "cta": "",
+    "source": "Source: WithinNigeria",
+    "say": "Christ Embassy holds its end of year thanksgiving service on Sunday. Check LoveWorld announcements for your nearest venue."
+   },
+   {
+    "kicker": "Coming up",
+    "title": "Let's Go A Fishing and more",
+    "when": "18 to 27 December",
+    "body": "RCCG's continental Let's Go A Fishing runs 18 to 20 December, and Daystar's Christmas service is on 20 December.",
+    "cta": "",
+    "source": "Source: WithinNigeria",
+    "say": "Coming up, the Redeemed Church's Let's Go A Fishing outreach starts on the eighteenth, and Daystar's Christmas service is on the twentieth."
+   }
+  ]
+ },
+ "vibe_gist": {
+  "big": "THE VIBE HQ GIST",
+  "tag": "THE VIBE HQ",
+  "header": "THE VIBE HQ GIST",
+  "sub": "What Nigeria is talking about on X, Google and TikTok",
+  "date": "Saturday 12 December 2026",
+  "outro": "The Vibe HQ, every day on PlayMode 24",
+  "say_intro": "Hey hey, it's Saturday the twelfth of December. Welcome to The Vibe HQ Gist.",
+  "say_outro": "That's the gist for today. Stay on the vibe. Switch to your PlayMode.",
+  "cards": [
+   {
+    "kicker": "Trending on X",
+    "title": "AJ beats Fury, timelines go wild",
+    "when": "Early Saturday",
+    "body": "Nigerian X woke up to Anthony Joshua's points win over Tyson Fury in Cardiff. Even the boos became memes.",
+    "cta": "",
+    "source": "Source: Herald.Wales, X trends",
+    "say": "Nigerian timelines woke up to Anthony Joshua beating Tyson Fury on points. Fans are celebrating, and the memes are flowing."
+   },
+   {
+    "kicker": "Music",
+    "title": "Obama picks Asake and Tems",
+    "when": "Favourite songs of 2026",
+    "body": "Asake's Forgiveness and Tems' Raindance with Dave made Barack Obama's yearly list, alongside South Africa's Tyla.",
+    "cta": "",
+    "source": "Source: NotJustOk",
+    "say": "Asake and Tems made Barack Obama's favourite songs of twenty twenty-six, with Forgiveness and Raindance."
+   },
+   {
+    "kicker": "New music",
+    "title": "Detty December drops are here",
+    "when": "This week",
+    "body": "Mr Eazi's Sugar Daddy, Flavour's Igwe and Teni's Whine Am with Timaya lead the new festive releases.",
+    "cta": "",
+    "source": "Source: Pulse Nigeria",
+    "say": "New music for Detty December. Mr Eazi dropped Sugar Daddy, Flavour has Igwe, and Teni teamed up with Timaya on Whine Am."
+   },
+   {
+    "kicker": "Concerts",
+    "title": "Wizkid and Davido shows next week",
+    "when": "From 17 December",
+    "body": "Davido's residency runs 17 to 19 December in Iganmu. Wizkid opens Detty December Fest on 18 December.",
+    "cta": "",
+    "source": "Source: NotJustOk",
+    "say": "Concert season is here. Davido's residency runs from the seventeenth, and Wizkid opens Detty December Fest on the eighteenth."
+   },
+   {
+    "kicker": "Radio",
+    "title": "Trace FM lands in Lagos",
+    "when": "Now on 92.1",
+    "body": "Trace has launched Trace FM 92.1 in Lagos, led by VJ Adams, and moved into a new venue in the city.",
+    "cta": "",
+    "source": "Source: Pulse Nigeria",
+    "say": "Lagos has a new radio station. Trace F M ninety-two point one is on air, led by V J Adams."
+   }
+  ]
+ },
+ "news_jollof": {
+  "big": "NEWS JOLLOF",
+  "tag": "AT 12",
+  "header": "NEWS JOLLOF AT 12",
+  "sub": "The gist wey matter, for Pidgin",
+  "date": "Saturday 12 December 2026",
+  "outro": "News Jollof, every day for 12 noon on PlayMode 24",
+  "say_intro": "Good afternoon o! Na News Jollof at twelve, the gist wey matter today. Make we enter am!",
+  "say_outro": "Na so we see am today. Make una enjoy the weekend. Switch to your PlayMode.",
+  "cards": [
+   {
+    "kicker": "Fuel",
+    "title": "Petrol don settle around N1,100",
+    "when": "This week",
+    "body": "Average pump price for petrol na about N1,100 per litre now. Diesel dey around N1,553.",
+    "cta": "",
+    "source": "Source: DailyFuels",
+    "say": "Petrol price don settle around one thousand, one hundred naira per litre. Diesel dey around one thousand, five hundred and fifty naira."
+   },
+   {
+    "kicker": "Yobe",
+    "title": "Attack for Yobe Customs post",
+    "when": "Thursday night",
+    "body": "Four Customs officers lose their lives when attackers hit Garin-Alkali for Bursari. Police don start investigation.",
+    "cta": "",
+    "source": "Source: Naija News",
+    "say": "Wahala for Yobe. Four Customs officers die when attackers hit Garin-Alkali on Thursday night. Police don start investigation."
+   },
+   {
+    "kicker": "G20",
+    "title": "Tinubu dey Miami for G20",
+    "when": "Monday and Tuesday",
+    "body": "President go meet world leaders for the G20 summit for America. Nigeria na guest country.",
+    "cta": "",
+    "source": "Source: ThisDay",
+    "say": "President Tinubu dey Miami for the G20 summit on Monday and Tuesday. Him go meet world leaders there."
+   },
+   {
+    "kicker": "Boxing",
+    "title": "AJ don collect belt again",
+    "when": "Early Saturday",
+    "body": "Anthony Joshua beat Tyson Fury for Cardiff on points. Na him third time as world champion.",
+    "cta": "",
+    "source": "Source: Herald.Wales",
+    "say": "Our guy Anthony Joshua don beat Tyson Fury for Cardiff! Na him third time to become world champion."
+   },
+   {
+    "kicker": "Weather",
+    "title": "Small rain fit fall for Lagos",
+    "when": "Today and tomorrow",
+    "body": "Drizzle fit fall for Lagos and Port Harcourt today. Other places go dry, with heat reach 35 degrees.",
+    "cta": "",
+    "source": "Source: Open-Meteo",
+    "say": "Small rain fit fall for Lagos and Port Harcourt today. Other side go dry, and heat fit reach thirty-five degrees."
+   }
+  ]
+ },
+ "live_events": [],
+ "ticker": [
+  "Anthony Joshua beats Tyson Fury on points in Cardiff to win the WBA heavyweight title",
+  "Martin Bakole knocks out Deontay Wilder in round three",
+  "Four Customs officers killed in attack in Garin-Alkali, Yobe State",
+  "Tinubu in Miami for the G20 leaders' summit, 14 to 15 December",
+  "Petrol averages about N1,100 per litre",
+  "Today: Man City v Chelsea, 6:30pm WAT. Sunday: Enyimba v Rangers, 4pm; Palace v Man United, 8pm",
+  "Holy Ghost Congress ends today; Shiloh 2026 ends Sunday",
+  "On PlayMode 24 today: Sports Weekend from 2pm, PlayMode Prime 5 to 8pm, the 8pm movie"
+ ]
+}
