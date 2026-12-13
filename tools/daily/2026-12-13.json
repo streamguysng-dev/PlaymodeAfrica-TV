@@ -1,0 +1,471 @@
+{
+ "date": "2026-12-13",
+ "weather": {
+  "Lagos": [
+   [
+    51,
+    51
+   ],
+   [
+    32,
+    32
+   ],
+   [
+    26,
+    27
+   ],
+   [
+    57,
+    51
+   ]
+  ],
+  "Abuja": [
+   [
+    1,
+    0
+   ],
+   [
+    34,
+    34
+   ],
+   [
+    24,
+    23
+   ],
+   [
+    0,
+    0
+   ]
+  ],
+  "Onitsha": [
+   [
+    1,
+    3
+   ],
+   [
+    35,
+    35
+   ],
+   [
+    24,
+    24
+   ],
+   [
+    0,
+    0
+   ]
+  ],
+  "Port Harcourt": [
+   [
+    1,
+    1
+   ],
+   [
+    34,
+    35
+   ],
+   [
+    26,
+    25
+   ],
+   [
+    8,
+    2
+   ]
+  ],
+  "Enugu": [
+   [
+    0,
+    0
+   ],
+   [
+    35,
+    35
+   ],
+   [
+    23,
+    23
+   ],
+   [
+    0,
+    0
+   ]
+  ],
+  "Kano": [
+   [
+    3,
+    2
+   ],
+   [
+    29,
+    29
+   ],
+   [
+    18,
+    16
+   ],
+   [
+    0,
+    0
+   ]
+  ],
+  "Ibadan": [
+   [
+    45,
+    3
+   ],
+   [
+    35,
+    34
+   ],
+   [
+    24,
+    24
+   ],
+   [
+    0,
+    0
+   ]
+  ],
+  "Benin City": [
+   [
+    1,
+    3
+   ],
+   [
+    35,
+    35
+   ],
+   [
+    24,
+    25
+   ],
+   [
+    0,
+    0
+   ]
+  ]
+ },
+ "weather_say": [
+  "Good morning, it's Sunday the thirteenth of December. Here is your PlayMode weather across Nigeria.",
+  "Today, drizzle is possible in Lagos at thirty-two degrees, with morning fog in Ibadan. Onitsha, Enugu, Ibadan and Benin City are hottest at thirty-five, Abuja thirty-four.",
+  "Tomorrow, another chance of drizzle in Lagos, while the rest of the country stays dry and hot. Kano gets the coolest night at sixteen degrees.",
+  "Stay hydrated and keep an umbrella close in Lagos. Switch to your PlayMode."
+ ],
+ "news_clips": [],
+ "sports_clips": [],
+ "headlines": {
+  "big": "PLAYMODE HEADLINES",
+  "tag": "PLAYMODE NEWS",
+  "header": "PLAYMODE HEADLINES",
+  "sub": "The stories Nigeria is talking about today",
+  "date": "Sunday 13 December 2026",
+  "outro": "News every day at 9am, noon and 6pm",
+  "say_intro": "Good morning, it's Sunday the thirteenth of December. Here are your PlayMode headlines.",
+  "say_outro": "Those are your headlines for this morning. Switch to your PlayMode.",
+  "cards": [
+   {
+    "kicker": "Security",
+    "title": "Passport data: 'no cause for alarm'",
+    "when": "Reported Sunday",
+    "body": "A researcher says passport records were exposed in 2025. Government says the weakness was fixed and defences upgraded.",
+    "cta": "",
+    "source": "Source: BBC News",
+    "say": "The Interior Minister says there is no cause for alarm after a report that passport records were exposed in twenty twenty-five. Government says the problem has been fixed."
+   },
+   {
+    "kicker": "Economy",
+    "title": "CBN sees better 2027 for economy",
+    "when": "Thursday, Senate briefing",
+    "body": "Governor Cardoso expects lower inflation and stronger reserves. Inflation eased to 14.06 percent in October.",
+    "cta": "",
+    "source": "Source: Vanguard",
+    "say": "The Central Bank Governor told senators he expects lower inflation and stronger reserves in twenty twenty-seven. Inflation eased to about fourteen percent in October."
+   },
+   {
+    "kicker": "Diplomacy",
+    "title": "Tinubu heads to G20 in Miami",
+    "when": "Mon 14 to Tue 15 Dec",
+    "body": "President Tinubu will join world leaders at the G20 summit in the United States. Nigeria attends as a guest country.",
+    "cta": "",
+    "source": "Source: ThisDay",
+    "say": "President Tinubu will attend the G twenty leaders' summit in Miami on Monday and Tuesday, where Nigeria is a guest country."
+   },
+   {
+    "kicker": "Football",
+    "title": "Six-goal thriller: City 3-3 Chelsea",
+    "when": "Saturday, Premier League",
+    "body": "Manchester City and Chelsea shared six goals. City have now won only one of their last eight matches.",
+    "cta": "",
+    "source": "Source: CBS Sports, Naija News",
+    "say": "Manchester City and Chelsea drew three all in a six-goal thriller. City have won only one of their last eight games."
+   },
+   {
+    "kicker": "World",
+    "title": "Deadly factory blast in Serbia",
+    "when": "Saturday",
+    "body": "At least 11 people were killed and more than 1,700 injured. A nearby village was evacuated.",
+    "cta": "",
+    "source": "Source: Euronews",
+    "say": "In Serbia, a factory explosion killed at least eleven people and injured more than one thousand, seven hundred. A nearby village was evacuated."
+   },
+   {
+    "kicker": "World",
+    "title": "EU backs Ukraine holiday ceasefire",
+    "when": "Saturday",
+    "body": "The European Union supports a proposed ceasefire in the Ukraine war over Christmas and New Year.",
+    "cta": "",
+    "source": "Source: Euronews",
+    "say": "The European Union has backed a proposed ceasefire in the Ukraine war over Christmas and the New Year."
+   }
+  ]
+ },
+ "sports": {
+  "big": "PLAYMODE SPORTS",
+  "tag": "PLAYMODE SPORTS",
+  "header": "PLAYMODE SPORTS",
+  "sub": "Fixtures, results and the big sports stories",
+  "date": "Sunday 13 December 2026",
+  "outro": "Sports Desk daily at 4pm, Sports Weekend from 2pm",
+  "say_intro": "Good morning, it's Sunday the thirteenth of December. Welcome to PlayMode Sports.",
+  "say_outro": "That's your sports for now. Sports Weekend starts at two p.m. Switch to your PlayMode.",
+  "cards": [
+   {
+    "kicker": "EPL",
+    "title": "Palace v Man United tonight",
+    "when": "Today, 8pm WAT",
+    "body": "Palace are winless in five league games. United arrive after a 3-1 home win over Coventry.",
+    "cta": "",
+    "source": "Source: Sport News Africa, Squawka",
+    "say": "Tonight's big one: Crystal Palace host Manchester United at eight p.m. Palace have not won in five league games."
+   },
+   {
+    "kicker": "EPL",
+    "title": "Arsenal host Bournemouth",
+    "when": "Today, 3pm WAT",
+    "body": "Also at 3pm: Brighton v Everton and Sunderland v Forest. Coventry v Aston Villa at 5:30pm.",
+    "cta": "",
+    "source": "Source: Sport News Africa",
+    "say": "Arsenal host Bournemouth at three p.m., and Coventry take on Aston Villa at five thirty."
+   },
+   {
+    "kicker": "NPFL",
+    "title": "Enyimba host Rangers in Aba",
+    "when": "Today, 4pm",
+    "body": "Oriental derby. Rangers top the table with 31 points, two clear of Kano Pillars.",
+    "cta": "",
+    "source": "Source: Daily Sports, NigFooty",
+    "say": "In the N P F L at four, Enyimba host league leaders Rangers in the Oriental derby. Rangers are top with thirty-one points."
+   },
+   {
+    "kicker": "Europe",
+    "title": "Napoli v Milan, Real v Osasuna",
+    "when": "Today, evening WAT",
+    "body": "Napoli v AC Milan at 8:45pm, Real Madrid v Osasuna at 9pm. Lazio v Roma derby at 12:30pm.",
+    "cta": "",
+    "source": "Source: Sky Sports",
+    "say": "In Europe tonight, Napoli face AC Milan at eight forty-five, and Real Madrid host Osasuna at nine p.m."
+   },
+   {
+    "kicker": "Results",
+    "title": "Barca hit six, City and Chelsea draw",
+    "when": "Saturday",
+    "body": "Malaga 0-6 Barcelona. Man City 3-3 Chelsea, Liverpool 0-0 Leeds, Ipswich 0-3 Newcastle, Fulham 0-2 Brentford.",
+    "cta": "",
+    "source": "Source: FC Barcelona, CBS Sports",
+    "say": "Saturday's results: Barcelona thrashed Malaga six nil, City and Chelsea drew three all, and Liverpool were held by Leeds."
+   },
+   {
+    "kicker": "Abroad",
+    "title": "Osimhen set to miss rest of 2026",
+    "when": "Report, 11 Dec",
+    "body": "Galatasaray are reportedly targeting 19 January for his return after knee surgery. Not yet confirmed by the club.",
+    "cta": "",
+    "source": "Source: Pulse Nigeria",
+    "say": "Super Eagles striker Victor Osimhen is reportedly out until mid-January after knee surgery. Galatasaray have not confirmed a date."
+   }
+  ]
+ },
+ "gospel_gist": {
+  "big": "GOSPEL GIST",
+  "tag": "PLAYMODE GOSPEL",
+  "header": "PLAYMODE GOSPEL GIST",
+  "sub": "Church news, events and gist from across Nigeria",
+  "date": "Sunday 13 December 2026",
+  "outro": "PlayMode Gospel, daily on PlayMode 24",
+  "say_intro": "Good morning, it's Sunday the thirteenth of December. Welcome to your PlayMode Gospel Gist.",
+  "say_outro": "That's your Gospel Gist. Have a blessed Sunday, and switch to your PlayMode.",
+  "cards": [
+   {
+    "kicker": "Shiloh 2026",
+    "title": "Shiloh ends today at Canaanland",
+    "when": "Sun 13 Dec",
+    "body": "Final day of Shiloh 2026, themed Far Above, at Faith Tabernacle, Ota. Free to attend and stream.",
+    "cta": "",
+    "source": "Source: Legit.ng, Shiloh 2026 Media Centre",
+    "say": "Shiloh twenty twenty-six, themed Far Above, ends today at Faith Tabernacle in Ota. Attendance and streaming are free."
+   },
+   {
+    "kicker": "Carols",
+    "title": "KICC Christmas Carol today",
+    "when": "Sun 13 Dec, 9am",
+    "body": "Kingsway International Christian Centre holds its Christmas Carol at the Prayer Dome, Lagos.",
+    "cta": "",
+    "source": "Source: WithinNigeria",
+    "say": "Kingsway International Christian Centre holds its Christmas carol service this morning at nine at the Prayer Dome in Lagos."
+   },
+   {
+    "kicker": "Carols",
+    "title": "Daystar Gloria Carol in Lagos",
+    "when": "Sun 13 Dec",
+    "body": "Daystar Christian Centre hosts its Gloria Christmas Carol today, with a Christmas service on 20 December.",
+    "cta": "",
+    "source": "Source: WithinNigeria",
+    "say": "Daystar Christian Centre hosts its Gloria Christmas carol in Lagos today, and a Christmas celebration service next Sunday."
+   },
+   {
+    "kicker": "RCCG",
+    "title": "Holy Ghost Congress wraps up",
+    "when": "7 to 12 Dec",
+    "body": "The RCCG Holy Ghost Congress closed at Redemption City. Let's Go A Fishing outreach runs 22 to 27 December.",
+    "cta": "",
+    "source": "Source: WithinNigeria",
+    "say": "The Redeemed Church's Holy Ghost Congress has wrapped up at Redemption City. Its Let's Go A Fishing outreach runs from the twenty-second of December."
+   },
+   {
+    "kicker": "Retreat",
+    "title": "Deeper Life December Retreat",
+    "when": "24 to 28 Dec",
+    "body": "Deeper Life's Global December Retreat holds at its conference centre on the Lagos-Ibadan Expressway.",
+    "cta": "",
+    "source": "Source: WithinNigeria",
+    "say": "Deeper Life's Global December Retreat runs from Christmas Eve to the twenty-eighth, at its centre on the Lagos Ibadan Expressway."
+   }
+  ]
+ },
+ "vibe_gist": {
+  "big": "THE VIBE HQ GIST",
+  "tag": "THE VIBE HQ",
+  "header": "THE VIBE HQ GIST",
+  "sub": "What Nigeria is talking about on X, Google and TikTok",
+  "date": "Sunday 13 December 2026",
+  "outro": "The Vibe HQ, every day on PlayMode 24",
+  "say_intro": "Hey, it's Sunday the thirteenth of December. Welcome to The Vibe H Q Gist, here's what Nigeria is talking about.",
+  "say_outro": "That's the gist for today. Stay with the vibe. Switch to your PlayMode.",
+  "cards": [
+   {
+    "kicker": "Box office",
+    "title": "Funke's The Four breaks UK record",
+    "when": "Opening week abroad",
+    "body": "The Four earned 88,658 pounds in the UK and Ireland, a Nollywood opening-week record, says FilmOne.",
+    "cta": "",
+    "source": "Source: P.M. News",
+    "say": "Funke Akindele's The Four has set a record for the biggest opening week ever for a Nollywood film in the United Kingdom and Ireland."
+   },
+   {
+    "kicker": "Music",
+    "title": "Wizkid opens Detty December Fest",
+    "when": "Fri 18 Dec, Lagos",
+    "body": "The 13-day fest runs 18 to 30 December, with Ms Lauryn Hill, Summer Walker and Young Thug also billed.",
+    "cta": "",
+    "source": "Source: BellaNaija",
+    "say": "Wizkid opens Detty December Fest in Lagos on Friday the eighteenth. Lauryn Hill, Summer Walker and Young Thug are also on the bill."
+   },
+   {
+    "kicker": "Boxing",
+    "title": "AJ champion again, Nigeria celebrates",
+    "when": "This weekend",
+    "body": "President Tinubu congratulated Anthony Joshua on beating Tyson Fury for the vacant WBA heavyweight title.",
+    "cta": "",
+    "source": "Source: Naija News",
+    "say": "Nigeria is still celebrating Anthony Joshua. President Tinubu congratulated him on beating Tyson Fury for the W B A heavyweight title."
+   },
+   {
+    "kicker": "Cinema",
+    "title": "Toyin Abraham's Bestie is next",
+    "when": "In cinemas 16 Dec",
+    "body": "After Baba Segi's Wives and The Four, Bestie joins the December box office race on Wednesday.",
+    "cta": "",
+    "source": "Source: NTA",
+    "say": "The December box office race heats up. Toyin Abraham's Bestie hits cinemas on Wednesday, the sixteenth."
+   },
+   {
+    "kicker": "Football",
+    "title": "City v Chelsea had everyone talking",
+    "when": "Saturday night",
+    "body": "A six-goal 3-3 draw between Manchester City and Chelsea lit up timelines across Nigeria.",
+    "cta": "",
+    "source": "Source: CBS Sports",
+    "say": "Manchester City and Chelsea served up a three all thriller, and football fans could not stop talking."
+   }
+  ]
+ },
+ "news_jollof": {
+  "big": "NEWS JOLLOF",
+  "tag": "AT 12",
+  "header": "NEWS JOLLOF AT 12",
+  "sub": "The gist wey matter, for Pidgin",
+  "date": "Sunday 13 December 2026",
+  "outro": "News Jollof, every day for 12 noon on PlayMode 24",
+  "say_intro": "Good afternoon o! Na News Jollof at twelve, the gist wey matter today. Make we enter am!",
+  "say_outro": "Na so we see am today. Enjoy your Sunday. Switch to your PlayMode.",
+  "cards": [
+   {
+    "kicker": "Fuel",
+    "title": "Dangote petrol price don drop",
+    "when": "Since end of November",
+    "body": "Dangote cut petrol depot price to N1,039 per litre from N1,060.",
+    "cta": "",
+    "source": "Source: Legit.ng",
+    "say": "Dangote don reduce petrol depot price to one thousand and thirty-nine naira per litre, from one thousand and sixty."
+   },
+   {
+    "kicker": "Economy",
+    "title": "CBN say 2027 go better",
+    "when": "Thursday",
+    "body": "CBN Governor talk say inflation go reduce more. E don come down to 14.06 percent for October.",
+    "cta": "",
+    "source": "Source: Vanguard",
+    "say": "C B N Governor talk say inflation go reduce for twenty twenty-seven. E don already come down to about fourteen percent for October."
+   },
+   {
+    "kicker": "Passport",
+    "title": "Passport data: no shaking, govt talk",
+    "when": "Sunday report",
+    "body": "Report say passport records leak for 2025. Government say dem don fix am and security don strong.",
+    "cta": "",
+    "source": "Source: BBC News",
+    "say": "Report say some passport records leak for twenty twenty-five. Government talk say make nobody panic, dem don fix the problem."
+   },
+   {
+    "kicker": "Ball",
+    "title": "Palace and Man U go clash tonight",
+    "when": "Today, 8pm",
+    "body": "Crystal Palace go host Manchester United. Enyimba and Rangers go play Oriental derby for 4pm.",
+    "cta": "",
+    "source": "Source: Sport News Africa",
+    "say": "Ball lovers, Manchester United go face Crystal Palace tonight for eight o'clock. Enyimba and Rangers go clash for four."
+   },
+   {
+    "kicker": "Weather",
+    "title": "Sun dey hot, Lagos fit drizzle",
+    "when": "Today",
+    "body": "Lagos fit get small drizzle, thirty-two degrees. Onitsha, Enugu and Benin go reach thirty-five.",
+    "cta": "",
+    "source": "Source: Open-Meteo",
+    "say": "Weather today: Lagos fit drizzle small, thirty-two degrees. Onitsha, Enugu and Benin go hot reach thirty-five degrees."
+   }
+  ]
+ },
+ "live_events": [],
+ "ticker": [
+  "Passport data exposure: government says there is no cause for alarm",
+  "CBN sees lower inflation and stronger reserves in 2027; inflation at 14.06% in October",
+  "Man City 3-3 Chelsea; Malaga 0-6 Barcelona; Liverpool 0-0 Leeds",
+  "Today: Crystal Palace v Man United, 8pm WAT; Enyimba v Rangers, 4pm; Real Madrid v Osasuna, 9pm",
+  "Shiloh 2026 ends today at Canaanland, Ota",
+  "Funke Akindele's The Four sets UK opening-week record for Nollywood",
+  "Tinubu at the G20 summit in Miami, 14 to 15 December",
+  "On PlayMode 24 today: Sports Weekend from 2pm, PlayMode Prime 5 to 8pm, the 8pm movie"
+ ]
+}
