@@ -1,0 +1,480 @@
+{
+ "date": "2026-12-14",
+ "weather": {
+  "Lagos": [
+   [
+    80,
+    45
+   ],
+   [
+    30,
+    32
+   ],
+   [
+    27,
+    26
+   ],
+   [
+    90,
+    45
+   ]
+  ],
+  "Abuja": [
+   [
+    3,
+    0
+   ],
+   [
+    34,
+    34
+   ],
+   [
+    23,
+    24
+   ],
+   [
+    0,
+    0
+   ]
+  ],
+  "Onitsha": [
+   [
+    3,
+    45
+   ],
+   [
+    35,
+    36
+   ],
+   [
+    24,
+    23
+   ],
+   [
+    0,
+    0
+   ]
+  ],
+  "Port Harcourt": [
+   [
+    1,
+    1
+   ],
+   [
+    35,
+    35
+   ],
+   [
+    26,
+    24
+   ],
+   [
+    27,
+    0
+   ]
+  ],
+  "Enugu": [
+   [
+    0,
+    0
+   ],
+   [
+    35,
+    35
+   ],
+   [
+    23,
+    22
+   ],
+   [
+    0,
+    0
+   ]
+  ],
+  "Kano": [
+   [
+    3,
+    0
+   ],
+   [
+    29,
+    28
+   ],
+   [
+    16,
+    16
+   ],
+   [
+    0,
+    0
+   ]
+  ],
+  "Ibadan": [
+   [
+    3,
+    45
+   ],
+   [
+    34,
+    34
+   ],
+   [
+    25,
+    23
+   ],
+   [
+    0,
+    0
+   ]
+  ],
+  "Benin City": [
+   [
+    51,
+    45
+   ],
+   [
+    35,
+    34
+   ],
+   [
+    25,
+    24
+   ],
+   [
+    10,
+    0
+   ]
+  ]
+ },
+ "weather_say": [
+  "Good morning, it's Monday the fourteenth of December. Here is your PlayMode weather across Nigeria.",
+  "Today, showers are likely in Lagos at thirty degrees. Onitsha, Port Harcourt, Enugu and Benin City are hottest at thirty-five, with Abuja dry at thirty-four.",
+  "Tomorrow, Lagos warms to thirty-two with a lower chance of rain. Onitsha peaks at thirty-six, and Kano stays coolest at night, at sixteen degrees.",
+  "Carry an umbrella in Lagos and drink plenty of water. Switch to your PlayMode."
+ ],
+ "news_clips": [],
+ "sports_clips": [],
+ "headlines": {
+  "big": "PLAYMODE HEADLINES",
+  "tag": "PLAYMODE NEWS",
+  "header": "PLAYMODE HEADLINES",
+  "sub": "The stories Nigeria is talking about today",
+  "date": "Monday 14 December 2026",
+  "outro": "News every day at 9am, noon and 6pm",
+  "say_intro": "Good morning, it's Monday the fourteenth of December. Here are your PlayMode headlines.",
+  "say_outro": "That's your PlayMode headlines for this Monday. Switch to your PlayMode.",
+  "cards": [
+   {
+    "kicker": "G20 Summit",
+    "title": "Tinubu at G20 leaders' summit in Miami",
+    "when": "14 to 15 December",
+    "body": "The 21st G20 Leaders' Summit opens today at Trump National Doral, Miami. President Tinubu will also hold bilateral meetings.",
+    "cta": "",
+    "source": "Source: Voice of Nigeria",
+    "say": "The G20 leaders' summit opens today in Miami, and President Tinubu is attending. He is also expected to hold meetings with other world leaders."
+   },
+   {
+    "kicker": "Education",
+    "title": "WAEC: CBT stays optional for 2027 WASSCE",
+    "when": "",
+    "body": "WAEC says computer-based testing remains optional for the 2027 school WASSCE. About 375 schools used it in 2026, up from 36.",
+    "cta": "",
+    "source": "Source: Tribune Online",
+    "say": "WAEC says computer-based testing will stay optional for next year's school WASSCE. About three hundred and seventy-five schools used it this year."
+   },
+   {
+    "kicker": "Pensions",
+    "title": "Ex-NITEL and MTEL retirees get N25bn",
+    "when": "",
+    "body": "PTAD says it has paid 25.05 billion naira in pension arrears to 9,675 former NITEL and MTEL workers.",
+    "cta": "",
+    "source": "Source: Nairametrics, ThisDay",
+    "say": "Good news for former NITEL and MTEL workers. The pension office says twenty-five billion naira in arrears has been paid to more than nine thousand retirees."
+   },
+   {
+    "kicker": "Fuel",
+    "title": "Petrol prices keep easing",
+    "when": "",
+    "body": "MRS cut its pump price to N1,145 a litre, while Lagos depot prices from Dangote and others sit near N1,090.",
+    "cta": "",
+    "source": "Source: Legit.ng",
+    "say": "Petrol prices are easing. MRS stations cut the pump price to one thousand, one hundred and forty-five naira a litre."
+   },
+   {
+    "kicker": "Football",
+    "title": "Sundowns reach Intercontinental final",
+    "when": "Wed 16 Dec, 5pm WAT",
+    "body": "Mamelodi Sundowns beat Palmeiras on penalties and will face PSG in Qatar on Wednesday.",
+    "cta": "",
+    "source": "Source: Soccer24, PSG",
+    "say": "Africa's flag is flying in Qatar. Mamelodi Sundowns beat Palmeiras on penalties and face Paris Saint-Germain in the final on Wednesday."
+   },
+   {
+    "kicker": "Premier League",
+    "title": "Arsenal win 4-1, go six points clear",
+    "when": "",
+    "body": "Arsenal beat Bournemouth 4-1 at the Emirates, with Odegaard scoring twice, to move six points clear at the top.",
+    "cta": "",
+    "source": "Source: Naija News",
+    "say": "Arsenal beat Bournemouth four goals to one, with Martin Odegaard scoring twice. They are now six points clear at the top."
+   }
+  ]
+ },
+ "sports": {
+  "big": "PLAYMODE SPORTS",
+  "tag": "PLAYMODE SPORTS",
+  "header": "PLAYMODE SPORTS",
+  "sub": "Fixtures, results and the big sports stories",
+  "date": "Monday 14 December 2026",
+  "outro": "Sports Desk daily at 4pm, Sports Weekend from 2pm",
+  "say_intro": "Good morning, it's Monday the fourteenth of December. Here is your PlayMode Sports.",
+  "say_outro": "That's PlayMode Sports. Catch Sports Desk at four p.m. Switch to your PlayMode.",
+  "cards": [
+   {
+    "kicker": "Tonight",
+    "title": "Hull City v Tottenham",
+    "when": "Today, 9pm WAT",
+    "body": "Monday night Premier League at the MKM Stadium. Super Eagles defender Semi Ajayi is part of the Hull side.",
+    "cta": "",
+    "source": "Source: Sport News Africa, Pulse Nigeria",
+    "say": "Tonight, Hull City host Tottenham at nine p.m. Super Eagles defender Semi Ajayi is in the Hull squad."
+   },
+   {
+    "kicker": "EPL Result",
+    "title": "Arsenal 4-1 Bournemouth",
+    "when": "Sunday",
+    "body": "Odegaard scored twice and Havertz netted a penalty as Arsenal moved six points clear of Manchester City.",
+    "cta": "",
+    "source": "Source: Naija News",
+    "say": "Arsenal beat Bournemouth four one. Odegaard scored twice, and the Gunners are six points clear of Manchester City."
+   },
+   {
+    "kicker": "EPL Result",
+    "title": "Palace 2-1 Man United",
+    "when": "Sunday",
+    "body": "Jean-Philippe Mateta scored twice for Crystal Palace. Bryan Mbeumo pulled one back for United late on.",
+    "cta": "",
+    "source": "Source: ESPN",
+    "say": "Crystal Palace beat Manchester United two one. Jean-Philippe Mateta scored both goals, and Bryan Mbeumo replied late."
+   },
+   {
+    "kicker": "NPFL",
+    "title": "Rangers win in Aba, top the table",
+    "when": "Sunday",
+    "body": "Rangers beat Enyimba 2-0 in the Oriental derby through Iwundu and Obaje. They lead with 39 points from 17 games.",
+    "cta": "",
+    "source": "Source: Naija News",
+    "say": "Rangers won the Oriental derby, beating Enyimba two nil in Aba. They top the league with thirty-nine points."
+   },
+   {
+    "kicker": "Europe",
+    "title": "Real Madrid 5-0, Napoli 1-1 Milan",
+    "when": "Sunday",
+    "body": "Mbappe and Vinicius were among five scorers as Real Madrid crushed Osasuna. Napoli and Milan drew 1-1.",
+    "cta": "",
+    "source": "Source: ESPN",
+    "say": "Real Madrid thrashed Osasuna five nil, with Mbappe and Vinicius on target. In Italy, Napoli and Milan drew one all."
+   },
+   {
+    "kicker": "Africa",
+    "title": "Sundowns face PSG in the final",
+    "when": "Wed 16 Dec, 5pm WAT",
+    "body": "Mamelodi Sundowns beat Palmeiras 5-4 on penalties. They meet PSG at Ahmad Bin Ali Stadium in Qatar.",
+    "cta": "",
+    "source": "Source: Soccer24, PSG",
+    "say": "Mamelodi Sundowns are in the Intercontinental Cup final. They face Paris Saint-Germain on Wednesday, with kick-off at five p.m."
+   }
+  ]
+ },
+ "gospel_gist": {
+  "big": "GOSPEL GIST",
+  "tag": "PLAYMODE GOSPEL",
+  "header": "PLAYMODE GOSPEL GIST",
+  "sub": "Church news, events and gist from across Nigeria",
+  "date": "Monday 14 December 2026",
+  "outro": "PlayMode Gospel, daily on PlayMode 24",
+  "say_intro": "Good morning, it's Monday the fourteenth of December. Here is your PlayMode Gospel Gist.",
+  "say_outro": "That's your Gospel Gist. Stay blessed this week. Switch to your PlayMode.",
+  "cards": [
+   {
+    "kicker": "Church News",
+    "title": "Adeboye: dress decently at weddings",
+    "when": "",
+    "body": "RCCG's General Overseer warned that weddings may not hold in its churches if couples or guests dress revealingly.",
+    "cta": "",
+    "source": "Source: Naija News",
+    "say": "Pastor Adeboye has warned that weddings may not hold in Redeemed churches if couples or guests dress in a revealing way."
+   },
+   {
+    "kicker": "This Sunday",
+    "title": "Daystar Christmas Celebration",
+    "when": "Sun 20 Dec",
+    "body": "Daystar Christian Centre holds its Christmas service at Oregun, Lekki, Ikorodu, Alimosho and Badagry.",
+    "cta": "",
+    "source": "Source: WithinNigeria",
+    "say": "This Sunday, Daystar holds its Christmas celebration service across its Lagos centres, including Oregun and Lekki."
+   },
+   {
+    "kicker": "Outreach",
+    "title": "RCCG Let's Go A Fishing",
+    "when": "18 to 27 Dec",
+    "body": "The Redeemed Church's continental outreach runs from 18 to 20 December, followed by the main programme to the 27th.",
+    "cta": "",
+    "source": "Source: WithinNigeria",
+    "say": "The Redeemed Church's Let's Go A Fishing outreach starts on Friday and runs until the twenty-seventh of December."
+   },
+   {
+    "kicker": "Awards",
+    "title": "Christ Embassy LIMA Awards",
+    "when": "Sun 20 Dec",
+    "body": "Christ Embassy holds its LIMA Awards on 20 December, ahead of its Christmas Eve praise service.",
+    "cta": "",
+    "source": "Source: WithinNigeria",
+    "say": "Christ Embassy holds its LIMA Awards on Sunday the twentieth, ahead of its Christmas Eve praise service."
+   },
+   {
+    "kicker": "Retreat",
+    "title": "Deeper Life December Retreat",
+    "when": "24 to 28 Dec",
+    "body": "The global retreat holds at the Deeper Life conference centre on the Lagos-Ibadan Expressway for Lagos worshippers.",
+    "cta": "",
+    "source": "Source: WithinNigeria",
+    "say": "Deeper Life's global December retreat runs from the twenty-fourth to the twenty-eighth, on the Lagos Ibadan Expressway."
+   },
+   {
+    "kicker": "Youth",
+    "title": "Young Ministers Retreat",
+    "when": "26 to 30 Dec",
+    "body": "Pastor Daniel Olawande convenes the Young Ministers Retreat at the Old Auditorium, Redemption City.",
+    "cta": "",
+    "source": "Source: City People",
+    "say": "Young ministers, mark your calendar. The Young Ministers Retreat holds at Redemption City from the twenty-sixth to the thirtieth."
+   }
+  ]
+ },
+ "vibe_gist": {
+  "big": "THE VIBE HQ GIST",
+  "tag": "THE VIBE HQ",
+  "header": "THE VIBE HQ GIST",
+  "sub": "What Nigeria is talking about on X, Google and TikTok",
+  "date": "Monday 14 December 2026",
+  "outro": "The Vibe HQ, every day on PlayMode 24",
+  "say_intro": "Hey hey, it's Monday the fourteenth of December. Welcome to The Vibe HQ Gist.",
+  "say_outro": "That's the gist for today. Stay on the vibe. Switch to your PlayMode.",
+  "cards": [
+   {
+    "kicker": "Trending",
+    "title": "Davido's ORIADE residency starts Thursday",
+    "when": "17 to 19 Dec",
+    "body": "Three nights at the National Theatre, Lagos. Students can apply for balcony seats at N50,000.",
+    "cta": "",
+    "source": "Source: TheRadar, DMW",
+    "say": "Davido's ORIADE residency kicks off on Thursday, three nights at the National Theatre in Lagos."
+   },
+   {
+    "kicker": "Concert",
+    "title": "YBNL reunion lands Friday",
+    "when": "Fri 18 Dec",
+    "body": "Olamide brings back Adekunle Gold, Fireboy DML, Lil Kesh, Young Jonn and Pheelz at Future Fest.",
+    "cta": "",
+    "source": "Source: Asaba Metro, Guardian Nigeria",
+    "say": "On Friday, Olamide reunites the YBNL family, with Adekunle Gold, Fireboy and Lil Kesh on one stage."
+   },
+   {
+    "kicker": "Nollywood",
+    "title": "Baba Segi's Wives rules the box office",
+    "when": "",
+    "body": "The adaptation posted the biggest Nollywood opening of 2026, with 185.4 million naira including previews.",
+    "cta": "",
+    "source": "Source: Nollywood Distilled",
+    "say": "Baba Segi's Wives is the film everyone is talking about, with the biggest Nollywood opening of the year."
+   },
+   {
+    "kicker": "Google 2026",
+    "title": "Lagos Life Game tops Nigeria's searches",
+    "when": "",
+    "body": "Google's Year in Search crowned Lagos Life Game. Davido's B4 B4 led the song lyrics list.",
+    "cta": "",
+    "source": "Source: Guardian Nigeria",
+    "say": "Google's Year in Search is out. Lagos Life Game was Nigeria's top search, and Davido's B4 B4 led the lyrics list."
+   },
+   {
+    "kicker": "Football Talk",
+    "title": "Arsenal fans are loud again",
+    "when": "",
+    "body": "A 4-1 win over Bournemouth put Arsenal six points clear, and the timeline is buzzing.",
+    "cta": "",
+    "source": "Source: Naija News",
+    "say": "Arsenal fans are loud again after a four one win put them six points clear at the top."
+   }
+  ]
+ },
+ "news_jollof": {
+  "big": "NEWS JOLLOF",
+  "tag": "AT 12",
+  "header": "NEWS JOLLOF AT 12",
+  "sub": "The gist wey matter, for Pidgin",
+  "date": "Monday 14 December 2026",
+  "outro": "News Jollof, every day for 12 noon on PlayMode 24",
+  "say_intro": "Good afternoon o! Na News Jollof at twelve, the gist wey matter today. Make we enter am!",
+  "say_outro": "Na so News Jollof take land today. Make una enjoy the day. Switch to your PlayMode.",
+  "cards": [
+   {
+    "kicker": "Fuel",
+    "title": "Petrol price dey come down small",
+    "when": "",
+    "body": "MRS don reduce pump price to N1,145 per litre. Depot price for Lagos dey around N1,090.",
+    "cta": "",
+    "source": "Source: Legit.ng",
+    "say": "Petrol price dey come down small small. MRS don reduce am to one thousand, one hundred and forty-five naira per litre."
+   },
+   {
+    "kicker": "Pension",
+    "title": "NITEL pensioners don collect N25bn",
+    "when": "",
+    "body": "PTAD talk say dem don pay N25.05bn arrears to 9,675 former NITEL and MTEL workers.",
+    "cta": "",
+    "source": "Source: Nairametrics",
+    "say": "Good news for old NITEL workers. Government pension office don pay twenty-five billion naira wey dem dey owe."
+   },
+   {
+    "kicker": "School",
+    "title": "WAEC: computer exam no be by force",
+    "when": "",
+    "body": "For 2027 WASSCE, students fit still choose between computer test and paper. Na WAEC talk am.",
+    "cta": "",
+    "source": "Source: Tribune Online",
+    "say": "WAEC talk say for next year WASSCE, computer exam no be by force. Students fit still write for paper."
+   },
+   {
+    "kicker": "Football",
+    "title": "Arsenal don run comot for top",
+    "when": "",
+    "body": "Arsenal beat Bournemouth 4-1 and now dey six points clear. Hull and Spurs go play 9pm tonight.",
+    "cta": "",
+    "source": "Source: Naija News",
+    "say": "Arsenal beat Bournemouth four one, dem don dey six points clear. Tonight, Hull go face Spurs for nine p.m."
+   },
+   {
+    "kicker": "Weather",
+    "title": "Lagos fit rain today",
+    "when": "Today",
+    "body": "Rain fit fall for Lagos today. Onitsha, Enugu and Port Harcourt go hot reach 35 degrees.",
+    "cta": "",
+    "source": "Source: Open-Meteo",
+    "say": "Rain fit fall for Lagos today, so carry umbrella. Onitsha, Enugu and Port Harcourt go hot reach thirty-five degrees."
+   }
+  ]
+ },
+ "live_events": [],
+ "ticker": [
+  "Tinubu attends the G20 leaders' summit in Miami, 14 to 15 December",
+  "WAEC: computer-based testing stays optional for the 2027 school WASSCE",
+  "PTAD pays N25.05bn pension arrears to ex-NITEL and MTEL retirees",
+  "Arsenal 4-1 Bournemouth; Palace 2-1 Man United; Rangers win 2-0 in Aba",
+  "Tonight: Hull City v Tottenham, 9pm WAT",
+  "Sundowns face PSG in the Intercontinental Cup final on Wednesday, 5pm WAT",
+  "Davido's ORIADE residency opens Thursday at the National Theatre, Lagos",
+  "On PlayMode 24 today: Sports Desk at 4pm, PlayMode Prime 5 to 8pm, the 8pm movie"
+ ]
+}
