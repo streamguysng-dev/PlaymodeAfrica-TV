@@ -174,7 +174,7 @@
     "say": "President Tinubu says Nigeria is at the G20 summit in Miami as a partner, not in search of aid. He wants security cooperation and mining investment."
    },
    {
-    "kicker": "Weather Alert",
+    "kicker": "Weather",
     "title": "NiMet warns of thick dust haze",
     "when": "Until Wednesday",
     "body": "Visibility in the north may fall to 1,000 metres or less today. NiMet advises nose masks and careful driving.",
@@ -267,7 +267,7 @@
     "say": "Tomorrow, Mamelodi Sundowns carry Africa's hopes against Paris Saint-Germain in the Intercontinental Cup final in Qatar. Kick-off is at five p.m."
    },
    {
-    "kicker": "Naija Abroad",
+    "kicker": "Abroad",
     "title": "Orban hits two, Sadiq scores at Atletico",
     "when": "Weekend round-up",
     "body": "Gift Orban got a brace in Amed's 4-0 win, and Umar Sadiq scored as Valencia drew 2-2 at Atletico Madrid.",
@@ -297,7 +297,7 @@
   "say_outro": "That's your Gospel Gist. Stay blessed this season. Switch to your PlayMode.",
   "cards": [
    {
-    "kicker": "This Thursday",
+    "kicker": "Thursday",
     "title": "Ogun State Christmas Carol",
     "when": "Thu 17 Dec, 5pm",
     "body": "Pastor Adeboye is expected at Arcade Ground, Oke-Mosan, Abeokuta, with BJ Sax, Laolu Gbenjo and Alaseyori.",
@@ -381,7 +381,7 @@
     "say": "Two days to go. Davido's ORIADE residency opens on Thursday, with three nights in a row at the National Theatre in Lagos."
    },
    {
-    "kicker": "Detty December",
+    "kicker": "Festival",
     "title": "Wizkid opens Detty December Fest",
     "when": "Fri 18 Dec",
     "body": "Big Wiz headlines the opening night in Lagos. The 13-day festival runs until 30 December.",
