@@ -1,0 +1,489 @@
+{
+ "date": "2026-12-15",
+ "weather": {
+  "Lagos": [
+   [
+    51,
+    51
+   ],
+   [
+    31,
+    33
+   ],
+   [
+    26,
+    26
+   ],
+   [
+    31,
+    73
+   ]
+  ],
+  "Abuja": [
+   [
+    1,
+    0
+   ],
+   [
+    34,
+    33
+   ],
+   [
+    24,
+    22
+   ],
+   [
+    0,
+    0
+   ]
+  ],
+  "Onitsha": [
+   [
+    0,
+    45
+   ],
+   [
+    36,
+    34
+   ],
+   [
+    22,
+    24
+   ],
+   [
+    0,
+    4
+   ]
+  ],
+  "Port Harcourt": [
+   [
+    1,
+    51
+   ],
+   [
+    36,
+    34
+   ],
+   [
+    24,
+    25
+   ],
+   [
+    12,
+    14
+   ]
+  ],
+  "Enugu": [
+   [
+    0,
+    3
+   ],
+   [
+    35,
+    34
+   ],
+   [
+    22,
+    22
+   ],
+   [
+    0,
+    0
+   ]
+  ],
+  "Kano": [
+   [
+    0,
+    3
+   ],
+   [
+    28,
+    28
+   ],
+   [
+    16,
+    16
+   ],
+   [
+    0,
+    0
+   ]
+  ],
+  "Ibadan": [
+   [
+    0,
+    3
+   ],
+   [
+    34,
+    34
+   ],
+   [
+    23,
+    25
+   ],
+   [
+    0,
+    0
+   ]
+  ],
+  "Benin City": [
+   [
+    45,
+    51
+   ],
+   [
+    35,
+    34
+   ],
+   [
+    23,
+    25
+   ],
+   [
+    0,
+    6
+   ]
+  ]
+ },
+ "weather_say": [
+  "Good morning, it's Tuesday the fifteenth of December. Here is your PlayMode weather across Nigeria.",
+  "Today, Onitsha and Port Harcourt are hottest at thirty-six degrees. Abuja is dry at thirty-four, while Lagos reaches thirty-one with a chance of light drizzle.",
+  "Tomorrow, Lagos is the wettest, with rain likely and a high of thirty-three. Abuja stays dry at thirty-three, and Kano is coolest at night, at sixteen degrees.",
+  "Expect dust haze, so drive carefully and protect your nose and eyes. Switch to your PlayMode."
+ ],
+ "news_clips": [],
+ "sports_clips": [],
+ "headlines": {
+  "big": "PLAYMODE HEADLINES",
+  "tag": "PLAYMODE NEWS",
+  "header": "PLAYMODE HEADLINES",
+  "sub": "The stories Nigeria is talking about today",
+  "date": "Tuesday 15 December 2026",
+  "outro": "News every day at 9am, noon and 6pm",
+  "say_intro": "Good morning, it's Tuesday the fifteenth of December. Here are your PlayMode headlines.",
+  "say_outro": "That's your PlayMode headlines for this Tuesday. Switch to your PlayMode.",
+  "cards": [
+   {
+    "kicker": "G20 Summit",
+    "title": "Tinubu: we seek partners, not aid",
+    "when": "Miami, ends today",
+    "body": "At the G20 summit, President Tinubu says Nigeria wants deeper security ties with the US and investment in solid minerals.",
+    "cta": "",
+    "source": "Source: Channels Television",
+    "say": "President Tinubu says Nigeria is at the G20 summit in Miami as a partner, not in search of aid. He wants security cooperation and mining investment."
+   },
+   {
+    "kicker": "Weather Alert",
+    "title": "NiMet warns of thick dust haze",
+    "when": "Until Wednesday",
+    "body": "Visibility in the north may fall to 1,000 metres or less today. NiMet advises nose masks and careful driving.",
+    "cta": "",
+    "source": "Source: Tribune Online, 21st Century Chronicle",
+    "say": "The weather agency, NiMet, warns of thick dust haze in the north today. Wear a nose mask, and drive carefully, because visibility is poor."
+   },
+   {
+    "kicker": "Transport",
+    "title": "Train fares cut by half for Christmas",
+    "when": "17 Dec to 18 Jan",
+    "body": "The Nigerian Railway Corporation says half-price tickets cover Lagos-Ibadan, Abuja-Kaduna, Warri-Itakpe and more.",
+    "cta": "",
+    "source": "Source: Voice of Nigeria",
+    "say": "Travelling for Christmas? Train fares will be cut by half from Thursday until the eighteenth of January, on routes including Lagos to Ibadan and Abuja to Kaduna."
+   },
+   {
+    "kicker": "Fuel",
+    "title": "Petrol drops to N1,130 at some stations",
+    "when": "",
+    "body": "The cheapest MRS and independent stations now sell at N1,130 a litre, with NNPC outlets from about N1,140.",
+    "cta": "",
+    "source": "Source: Legit.ng",
+    "say": "Petrol is getting cheaper. Some stations now sell at one thousand, one hundred and thirty naira a litre, as marketers compete on price."
+   },
+   {
+    "kicker": "Education",
+    "title": "NUC sanctions three universities",
+    "when": "",
+    "body": "They cannot add new programmes for two years over honorary doctorates. One of them, University of Offa, denies breaking the rules.",
+    "cta": "",
+    "source": "Source: The Guardian Nigeria",
+    "say": "The universities commission has barred three universities from adding new programmes for two years, over honorary degrees. One of them, the University of Offa, denies breaking the rules."
+   },
+   {
+    "kicker": "Nollywood",
+    "title": "The Four opens with record N279m",
+    "when": "",
+    "body": "Funke Akindele's new film has the biggest Nollywood opening weekend ever, according to distributor FilmOne.",
+    "cta": "",
+    "source": "Source: P.M. News, BusinessDay",
+    "say": "Funke Akindele has done it again. Her new film, The Four, made two hundred and seventy-nine million naira in its opening weekend, a Nollywood record."
+   }
+  ]
+ },
+ "sports": {
+  "big": "PLAYMODE SPORTS",
+  "tag": "PLAYMODE SPORTS",
+  "header": "PLAYMODE SPORTS",
+  "sub": "Fixtures, results and the big sports stories",
+  "date": "Tuesday 15 December 2026",
+  "outro": "Sports Desk daily at 4pm, Sports Weekend from 2pm",
+  "say_intro": "Good morning, it's Tuesday the fifteenth of December. Here is your PlayMode Sports.",
+  "say_outro": "That's PlayMode Sports. Catch Sports Desk at four p.m. Switch to your PlayMode.",
+  "cards": [
+   {
+    "kicker": "Tonight",
+    "title": "Man City v Bradford City",
+    "when": "Today, 9pm WAT",
+    "body": "Carabao Cup quarter-final at the Etihad. Bradford have won nine games since Michael Duff took over in October.",
+    "cta": "",
+    "source": "Source: Manchester City",
+    "say": "Tonight, Manchester City host Bradford City in the Carabao Cup quarter-final. Kick-off at the Etihad is nine p.m."
+   },
+   {
+    "kicker": "Tonight",
+    "title": "Real Zaragoza v Barcelona",
+    "when": "Today, 9pm WAT",
+    "body": "Barcelona visit the Ibercaja Estadio for a Copa del Rey round of 32 tie.",
+    "cta": "",
+    "source": "Source: The Football Faithful, ScoreMondo",
+    "say": "Also at nine p.m., Barcelona travel to Real Zaragoza in the round of thirty-two of the Copa del Rey."
+   },
+   {
+    "kicker": "EPL Result",
+    "title": "Hull City 2-0 Tottenham",
+    "when": "Last night",
+    "body": "A Kinsky own goal and an Oli McBurnie penalty sent Hull up to sixth. Spurs dropped to 12th.",
+    "cta": "",
+    "source": "Source: Sky Sports",
+    "say": "Hull City stunned Tottenham two nil last night. An own goal and an Oli McBurnie penalty lifted Hull to sixth in the Premier League."
+   },
+   {
+    "kicker": "Africa",
+    "title": "Sundowns v PSG for the world crown",
+    "when": "Wed 16 Dec, 5pm WAT",
+    "body": "Mamelodi Sundowns meet Paris Saint-Germain in the Intercontinental Cup final at Ahmad Bin Ali Stadium, Qatar.",
+    "cta": "",
+    "source": "Source: beIN Sports, PSG",
+    "say": "Tomorrow, Mamelodi Sundowns carry Africa's hopes against Paris Saint-Germain in the Intercontinental Cup final in Qatar. Kick-off is at five p.m."
+   },
+   {
+    "kicker": "Naija Abroad",
+    "title": "Orban hits two, Sadiq scores at Atletico",
+    "when": "Weekend round-up",
+    "body": "Gift Orban got a brace in Amed's 4-0 win, and Umar Sadiq scored as Valencia drew 2-2 at Atletico Madrid.",
+    "cta": "",
+    "source": "Source: Afrik-Foot",
+    "say": "Nigerians abroad were busy. Gift Orban scored twice for Amed in Turkey, and Umar Sadiq was on target as Valencia drew two all at Atletico Madrid."
+   },
+   {
+    "kicker": "Midweek Cup",
+    "title": "Liverpool host Bournemouth",
+    "when": "Wed 16 Dec, 9pm WAT",
+    "body": "Crystal Palace face Sunderland at 8:30pm the same night. Fleetwood host Everton on Thursday at 9pm.",
+    "cta": "",
+    "source": "Source: Sports Illustrated",
+    "say": "More Carabao Cup action tomorrow. Crystal Palace play Sunderland at half past eight, and Liverpool host Bournemouth at nine p.m."
+   }
+  ]
+ },
+ "gospel_gist": {
+  "big": "GOSPEL GIST",
+  "tag": "PLAYMODE GOSPEL",
+  "header": "PLAYMODE GOSPEL GIST",
+  "sub": "Church news, events and gist from across Nigeria",
+  "date": "Tuesday 15 December 2026",
+  "outro": "PlayMode Gospel, daily on PlayMode 24",
+  "say_intro": "Good morning, it's Tuesday the fifteenth of December. Here is your PlayMode Gospel Gist.",
+  "say_outro": "That's your Gospel Gist. Stay blessed this season. Switch to your PlayMode.",
+  "cards": [
+   {
+    "kicker": "This Thursday",
+    "title": "Ogun State Christmas Carol",
+    "when": "Thu 17 Dec, 5pm",
+    "body": "Pastor Adeboye is expected at Arcade Ground, Oke-Mosan, Abeokuta, with BJ Sax, Laolu Gbenjo and Alaseyori.",
+    "cta": "",
+    "source": "Source: Western Post",
+    "say": "On Thursday, Pastor Adeboye is expected at the Ogun State Christmas Carol in Abeokuta, with BJ Sax and Laolu Gbenjo. It starts at five p.m."
+   },
+   {
+    "kicker": "This Friday",
+    "title": "Akwa Ibom Carols Festival",
+    "when": "Fri 18 Dec",
+    "body": "Gospel ministers and choirs gather at Unity Park, Uyo. The theme is Peace on Earth, Goodwill to Men.",
+    "cta": "",
+    "source": "Source: The AnchorXpress",
+    "say": "On Friday, Uyo hosts the Akwa Ibom Christmas Carols Festival at Unity Park, with gospel ministers and choirs singing of peace on earth."
+   },
+   {
+    "kicker": "Kaduna",
+    "title": "1,400 singers for northern carol",
+    "when": "Sat 19 Dec, 3pm",
+    "body": "The Northern Christian Association holds its carol at RCCG Revelation Tower, Sabo Tasha, with Solomon Lange.",
+    "cta": "",
+    "source": "Source: Blueprint, The Guardian Nigeria",
+    "say": "On Saturday, at least one thousand, four hundred singers are expected in Kaduna for the northern Christmas carol. Solomon Lange will also minister."
+   },
+   {
+    "kicker": "Lagos",
+    "title": "C&S Movement Church carol service",
+    "when": "Fri 18 Dec, 3pm",
+    "body": "The 36th interdenominational carol service holds at Ijeshatedo, Surulere. Evangelist Ojo Ade is the expected speaker.",
+    "cta": "",
+    "source": "Source: The Eagle Online",
+    "say": "In Lagos, the Cherubim and Seraphim Movement Church holds its thirty-sixth carol service on Friday in Surulere. Evangelist Ojo Ade is expected to speak."
+   },
+   {
+    "kicker": "This Sunday",
+    "title": "Daystar Christmas Celebration",
+    "when": "Sun 20 Dec",
+    "body": "The Christmas service holds at Daystar's Oregun, Lekki, Ikorodu, Alimosho and Badagry centres.",
+    "cta": "",
+    "source": "Source: WithinNigeria",
+    "say": "This Sunday, Daystar holds its Christmas celebration service at its centres across Lagos, from Oregun to Badagry."
+   },
+   {
+    "kicker": "Retreat",
+    "title": "Deeper Life December Retreat",
+    "when": "24 to 28 Dec",
+    "body": "Lagos worshippers gather at the Deeper Life conference centre on the Lagos-Ibadan Expressway.",
+    "cta": "",
+    "source": "Source: WithinNigeria",
+    "say": "Planning your Christmas? Deeper Life's December retreat runs from the twenty-fourth to the twenty-eighth, on the Lagos Ibadan Expressway."
+   }
+  ]
+ },
+ "vibe_gist": {
+  "big": "THE VIBE HQ GIST",
+  "tag": "THE VIBE HQ",
+  "header": "THE VIBE HQ GIST",
+  "sub": "What Nigeria is talking about on X, Google and TikTok",
+  "date": "Tuesday 15 December 2026",
+  "outro": "The Vibe HQ, every day on PlayMode 24",
+  "say_intro": "Hey hey, it's Tuesday the fifteenth of December. Welcome to The Vibe HQ Gist.",
+  "say_outro": "That's the gist for today. Stay on the vibe. Switch to your PlayMode.",
+  "cards": [
+   {
+    "kicker": "Box Office",
+    "title": "The Four makes N279m in one weekend",
+    "when": "",
+    "body": "Funke Akindele's film drew 36,671 people and the biggest Nollywood opening ever, says FilmOne. Waje and Timini also star.",
+    "cta": "",
+    "source": "Source: P.M. News",
+    "say": "Funke Akindele is the talk of the town. The Four made two hundred and seventy-nine million naira in one weekend, with more than thirty-six thousand tickets."
+   },
+   {
+    "kicker": "Concert",
+    "title": "Davido's ORIADE starts in two days",
+    "when": "17 to 19 Dec",
+    "body": "Davido plays three nights in a row at the National Theatre, Lagos.",
+    "cta": "",
+    "source": "Source: Arise News",
+    "say": "Two days to go. Davido's ORIADE residency opens on Thursday, with three nights in a row at the National Theatre in Lagos."
+   },
+   {
+    "kicker": "Detty December",
+    "title": "Wizkid opens Detty December Fest",
+    "when": "Fri 18 Dec",
+    "body": "Big Wiz headlines the opening night in Lagos. The 13-day festival runs until 30 December.",
+    "cta": "",
+    "source": "Source: Music In Africa",
+    "say": "On Friday, Wizkid headlines the opening night of Detty December Fest in Lagos. The party runs for thirteen days."
+   },
+   {
+    "kicker": "UK Chart",
+    "title": "IKEBE 3000 is back at number one",
+    "when": "13 to 19 Dec",
+    "body": "Blaqbonez and Asake lead the UK Official Afrobeats Chart, ahead of BNXN and Burna Boy.",
+    "cta": "",
+    "source": "Source: Official Charts",
+    "say": "Blaqbonez and Asake are number one on the UK Afrobeats chart with Ikebe Three Thousand, ahead of BNXN and Burna Boy."
+   },
+   {
+    "kicker": "Playlist",
+    "title": "Obama picks Asake and Tems",
+    "when": "",
+    "body": "Asake's Forgiveness and Dave's Raindance featuring Tems made Barack Obama's favourite songs of 2026.",
+    "cta": "",
+    "source": "Source: allAfrica",
+    "say": "Barack Obama has good taste. Asake's Forgiveness, and Raindance by Dave and Tems, both made his list of favourite songs this year."
+   },
+   {
+    "kicker": "Live Show",
+    "title": "Waje plans Christmas concert",
+    "when": "Sun 20 Dec",
+    "body": "Teni, Mr P and M.I Abaga join Waje at the Wole Soyinka Centre, Lagos, for The Unexpected Christmas Concert.",
+    "cta": "",
+    "source": "Source: allAfrica, Leadership",
+    "say": "Waje has a Christmas treat for Lagos. Her concert holds on Sunday at the Wole Soyinka Centre, with Teni, Mr P and M I Abaga."
+   }
+  ]
+ },
+ "news_jollof": {
+  "big": "NEWS JOLLOF",
+  "tag": "AT 12",
+  "header": "NEWS JOLLOF AT 12",
+  "sub": "The gist wey matter, for Pidgin",
+  "date": "Tuesday 15 December 2026",
+  "outro": "News Jollof, every day for 12 noon on PlayMode 24",
+  "say_intro": "Good afternoon o! Na News Jollof at twelve, the gist wey matter today. Make we enter am!",
+  "say_outro": "Na so News Jollof take land today. Make una enjoy the day. Switch to your PlayMode.",
+  "cards": [
+   {
+    "kicker": "Transport",
+    "title": "Train fare don come down by half",
+    "when": "17 Dec to 18 Jan",
+    "body": "From Thursday, Lagos-Ibadan, Abuja-Kaduna, Warri-Itakpe and other trains go cost half price.",
+    "cta": "",
+    "source": "Source: Voice of Nigeria",
+    "say": "If you dey travel for Christmas, good news dey. From Thursday, train fare go come down by half for Lagos to Ibadan and other routes."
+   },
+   {
+    "kicker": "Fuel",
+    "title": "Fuel price don drop again",
+    "when": "",
+    "body": "Some MRS and independent stations dey sell for N1,130 per litre. NNPC own start from about N1,140.",
+    "cta": "",
+    "source": "Source: Legit.ng",
+    "say": "Fuel price don drop again. Some filling stations dey sell one litre for one thousand, one hundred and thirty naira. Check well before you buy."
+   },
+   {
+    "kicker": "G20",
+    "title": "Tinubu: we no come beg for aid",
+    "when": "Miami",
+    "body": "President Tinubu talk say Nigeria go G20 as partner, to find investment and better security.",
+    "cta": "",
+    "source": "Source: Channels Television",
+    "say": "President Tinubu dey Miami for G20 meeting. E talk say Nigeria no come beg for aid, na investment and better security dem dey find."
+   },
+   {
+    "kicker": "School",
+    "title": "NUC don punish three universities",
+    "when": "",
+    "body": "Dem no fit start new course for two years because of honorary degree matter. University of Offa say dem no break any rule.",
+    "cta": "",
+    "source": "Source: The Guardian Nigeria",
+    "say": "NUC don stop three universities from starting new course for two years, because of honorary degree matter. University of Offa say dem no break any rule."
+   },
+   {
+    "kicker": "Weather",
+    "title": "Dust plenty for north today",
+    "when": "Until Wednesday",
+    "body": "NiMet say thick dust go cover north. Wear nose mask, drive softly. Small rain fit touch Lagos.",
+    "cta": "",
+    "source": "Source: Tribune Online, Open-Meteo",
+    "say": "Dust go plenty for north today, so wear nose mask and drive softly. For Lagos, small rain fit fall, so hold your umbrella."
+   }
+  ]
+ },
+ "live_events": [],
+ "ticker": [
+  "Tinubu at the G20 in Miami: Nigeria seeks partnership, not aid",
+  "NiMet warns of thick dust haze in the north today; drive carefully",
+  "Train fares cut by half from 17 December to 18 January",
+  "Petrol drops to N1,130 a litre at some filling stations",
+  "The Four opens with N279m, a Nollywood record, says FilmOne",
+  "Tonight, 9pm WAT: Man City v Bradford City; Real Zaragoza v Barcelona",
+  "Hull City 2-0 Tottenham; Sundowns face PSG on Wednesday, 5pm WAT",
+  "On PlayMode 24 today: Sports Desk at 4pm, PlayMode Prime 5 to 8pm, the 8pm movie"
+ ]
+}
