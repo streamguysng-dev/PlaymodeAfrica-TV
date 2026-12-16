@@ -1,0 +1,489 @@
+{
+ "date": "2026-12-16",
+ "weather": {
+  "Lagos": [
+   [
+    53,
+    51
+   ],
+   [
+    32,
+    31
+   ],
+   [
+    27,
+    26
+   ],
+   [
+    78,
+    90
+   ]
+  ],
+  "Abuja": [
+   [
+    1,
+    0
+   ],
+   [
+    33,
+    33
+   ],
+   [
+    23,
+    22
+   ],
+   [
+    0,
+    0
+   ]
+  ],
+  "Onitsha": [
+   [
+    45,
+    3
+   ],
+   [
+    35,
+    35
+   ],
+   [
+    23,
+    23
+   ],
+   [
+    0,
+    0
+   ]
+  ],
+  "Port Harcourt": [
+   [
+    1,
+    1
+   ],
+   [
+    35,
+    35
+   ],
+   [
+    25,
+    25
+   ],
+   [
+    6,
+    0
+   ]
+  ],
+  "Enugu": [
+   [
+    0,
+    0
+   ],
+   [
+    34,
+    34
+   ],
+   [
+    21,
+    21
+   ],
+   [
+    0,
+    0
+   ]
+  ],
+  "Kano": [
+   [
+    3,
+    0
+   ],
+   [
+    28,
+    27
+   ],
+   [
+    16,
+    15
+   ],
+   [
+    0,
+    0
+   ]
+  ],
+  "Ibadan": [
+   [
+    0,
+    3
+   ],
+   [
+    34,
+    33
+   ],
+   [
+    24,
+    24
+   ],
+   [
+    0,
+    0
+   ]
+  ],
+  "Benin City": [
+   [
+    45,
+    45
+   ],
+   [
+    35,
+    34
+   ],
+   [
+    24,
+    24
+   ],
+   [
+    0,
+    2
+   ]
+  ]
+ },
+ "weather_say": [
+  "Good morning, it's Wednesday the sixteenth of December. Here is your PlayMode weather across Nigeria.",
+  "Today, Onitsha, Port Harcourt and Benin City are hottest at thirty-five degrees. Lagos is wettest, with drizzle likely and a high of thirty-two. Abuja stays dry at thirty-three.",
+  "Tomorrow, more drizzle is likely in Lagos, with a high of thirty-one. Abuja is sunny at thirty-three, and Kano is coolest at night, at fifteen degrees.",
+  "Keep an umbrella handy in Lagos, and watch out for dust haze on inland roads. Switch to your PlayMode."
+ ],
+ "news_clips": [],
+ "sports_clips": [],
+ "headlines": {
+  "big": "PLAYMODE HEADLINES",
+  "tag": "PLAYMODE NEWS",
+  "header": "PLAYMODE HEADLINES",
+  "sub": "The stories Nigeria is talking about today",
+  "date": "Wednesday 16 December 2026",
+  "outro": "News every day at 9am, noon and 6pm",
+  "say_intro": "Good morning, it's Wednesday the sixteenth of December. Here are your PlayMode headlines.",
+  "say_outro": "That's your PlayMode headlines for this Wednesday. Switch to your PlayMode.",
+  "cards": [
+   {
+    "kicker": "Economy",
+    "title": "Inflation eases to 13.92%",
+    "when": "November figures",
+    "body": "It was 14.06% in October, says the statistics bureau, NBS. Food inflation is higher, at 17.94% year on year.",
+    "cta": "",
+    "source": "Source: TheCable, P.M. News",
+    "say": "Nigeria's inflation rate eased slightly to thirteen point nine two percent in November. But food prices are still almost eighteen percent higher than a year ago."
+   },
+   {
+    "kicker": "Refineries",
+    "title": "Refinery repairs set for early 2027",
+    "when": "Warri and Port Harcourt",
+    "body": "President Tinubu expects early work on both refineries to begin in the first quarter, with NNPC's Chinese partners.",
+    "cta": "",
+    "source": "Source: Nairametrics",
+    "say": "President Tinubu expects early repair work on the Warri and Port Harcourt refineries to begin in the first quarter of next year, with Chinese partners."
+   },
+   {
+    "kicker": "Fuel",
+    "title": "Marketers: petrol could get cheaper",
+    "when": "",
+    "body": "IPMAN says petrol may fall below N900 a litre, but only if crude drops under $70 a barrel. Brent was about $84 on Monday.",
+    "cta": "",
+    "source": "Source: P.M. News",
+    "say": "Petrol marketers say the price could fall below nine hundred naira a litre, but only if crude oil drops under seventy dollars a barrel."
+   },
+   {
+    "kicker": "Transport",
+    "title": "Half-price train fares start tomorrow",
+    "when": "17 Dec to 18 Jan",
+    "body": "Routes include Lagos-Ibadan, Abuja-Kaduna, Warri-Itakpe and Port Harcourt-Aba. Buy only from official NRC channels.",
+    "cta": "",
+    "source": "Source: Arise News",
+    "say": "Half-price train fares start tomorrow and run until the eighteenth of January. Buy your ticket only through the railway corporation's official channels."
+   },
+   {
+    "kicker": "Weather",
+    "title": "Dust haze continues, says NiMet",
+    "when": "Today",
+    "body": "Moderate haze is forecast for the north and inland southern cities, with visibility of 2 to 5 km in the north.",
+    "cta": "",
+    "source": "Source: Prime Times Nigeria",
+    "say": "The weather agency, NiMet, forecasts moderate dust haze today across the north and inland cities in the south. Please drive with care."
+   },
+   {
+    "kicker": "Africa",
+    "title": "Sundowns chase world title today",
+    "when": "Today, 5pm WAT",
+    "body": "South Africa's Mamelodi Sundowns play Paris Saint-Germain in the Intercontinental Cup final in Qatar.",
+    "cta": "",
+    "source": "Source: ESPN",
+    "say": "Africa has a team in a world final today. Mamelodi Sundowns play Paris Saint-Germain in the Intercontinental Cup final in Qatar, at five p.m."
+   }
+  ]
+ },
+ "sports": {
+  "big": "PLAYMODE SPORTS",
+  "tag": "PLAYMODE SPORTS",
+  "header": "PLAYMODE SPORTS",
+  "sub": "Fixtures, results and the big sports stories",
+  "date": "Wednesday 16 December 2026",
+  "outro": "Sports Desk daily at 4pm, Sports Weekend from 2pm",
+  "say_intro": "Good morning, it's Wednesday the sixteenth of December. Here is your PlayMode Sports.",
+  "say_outro": "That's PlayMode Sports. Catch Sports Desk at four p.m. Switch to your PlayMode.",
+  "cards": [
+   {
+    "kicker": "World Final",
+    "title": "Sundowns v PSG",
+    "when": "Today, 5pm WAT",
+    "body": "The Intercontinental Cup final is at Ahmad Bin Ali Stadium, Qatar. Sundowns beat Palmeiras on penalties to get there.",
+    "cta": "",
+    "source": "Source: ESPN",
+    "say": "The big one is today. Mamelodi Sundowns face Paris Saint-Germain in the Intercontinental Cup final in Qatar. Kick-off is at five p.m."
+   },
+   {
+    "kicker": "Tonight",
+    "title": "Liverpool v Bournemouth",
+    "when": "Today, 9pm WAT",
+    "body": "Carabao Cup quarter-final at Anfield. Crystal Palace v Sunderland kicks off earlier, at 8:30pm.",
+    "cta": "",
+    "source": "Source: Live Soccer TV, Sports Illustrated",
+    "say": "Two Carabao Cup quarter-finals tonight. Crystal Palace play Sunderland at half past eight, and Liverpool host Bournemouth at nine p.m."
+   },
+   {
+    "kicker": "Results",
+    "title": "City hit five, Barcelona win 3-0",
+    "when": "Last night",
+    "body": "Man City beat 10-man Bradford 5-0 to reach the Carabao Cup semis. Gabriel Jesus got two as Barca won at Real Zaragoza.",
+    "cta": "",
+    "source": "Source: Citi Sports, beIN Sports",
+    "say": "Last night, Manchester City thrashed Bradford City five nil. And Gabriel Jesus scored twice as Barcelona won three nil at Real Zaragoza."
+   },
+   {
+    "kicker": "Abroad",
+    "title": "Osimhen named Player of the Year",
+    "when": "Turkey, Tuesday",
+    "body": "The injured Galatasaray striker won at the Turkuvaz Media Sports Summit. Paul Onuachu was named Striker of the Year.",
+    "cta": "",
+    "source": "Source: Bold Sports",
+    "say": "Nigerians shone at a Turkish awards night. Victor Osimhen was named Player of the Year, and Paul Onuachu took Striker of the Year."
+   },
+   {
+    "kicker": "Cup Night",
+    "title": "Napoli v Fiorentina in Italy",
+    "when": "Today, 9pm WAT",
+    "body": "The Coppa Italia tie is on the same night as Arosa v Atletico Madrid in the Copa del Rey.",
+    "cta": "",
+    "source": "Source: Live Soccer TV, Dave Sport",
+    "say": "There is cup football in Italy and Spain too. At nine p.m., Napoli host Fiorentina, and Atletico Madrid travel to little Arosa."
+   },
+   {
+    "kicker": "Weekend",
+    "title": "Arsenal v Man United on Sunday",
+    "when": "Sun 20 Dec, 5:30pm WAT",
+    "body": "Liverpool host Spurs on Saturday at 6:30pm. In the NPFL, Rangers meet Kano Pillars in Enugu on Sunday at 4pm.",
+    "cta": "",
+    "source": "Source: Dave Sport, Soccernet NG",
+    "say": "Looking ahead to Sunday. Rangers host Kano Pillars in Enugu at four p.m., and Arsenal play Manchester United at half past five."
+   }
+  ]
+ },
+ "gospel_gist": {
+  "big": "GOSPEL GIST",
+  "tag": "PLAYMODE GOSPEL",
+  "header": "PLAYMODE GOSPEL GIST",
+  "sub": "Church news, events and gist from across Nigeria",
+  "date": "Wednesday 16 December 2026",
+  "outro": "PlayMode Gospel, daily on PlayMode 24",
+  "say_intro": "Good morning, it's Wednesday the sixteenth of December. Here is your PlayMode Gospel Gist.",
+  "say_outro": "That's your Gospel Gist. Stay blessed this season. Switch to your PlayMode.",
+  "cards": [
+   {
+    "kicker": "Tomorrow",
+    "title": "Ogun State Christmas Carol",
+    "when": "Thu 17 Dec, 5pm",
+    "body": "Pastor Enoch Adeboye is expected to minister at Arcade Ground, Oke-Mosan, Abeokuta.",
+    "cta": "",
+    "source": "Source: Premium Times",
+    "say": "It's tomorrow. The Ogun State Christmas Carol holds in Abeokuta at five p.m., and Pastor Enoch Adeboye is expected to minister."
+   },
+   {
+    "kicker": "Friday Praise",
+    "title": "OhEmGee Faaji Friday in Ikeja",
+    "when": "Fri 18 Dec, 5pm",
+    "body": "The ninth edition brings gospel and Yoruba praise to Daystar Christian Centre, Oregun.",
+    "cta": "",
+    "source": "Source: Lagos Arena Guide",
+    "say": "Ready to dance? OhEmGee Faaji Friday brings gospel and Yoruba praise to Daystar, in Oregun, Lagos, this Friday from five p.m."
+   },
+   {
+    "kicker": "Kaduna",
+    "title": "Northern carol to draw 3,000",
+    "when": "Sat 19 Dec, 3pm",
+    "body": "At least 1,400 singers are expected at RCCG Revelation Tower, Sabo Tasha. Solomon Lange will minister.",
+    "cta": "",
+    "source": "Source: New Telegraph",
+    "say": "On Saturday, more than three thousand people are expected at the northern Christmas carol in Kaduna. Solomon Lange will minister."
+   },
+   {
+    "kicker": "Look Back",
+    "title": "The Experience 21 filled two venues",
+    "when": "Held on 4 Dec",
+    "body": "Nathaniel Bassey, Mercy Chinwo, Dunsin Oyekan and Travis Greene led worship till dawn at TBS and Onikan Stadium.",
+    "cta": "",
+    "source": "Source: BellaNaija",
+    "say": "Lagos is still talking about The Experience. This year's all-night worship ran at two venues, with Nathaniel Bassey, Mercy Chinwo and Travis Greene."
+   },
+   {
+    "kicker": "Outreach",
+    "title": "RCCG Let's Go A Fishing",
+    "when": "22 to 27 Dec",
+    "body": "The Redeemed Church's Christmas evangelism programme begins next Tuesday.",
+    "cta": "",
+    "source": "Source: WithinNigeria",
+    "say": "Next Tuesday, the Redeemed Christian Church of God begins its Christmas outreach, Let's Go A Fishing. It runs until the twenty-seventh."
+   },
+   {
+    "kicker": "On PlayMode",
+    "title": "NSPPD live every weekday",
+    "when": "Weekdays, 7am",
+    "body": "Join Pastor Jerry Eze for New Season Prophetic Prayers and Declarations on PlayMode 24.",
+    "cta": "",
+    "source": "Source: PlayMode 24 schedule",
+    "say": "Pray with us every weekday. N S P P D with Pastor Jerry Eze is on PlayMode Twenty-Four at seven a.m."
+   }
+  ]
+ },
+ "vibe_gist": {
+  "big": "THE VIBE HQ GIST",
+  "tag": "THE VIBE HQ",
+  "header": "THE VIBE HQ GIST",
+  "sub": "What Nigeria is talking about on X, Google and TikTok",
+  "date": "Wednesday 16 December 2026",
+  "outro": "The Vibe HQ, every day on PlayMode 24",
+  "say_intro": "Hey hey, it's Wednesday the sixteenth of December. Welcome to The Vibe HQ Gist.",
+  "say_outro": "That's the gist for today. Stay on the vibe. Switch to your PlayMode.",
+  "cards": [
+   {
+    "kicker": "New Film",
+    "title": "Toyin Abraham's Bestie opens today",
+    "when": "In cinemas, 16 Dec",
+    "body": "Toyin directs and stars, with Sola Sobowale, Maurice Sam, Reminisce and the late Pete Edochie.",
+    "cta": "",
+    "source": "Source: Legit.ng, PM Parrot",
+    "say": "It's finally here. Toyin Abraham's new film, Bestie, opens in cinemas today, with Sola Sobowale, Maurice Sam and Reminisce."
+   },
+   {
+    "kicker": "Concert",
+    "title": "Davido's ORIADE starts tomorrow",
+    "when": "17 to 19 Dec, 7pm",
+    "body": "Three themed nights at the Wole Soyinka Centre, Lagos: Legend Night, Idol Night and Friend Night.",
+    "cta": "",
+    "source": "Source: Vistanaij",
+    "say": "One more sleep! Davido opens his three-night Lagos residency tomorrow at seven p.m. Expect Legend Night, Idol Night and Friend Night."
+   },
+   {
+    "kicker": "Wedding",
+    "title": "Linda Osifo ties the knot",
+    "when": "Sunday 13 Dec",
+    "body": "The Nollywood star and Mr Ose wore matching wine outfits for their Edo traditional wedding.",
+    "cta": "",
+    "source": "Source: Pulse Nigeria",
+    "say": "Congratulations to Nollywood star Linda Osifo. She married her partner, Mr Ose, on Sunday, in a colourful Edo traditional wedding."
+   },
+   {
+    "kicker": "New Music",
+    "title": "Flavour drops new single, Igwe",
+    "when": "",
+    "body": "It comes with a video. Teni and Timaya also have a party tune out, called Whine Am.",
+    "cta": "",
+    "source": "Source: Pulse Nigeria",
+    "say": "New music for your December playlist. Flavour is out with Igwe, full of highlife flavour, and Teni has teamed up with Timaya."
+   },
+   {
+    "kicker": "Artistes",
+    "title": "Davido: we dey hug ourselves",
+    "when": "",
+    "body": "On The Big N'ergy Podcast, he said the idea that top Nigerian artistes hate each other is a lie.",
+    "cta": "",
+    "source": "Source: WithinNigeria, Pulse Nigeria",
+    "say": "Davido says top Nigerian artistes do not hate each other. He says when they meet in person, it's all hugs."
+   },
+   {
+    "kicker": "Friday Night",
+    "title": "Wizkid or YBNL? Lagos must choose",
+    "when": "Fri 18 Dec",
+    "body": "Wizkid opens Detty December Fest at Ilubirin, while Olamide leads the YBNL reunion at Oasis Ground.",
+    "cta": "",
+    "source": "Source: Lagos Arena Guide, NBG Africa",
+    "say": "Lagos, you have a choice to make on Friday. Wizkid opens Detty December Fest, while Olamide leads the YBNL reunion on the same night."
+   }
+  ]
+ },
+ "news_jollof": {
+  "big": "NEWS JOLLOF",
+  "tag": "AT 12",
+  "header": "NEWS JOLLOF AT 12",
+  "sub": "The gist wey matter, for Pidgin",
+  "date": "Wednesday 16 December 2026",
+  "outro": "News Jollof, every day for 12 noon on PlayMode 24",
+  "say_intro": "Good afternoon o! Na News Jollof at twelve, the gist wey matter today. Make we enter am!",
+  "say_outro": "Na so News Jollof take land today. Make una enjoy the day. Switch to your PlayMode.",
+  "cards": [
+   {
+    "kicker": "Market",
+    "title": "Inflation don come down small",
+    "when": "November",
+    "body": "E drop from 14.06% to 13.92%. But food still cost pass last year, with food inflation at 17.94%.",
+    "cta": "",
+    "source": "Source: TheCable, P.M. News",
+    "say": "Inflation don come down small for November, to thirteen point nine two percent. But food still cost pass how e be last year."
+   },
+   {
+    "kicker": "Transport",
+    "title": "Half-price train go start tomorrow",
+    "when": "17 Dec to 18 Jan",
+    "body": "Lagos-Ibadan, Abuja-Kaduna, Port Harcourt-Aba and others dey inside. Buy ticket from NRC official channel only.",
+    "cta": "",
+    "source": "Source: Arise News",
+    "say": "From tomorrow, train fare na half price until eighteenth of January. Buy your ticket from the official railway channel, no follow tout."
+   },
+   {
+    "kicker": "Fuel",
+    "title": "Petrol fit fall reach under N900",
+    "when": "If crude drop",
+    "body": "Marketers say e fit happen only if crude fall below $70. For Abuja side, pump price still dey N1,178 to N1,245.",
+    "cta": "",
+    "source": "Source: P.M. News",
+    "say": "Marketers say petrol fit fall below nine hundred naira, but only if crude oil price drop well well. E never happen yet o."
+   },
+   {
+    "kicker": "Refinery",
+    "title": "Warri, PH refinery work dey come",
+    "when": "Early 2027",
+    "body": "President Tinubu say him expect early repair work to start by the first three months of next year.",
+    "cta": "",
+    "source": "Source: Nairametrics",
+    "say": "President Tinubu say early repair work for Warri and Port Harcourt refinery suppose start within the first three months of next year."
+   },
+   {
+    "kicker": "Weather",
+    "title": "Lagos, hold your umbrella",
+    "when": "Today",
+    "body": "Small rain fit fall for Lagos. Onitsha, Port Harcourt and Benin go hot reach 35 degrees. Dust still dey.",
+    "cta": "",
+    "source": "Source: Open-Meteo, NiMet",
+    "say": "Lagos people, hold umbrella, small rain fit fall today. Onitsha, Port Harcourt and Benin go hot reach thirty-five degrees. Drink water well."
+   }
+  ]
+ },
+ "live_events": [],
+ "ticker": [
+  "Nigeria's inflation eases to 13.92% in November, says NBS",
+  "Tinubu expects Warri and Port Harcourt refinery work to begin in early 2027",
+  "Half-price train fares start tomorrow and run to 18 January",
+  "Today, 5pm WAT: Mamelodi Sundowns v PSG, Intercontinental Cup final",
+  "Man City 5-0 Bradford; Real Zaragoza 0-3 Barcelona",
+  "Tonight: Palace v Sunderland 8:30pm, Liverpool v Bournemouth 9pm WAT",
+  "Toyin Abraham's Bestie opens in cinemas today",
+  "On PlayMode 24 today: Sports Desk at 4pm, PlayMode Prime 5 to 8pm, the 8pm movie"
+ ]
+}
