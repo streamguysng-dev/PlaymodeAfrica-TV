@@ -1,0 +1,489 @@
+{
+ "date": "2026-12-17",
+ "weather": {
+  "Lagos": [
+   [
+    51,
+    0
+   ],
+   [
+    32,
+    32
+   ],
+   [
+    26,
+    27
+   ],
+   [
+    98,
+    57
+   ]
+  ],
+  "Abuja": [
+   [
+    3,
+    0
+   ],
+   [
+    34,
+    34
+   ],
+   [
+    22,
+    22
+   ],
+   [
+    0,
+    0
+   ]
+  ],
+  "Onitsha": [
+   [
+    3,
+    0
+   ],
+   [
+    35,
+    35
+   ],
+   [
+    23,
+    22
+   ],
+   [
+    0,
+    0
+   ]
+  ],
+  "Port Harcourt": [
+   [
+    51,
+    0
+   ],
+   [
+    35,
+    35
+   ],
+   [
+    26,
+    25
+   ],
+   [
+    24,
+    0
+   ]
+  ],
+  "Enugu": [
+   [
+    3,
+    0
+   ],
+   [
+    34,
+    34
+   ],
+   [
+    21,
+    22
+   ],
+   [
+    0,
+    0
+   ]
+  ],
+  "Kano": [
+   [
+    0,
+    0
+   ],
+   [
+    27,
+    28
+   ],
+   [
+    15,
+    15
+   ],
+   [
+    0,
+    0
+   ]
+  ],
+  "Ibadan": [
+   [
+    1,
+    0
+   ],
+   [
+    34,
+    34
+   ],
+   [
+    23,
+    24
+   ],
+   [
+    2,
+    0
+   ]
+  ],
+  "Benin City": [
+   [
+    0,
+    45
+   ],
+   [
+    34,
+    35
+   ],
+   [
+    23,
+    23
+   ],
+   [
+    0,
+    0
+   ]
+  ]
+ },
+ "weather_say": [
+  "Good morning, it's Thursday the seventeenth of December. Here is your PlayMode weather across Nigeria.",
+  "Today, Onitsha and Port Harcourt are hottest at thirty-five degrees. Lagos is wettest, with drizzle very likely and a high of thirty-two. Abuja stays dry at thirty-four.",
+  "Tomorrow looks brighter in Lagos, at thirty-two degrees, though a shower is still possible. Abuja is sunny at thirty-four, and Kano is coolest at night, at fifteen.",
+  "Lagos, keep that umbrella close today. Everyone else, drink plenty of water. Switch to your PlayMode."
+ ],
+ "news_clips": [],
+ "sports_clips": [],
+ "headlines": {
+  "big": "PLAYMODE HEADLINES",
+  "tag": "PLAYMODE NEWS",
+  "header": "PLAYMODE HEADLINES",
+  "sub": "The stories Nigeria is talking about today",
+  "date": "Thursday 17 December 2026",
+  "outro": "News every day at 9am, noon and 6pm",
+  "say_intro": "Good morning, it's Thursday the seventeenth of December. Here are your PlayMode headlines.",
+  "say_outro": "That's your PlayMode headlines for this Thursday. Switch to your PlayMode.",
+  "cards": [
+   {
+    "kicker": "Power",
+    "title": "National grid collapses again",
+    "when": "Wednesday, about 1pm",
+    "body": "Power generation fell to almost zero. By 4:41pm, five of the eleven distribution companies were getting some supply again.",
+    "cta": "",
+    "source": "Source: Vanguard",
+    "say": "The national grid collapsed again on Wednesday afternoon. The system operator blamed tripped transmission lines, and said work to restore supply began immediately."
+   },
+   {
+    "kicker": "Budget",
+    "title": "Tinubu signs amended 2026 budget",
+    "when": "Announced Wednesday",
+    "body": "The new total is N66.45 trillion, about 3% below the N68.32 trillion signed in April. It runs to 31 March 2027.",
+    "cta": "",
+    "source": "Source: The Guardian Nigeria",
+    "say": "President Tinubu has signed the amended budget. The new total is sixty-six point four five trillion naira, about three percent lower than the one signed in April."
+   },
+   {
+    "kicker": "Transport",
+    "title": "Half-price train fares start today",
+    "when": "17 Dec to 18 Jan",
+    "body": "Lagos-Ibadan, Abuja-Kaduna and Port Harcourt-Aba are included. Warri-Itakpe was suspended on 12 December, so check first.",
+    "cta": "",
+    "source": "Source: MSME Africa, Nairametrics",
+    "say": "Half-price train fares start today, and run until the eighteenth of January. The Warri to Itakpe service was suspended last Saturday, so check before you travel."
+   },
+   {
+    "kicker": "Elections",
+    "title": "NYSC to deploy 400,000 for polls",
+    "when": "2027 elections",
+    "body": "Corps members on holiday must be back in their states of deployment by 4 January, says the Director-General.",
+    "cta": "",
+    "source": "Source: TheCable",
+    "say": "The N Y S C plans to deploy over four hundred thousand corps members for next year's elections. Those on holiday must return by the fourth of January."
+   },
+   {
+    "kicker": "World Cup",
+    "title": "Africa gets nine sure 2030 slots",
+    "when": "FIFA Council, Wednesday",
+    "body": "The nine include co-hosts Morocco. Two more African teams can still qualify through the play-offs.",
+    "cta": "",
+    "source": "Source: Blueprint",
+    "say": "Good news for African football. FIFA has confirmed nine automatic places for Africa at the twenty thirty World Cup, with two more chances through the play-offs."
+   },
+   {
+    "kicker": "Pageant",
+    "title": "Sharon Anyanwu is Miss Nigeria",
+    "when": "Crowned Mon 14 Dec",
+    "body": "The teacher and model, who represented the South East, won the 46th edition in Lagos from 25 finalists.",
+    "cta": "",
+    "source": "Source: BellaNaija",
+    "say": "Meet your new Miss Nigeria. Sharon Anyanwu, a teacher and model who represented the South East, was crowned in Lagos on Monday night."
+   }
+  ]
+ },
+ "sports": {
+  "big": "PLAYMODE SPORTS",
+  "tag": "PLAYMODE SPORTS",
+  "header": "PLAYMODE SPORTS",
+  "sub": "Fixtures, results and the big sports stories",
+  "date": "Thursday 17 December 2026",
+  "outro": "Sports Desk daily at 4pm, Sports Weekend from 2pm",
+  "say_intro": "Good morning, it's Thursday the seventeenth of December. Here is your PlayMode Sports.",
+  "say_outro": "That's PlayMode Sports. Catch Sports Desk at four p.m. Switch to your PlayMode.",
+  "cards": [
+   {
+    "kicker": "World Final",
+    "title": "PSG 2-0 Mamelodi Sundowns",
+    "when": "Wednesday, Qatar",
+    "body": "Ferran Torres and Quentin Ndjantou scored as PSG kept the Intercontinental Cup. Sundowns were Africa's first finalists since 2013.",
+    "cta": "",
+    "source": "Source: Al Jazeera",
+    "say": "Mamelodi Sundowns fought hard, but Paris Saint-Germain won the Intercontinental Cup final two nil. Ferran Torres and Quentin Ndjantou got the goals."
+   },
+   {
+    "kicker": "Carabao Cup",
+    "title": "Liverpool and Palace reach semis",
+    "when": "Last night",
+    "body": "Liverpool 4-2 Bournemouth, with two goals from Victor Munoz. Crystal Palace 1-0 Sunderland.",
+    "cta": "",
+    "source": "Source: The Journal",
+    "say": "Liverpool are in the Carabao Cup semi-finals after beating Bournemouth four two. Crystal Palace are through too, one nil winners over Sunderland."
+   },
+   {
+    "kicker": "Tonight",
+    "title": "Dessers v Brighton in Athens",
+    "when": "Today, 9pm WAT",
+    "body": "Super Eagles striker Cyriel Dessers leads Panathinaikos in the Conference League. A win sends Brighton to the last 16.",
+    "cta": "",
+    "source": "Source: Soccernet NG",
+    "say": "Tonight at nine p.m., Super Eagles striker Cyriel Dessers leads the line for Panathinaikos, against Brighton, in the Conference League."
+   },
+   {
+    "kicker": "Also Tonight",
+    "title": "Real Madrid go to Real Avila",
+    "when": "Today, 9pm WAT",
+    "body": "It is the Copa del Rey. In England, Fleetwood host Everton at 9pm WAT, followed by the Carabao Cup semi-final draw.",
+    "cta": "",
+    "source": "Source: The Real Champs, Man City",
+    "say": "Also at nine, Real Madrid visit little Real Avila in the Copa del Rey, and Fleetwood host Everton. The Carabao Cup semi-final draw follows that match."
+   },
+   {
+    "kicker": "Cup Nights",
+    "title": "Napoli out, Atletico hit five",
+    "when": "Last night",
+    "body": "Fiorentina beat Napoli 5-4 on penalties after a 1-1 draw. Arnau Ortiz scored four as Atletico Madrid won 5-0 at Arosa.",
+    "cta": "",
+    "source": "Source: ClickOnDetroit",
+    "say": "In Italy, Fiorentina knocked out Napoli on penalties. And in Spain, Arnau Ortiz scored four goals as Atletico Madrid beat Arosa five nil."
+   },
+   {
+    "kicker": "Weekend",
+    "title": "Arsenal v Man United on Sunday",
+    "when": "Sun 20 Dec, 5:30pm WAT",
+    "body": "Liverpool host Spurs on Saturday, 6:30pm WAT. NPFL leaders Rangers face Kano Pillars in Enugu on Sunday at 4pm.",
+    "cta": "",
+    "source": "Source: 101 Great Goals, Complete Sports",
+    "say": "This weekend, Liverpool host Spurs on Saturday at half past six. On Sunday, leaders Rangers play Kano Pillars at four, then Arsenal meet Manchester United at half past five."
+   }
+  ]
+ },
+ "gospel_gist": {
+  "big": "GOSPEL GIST",
+  "tag": "PLAYMODE GOSPEL",
+  "header": "PLAYMODE GOSPEL GIST",
+  "sub": "Church news, events and gist from across Nigeria",
+  "date": "Thursday 17 December 2026",
+  "outro": "PlayMode Gospel, daily on PlayMode 24",
+  "say_intro": "Good morning, it's Thursday the seventeenth of December. Here is your PlayMode Gospel Gist.",
+  "say_outro": "That's your Gospel Gist. Stay blessed this season. Switch to your PlayMode.",
+  "cards": [
+   {
+    "kicker": "Today",
+    "title": "Ogun State Christmas Carol",
+    "when": "Today, 5pm",
+    "body": "Pastor Enoch Adeboye is expected at Arcade Ground, Oke-Mosan, Abeokuta, with Laolu Gbenjo, BJ Sax and the Loud Choir.",
+    "cta": "",
+    "source": "Source: New Telegraph",
+    "say": "It's today! The Ogun State Christmas Carol starts at five p.m. in Abeokuta. Pastor Enoch Adeboye is expected, with Laolu Gbenjo and B J Sax."
+   },
+   {
+    "kicker": "Surulere",
+    "title": "C&S Movement carol service",
+    "when": "Fri 18 Dec, 3pm",
+    "body": "The 36th interdenominational carol holds at Ijeshatedo, Surulere, Lagos. Evangelist Ojo Ade is guest speaker.",
+    "cta": "",
+    "source": "Source: The Eagle Online",
+    "say": "Tomorrow at three p.m., the Cherubim and Seraphim Movement Church holds its thirty-sixth carol service in Surulere, Lagos, with Evangelist Ojo Ade."
+   },
+   {
+    "kicker": "Friday Praise",
+    "title": "OhEmGee Faaji Friday in Ikeja",
+    "when": "Fri 18 Dec, 5pm",
+    "body": "The ninth edition brings gospel and Yoruba praise to Daystar Christian Centre, Oregun.",
+    "cta": "",
+    "source": "Source: Lagos Arena Guide",
+    "say": "Ready to dance? OhEmGee Faaji Friday brings gospel and Yoruba praise to Daystar, in Oregun, Lagos, tomorrow from five p.m."
+   },
+   {
+    "kicker": "Kaduna",
+    "title": "Choirs from the north unite",
+    "when": "Sat 19 Dec, 3pm",
+    "body": "At least 1,400 singers are expected at RCCG Revelation Tower, Sabo Tasha. Solomon Lange is on the bill.",
+    "cta": "",
+    "source": "Source: Nigerian Tribune",
+    "say": "On Saturday, at least one thousand, four hundred singers from across the north gather in Kaduna for a Christmas carol. Solomon Lange is on the bill."
+   },
+   {
+    "kicker": "Sunday",
+    "title": "Daystar Christmas Celebration",
+    "when": "Sun 20 Dec",
+    "body": "The service holds at its Oregun, Lekki, Ikorodu, Alimosho and Badagry centres.",
+    "cta": "",
+    "source": "Source: WithinNigeria",
+    "say": "This Sunday, Daystar Christian Centre holds its Christmas Celebration Service, at centres in Oregun, Lekki, Ikorodu, Alimosho and Badagry."
+   },
+   {
+    "kicker": "Outreach",
+    "title": "RCCG Let's Go A Fishing",
+    "when": "22 to 27 Dec",
+    "body": "The Redeemed Church's Christmas evangelism programme begins next Tuesday.",
+    "cta": "",
+    "source": "Source: WithinNigeria",
+    "say": "Next Tuesday, the Redeemed Christian Church of God begins its Christmas outreach, Let's Go A Fishing. It runs until the twenty-seventh."
+   }
+  ]
+ },
+ "vibe_gist": {
+  "big": "THE VIBE HQ GIST",
+  "tag": "THE VIBE HQ",
+  "header": "THE VIBE HQ GIST",
+  "sub": "What Nigeria is talking about on X, Google and TikTok",
+  "date": "Thursday 17 December 2026",
+  "outro": "The Vibe HQ, every day on PlayMode 24",
+  "say_intro": "Hey hey, it's Thursday the seventeenth of December. Welcome to The Vibe HQ Gist.",
+  "say_outro": "That's the gist for today. Stay on the vibe. Switch to your PlayMode.",
+  "cards": [
+   {
+    "kicker": "Tonight",
+    "title": "Davido's ORIADE opens tonight",
+    "when": "Today, 7pm",
+    "body": "It is Legend Night at the Wole Soyinka Centre, Lagos. Idol Night follows on Friday and Friend Night on Saturday.",
+    "cta": "",
+    "source": "Source: Vistanaij",
+    "say": "It's finally here! Davido opens his three-night Lagos residency this evening at seven, with Legend Night at the Wole Soyinka Centre."
+   },
+   {
+    "kicker": "Trending on X",
+    "title": "Sabinus beats GehGeh in the ring",
+    "when": "Tuesday night, Lagos",
+    "body": "The comedian was declared winner of their celebrity boxing bout at LOUD Lagos, and took home the belt.",
+    "cta": "",
+    "source": "Source: The Guardian Nigeria, TheWill",
+    "say": "Sabinus is trending, and it's not for comedy. He was declared the winner of his celebrity boxing match against GehGeh in Lagos, and took home the belt."
+   },
+   {
+    "kicker": "Movies",
+    "title": "Avengers: Doomsday lands tomorrow",
+    "when": "In cinemas, Fri 18 Dec",
+    "body": "Dune: Part Three opens the same day, with previews tonight. Toyin Abraham's Bestie is already showing.",
+    "cta": "",
+    "source": "Source: TheRadar",
+    "say": "Movie lovers, it's a big weekend. Avengers Doomsday and Dune Part Three both open in Nigerian cinemas tomorrow, with previews today."
+   },
+   {
+    "kicker": "Trending on X",
+    "title": "Ronaldo is now on 991 goals",
+    "when": "Wednesday",
+    "body": "He scored twice as Al-Nassr beat Al-Fayha 4-2 and went top of the Saudi league. Nine more goals make 1,000.",
+    "cta": "",
+    "source": "Source: Pulse Nigeria",
+    "say": "Ronaldo is trending again. He scored twice on Wednesday to reach nine hundred and ninety-one career goals. Only nine more to one thousand!"
+   },
+   {
+    "kicker": "Playlist",
+    "title": "Your Detty December anthems",
+    "when": "",
+    "body": "The Guardian's list has Jaiye by Olamide and Fola, Gratitude by Asake, and B4 B4 by Davido, Mayorkun and Fola.",
+    "cta": "",
+    "source": "Source: The Guardian Nigeria",
+    "say": "Need songs for the season? The Guardian's December anthems include Jaiye by Olamide and Fola, and Gratitude by Asake."
+   },
+   {
+    "kicker": "Friday Night",
+    "title": "Wizkid or YBNL? Lagos must choose",
+    "when": "Fri 18 Dec",
+    "body": "Wizkid opens Detty December Fest at Ilubirin from 6pm. Olamide leads the YBNL reunion at Oasis Ground at 8pm.",
+    "cta": "",
+    "source": "Source: Lagos Arena Guide",
+    "say": "Wizkid and Olamide are trending together. Tomorrow night, Wizkid opens Detty December Fest, while Olamide leads the Y B N L reunion."
+   }
+  ]
+ },
+ "news_jollof": {
+  "big": "NEWS JOLLOF",
+  "tag": "AT 12",
+  "header": "NEWS JOLLOF AT 12",
+  "sub": "The gist wey matter, for Pidgin",
+  "date": "Thursday 17 December 2026",
+  "outro": "News Jollof, every day for 12 noon on PlayMode 24",
+  "say_intro": "Good afternoon o! Na News Jollof at twelve, the gist wey matter today. Make we enter am!",
+  "say_outro": "Na so News Jollof take land today. Make una enjoy the day. Switch to your PlayMode.",
+  "cards": [
+   {
+    "kicker": "Light",
+    "title": "National grid don fall again",
+    "when": "Wednesday afternoon",
+    "body": "Light go off for plenty places. By 4:41pm, Abuja, Lagos, Ibadan and Benin don start to dey get small supply.",
+    "cta": "",
+    "source": "Source: Vanguard",
+    "say": "National grid don fall again yesterday afternoon, and light go off for plenty places. Dem don start to bring am back small small since evening."
+   },
+   {
+    "kicker": "Transport",
+    "title": "Half-price train don start today",
+    "when": "17 Dec to 18 Jan",
+    "body": "Lagos-Ibadan, Abuja-Kaduna and Port Harcourt-Aba dey inside. Dem suspend Warri-Itakpe on 12 December, so check first.",
+    "cta": "",
+    "source": "Source: MSME Africa, Nairametrics",
+    "say": "Half-price train don start today, e go run reach eighteenth of January. But if na Warri to Itakpe you dey go, check first, because dem suspend am."
+   },
+   {
+    "kicker": "Fuel",
+    "title": "Depot petrol price drop small",
+    "when": "Lagos, Monday",
+    "body": "Dangote cut depot price from N1,090 to N1,082 a litre. Na wholesale price be that, no be filling station own.",
+    "cta": "",
+    "source": "Source: Vanguard",
+    "say": "Dangote don cut petrol price for depot by eight naira, to one thousand and eighty-two naira a litre. But na wholesale price be that, no be filling station own."
+   },
+   {
+    "kicker": "Corpers",
+    "title": "NYSC: corpers, return by 4 January",
+    "when": "2027 elections",
+    "body": "Over 400,000 corpers go work for the election. If you travel for Christmas, return to your state of deployment by 4 January.",
+    "cta": "",
+    "source": "Source: TheCable",
+    "say": "Corpers, hear this one. If you travel go house for Christmas, make you return by fourth of January, because election training dey wait you."
+   },
+   {
+    "kicker": "Weather",
+    "title": "Lagos, carry umbrella today",
+    "when": "Today",
+    "body": "Small rain fit fall for Lagos. Onitsha and Port Harcourt go hot reach 35 degrees. Abuja go dry, 34 degrees.",
+    "cta": "",
+    "source": "Source: Open-Meteo",
+    "say": "Lagos people, carry umbrella, small rain fit fall today. Onitsha and Port Harcourt go hot reach thirty-five degrees. Drink water well well."
+   }
+  ]
+ },
+ "live_events": [],
+ "ticker": [
+  "National grid collapses again; restoration under way, says NISO",
+  "Tinubu signs amended N66.45 trillion 2026 budget",
+  "Half-price train fares start today and run to 18 January",
+  "PSG 2-0 Mamelodi Sundowns in the Intercontinental Cup final",
+  "Tonight, 9pm WAT: Panathinaikos v Brighton, Real Avila v Real Madrid",
+  "Africa gets nine automatic places at the 2030 World Cup",
+  "Davido's ORIADE residency opens in Lagos tonight, 7pm",
+  "On PlayMode 24 today: Sports Desk at 4pm, PlayMode Prime 5 to 8pm, the 8pm movie"
+ ]
+}
