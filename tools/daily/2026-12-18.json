@@ -1,0 +1,462 @@
+{
+ "date": "2026-12-18",
+ "weather": {
+  "Lagos": [
+   [
+    51,
+    0
+   ],
+   [
+    31,
+    34
+   ],
+   [
+    27,
+    26
+   ],
+   [
+    69,
+    0
+   ]
+  ],
+  "Abuja": [
+   [
+    3,
+    0
+   ],
+   [
+    34,
+    34
+   ],
+   [
+    23,
+    22
+   ],
+   [
+    0,
+    0
+   ]
+  ],
+  "Onitsha": [
+   [
+    3,
+    2
+   ],
+   [
+    35,
+    36
+   ],
+   [
+    22,
+    21
+   ],
+   [
+    0,
+    0
+   ]
+  ],
+  "Port Harcourt": [
+   [
+    0,
+    3
+   ],
+   [
+    35,
+    35
+   ],
+   [
+    25,
+    24
+   ],
+   [
+    0,
+    0
+   ]
+  ],
+  "Enugu": [
+   [
+    2,
+    2
+   ],
+   [
+    35,
+    35
+   ],
+   [
+    22,
+    23
+   ],
+   [
+    0,
+    0
+   ]
+  ],
+  "Kano": [
+   [
+    1,
+    1
+   ],
+   [
+    27,
+    28
+   ],
+   [
+    15,
+    15
+   ],
+   [
+    0,
+    0
+   ]
+  ],
+  "Ibadan": [
+   [
+    3,
+    0
+   ],
+   [
+    34,
+    35
+   ],
+   [
+    24,
+    23
+   ],
+   [
+    0,
+    0
+   ]
+  ],
+  "Benin City": [
+   [
+    3,
+    0
+   ],
+   [
+    35,
+    36
+   ],
+   [
+    23,
+    22
+   ],
+   [
+    0,
+    0
+   ]
+  ]
+ },
+ "weather_say": [
+  "Good morning, it's Friday the eighteenth of December. Here is your PlayMode weather across Nigeria.",
+  "Today, Onitsha, Port Harcourt, Enugu and Benin City reach thirty-five degrees. Lagos may see drizzle this morning, with a high of thirty-one. Abuja stays dry at thirty-four.",
+  "Tomorrow is dry everywhere. Onitsha and Benin City are hottest at thirty-six degrees, Lagos warms up to thirty-four, and Kano is coolest at night, at fifteen.",
+  "A hot, dry weekend is coming, so drink plenty of water. Switch to your PlayMode."
+ ],
+ "news_clips": [],
+ "sports_clips": [],
+ "headlines": {
+  "big": "PLAYMODE HEADLINES",
+  "tag": "PLAYMODE NEWS",
+  "header": "PLAYMODE HEADLINES",
+  "sub": "The stories Nigeria is talking about today",
+  "date": "Friday 18 December 2026",
+  "outro": "News every day at 9am, noon and 6pm",
+  "say_intro": "Good morning, it's Friday the eighteenth of December. Here are your PlayMode headlines.",
+  "say_outro": "That's your PlayMode headlines for this Friday. Switch to your PlayMode.",
+  "cards": [
+   {
+    "kicker": "Power",
+    "title": "Grid collapses twice in 24 hours",
+    "when": "Wednesday and Thursday",
+    "body": "The system operator NISO says the cause is under investigation and sabotage has not been ruled out. Supply is returning in parts of Abuja and Lagos.",
+    "cta": "",
+    "source": "Source: Vanguard, Punch",
+    "say": "The national grid collapsed twice in twenty-four hours, on Wednesday and again on Thursday. The system operator says sabotage has not been ruled out, and power is slowly returning."
+   },
+   {
+    "kicker": "Fuel",
+    "title": "Dangote cuts petrol price again",
+    "when": "Thursday",
+    "body": "The refinery's loading-point price fell from N1,082 to N1,054 a litre. Abuja filling stations were selling at N1,179 to N1,240.",
+    "cta": "",
+    "source": "Source: PM News",
+    "say": "Dangote Refinery has cut its petrol price again, to one thousand and fifty-four naira a litre at its loading points. Pump prices in Abuja are still above one thousand, one hundred naira."
+   },
+   {
+    "kicker": "Elections",
+    "title": "Peace Committee logs 241 incidents",
+    "when": "19 Aug to 16 Dec",
+    "body": "The National Peace Committee says 23 people died in election-related incidents. It urged parties to let issues speak, not violence.",
+    "cta": "",
+    "source": "Source: Vanguard",
+    "say": "The National Peace Committee says it recorded two hundred and forty-one election-related incidents in four months. It urged all parties to campaign on issues, not violence."
+   },
+   {
+    "kicker": "Travel",
+    "title": "Christmas bus fares set to rise",
+    "when": "From about 21 December",
+    "body": "Lagos to Abuja bus tickets could go from about N57,000 to N80,000 at the peak. Book early if you can.",
+    "cta": "",
+    "source": "Source: Blueprint",
+    "say": "Travelling home for Christmas? Bus fares are expected to rise from around the twenty-first of December. Lagos to Abuja could reach eighty thousand naira at the peak."
+   },
+   {
+    "kicker": "Telecoms",
+    "title": "MTN explains Lagos network outage",
+    "when": "7 December outage",
+    "body": "MTN says four incidents hit within an hour: roadworks, fibre cuts, vandalism and a power failure. Its backup could only cover two.",
+    "cta": "",
+    "source": "Source: ThisDay via Afreeque",
+    "say": "M T N says the network outage that cut off parts of Lagos was caused by four separate incidents within an hour, more than its backup system could handle."
+   }
+  ]
+ },
+ "sports": {
+  "big": "PLAYMODE SPORTS",
+  "tag": "PLAYMODE SPORTS",
+  "header": "PLAYMODE SPORTS",
+  "sub": "Fixtures, results and the big sports stories",
+  "date": "Friday 18 December 2026",
+  "outro": "Sports Desk daily at 4pm, Sports Weekend from 2pm",
+  "say_intro": "Good morning, it's Friday the eighteenth of December. Here's your PlayMode Sports.",
+  "say_outro": "That's PlayMode Sports. Enjoy a big football weekend, and switch to your PlayMode.",
+  "cards": [
+   {
+    "kicker": "Conference League",
+    "title": "Dessers' Panathinaikos hold Brighton",
+    "when": "Thursday, Athens",
+    "body": "It ended 1-1 and Brighton reach the last 16 unbeaten. Super Eagles striker Cyriel Dessers came on in the 79th minute.",
+    "cta": "",
+    "source": "Source: Nigeriasoccernet, TNT Sports",
+    "say": "Panathinaikos held Brighton to a one-all draw in Athens, with Super Eagles striker Cyriel Dessers coming off the bench. Brighton still reach the last sixteen unbeaten."
+   },
+   {
+    "kicker": "Copa del Rey",
+    "title": "Real Madrid win 3-1 at Real Avila",
+    "when": "Thursday",
+    "body": "Dumfries, Espi and Vinicius scored to send Madrid into the last 16.",
+    "cta": "",
+    "source": "Source: ESPN",
+    "say": "Real Madrid won three-one at Real Avila in the Copa del Rey. Vinicius was among the scorers, and Madrid are into the last sixteen."
+   },
+   {
+    "kicker": "Carabao Cup",
+    "title": "Everton hit four, semis drawn",
+    "when": "Semis from week of 11 Jan",
+    "body": "Everton beat Fleetwood 4-0. The semi-finals: Liverpool v Crystal Palace, and Everton v holders Man City.",
+    "cta": "",
+    "source": "Source: Yahoo Sports, ESPN",
+    "say": "Everton beat Fleetwood four-nil to reach the Carabao Cup semi-finals. They will face holders Manchester City, while Liverpool take on Crystal Palace."
+   },
+   {
+    "kicker": "Tonight",
+    "title": "Bayern and Inter in action",
+    "when": "Tonight, from 8:30pm WAT",
+    "body": "Bayern Munich host Werder Bremen at 8:30pm. Lecce face Inter at 8:45pm, after Frosinone v Lazio at 6:30pm.",
+    "cta": "",
+    "source": "Source: Sport News Africa, LiveSoccerTV",
+    "say": "Tonight, Bayern Munich host Werder Bremen at eight thirty p.m., and Inter visit Lecce at eight forty-five p.m."
+   },
+   {
+    "kicker": "Premier League",
+    "title": "Arsenal v Man United on Sunday",
+    "when": "Sun 20 Dec, 5:30pm WAT",
+    "body": "Liverpool host Spurs on Saturday at 6:30pm. Chelsea v Aston Villa closes the round on Monday at 9pm.",
+    "cta": "",
+    "source": "Source: Sport News Africa",
+    "say": "In the Premier League, Liverpool host Tottenham on Saturday at six thirty p.m., and Arsenal face Manchester United on Sunday, kick-off at five thirty p.m."
+   },
+   {
+    "kicker": "NPFL",
+    "title": "Leaders Rangers face Kano Pillars",
+    "when": "Sun 20 Dec, 4pm, Awka",
+    "body": "Rangers top the table on 35 points, Pillars are third on 30. Pillars have kept a league-best 10 clean sheets.",
+    "cta": "",
+    "source": "Source: Pulse Nigeria",
+    "say": "In the N P F L, leaders Enugu Rangers host third-placed Kano Pillars in Awka on Sunday, kick-off at four p.m."
+   }
+  ]
+ },
+ "gospel_gist": {
+  "big": "GOSPEL GIST",
+  "tag": "PLAYMODE GOSPEL",
+  "header": "PLAYMODE GOSPEL GIST",
+  "sub": "Church news, events and gist from across Nigeria",
+  "date": "Friday 18 December 2026",
+  "outro": "PlayMode Gospel, daily on PlayMode 24",
+  "say_intro": "Good morning, it's Friday the eighteenth of December. Here's your PlayMode Gospel Gist.",
+  "say_outro": "That's your Gospel Gist. Have a blessed weekend, and switch to your PlayMode.",
+  "cards": [
+   {
+    "kicker": "Today",
+    "title": "C&S Movement carol service",
+    "when": "Today, 3pm",
+    "body": "The 36th interdenominational carol holds at Ijeshatedo, Surulere, Lagos. Evangelist Ojo Ade is guest speaker.",
+    "cta": "",
+    "source": "Source: The Eagle Online",
+    "say": "This afternoon at three, the Cherubim and Seraphim Movement holds its interdenominational carol service at Ijeshatedo, Surulere, in Lagos."
+   },
+   {
+    "kicker": "Tonight",
+    "title": "OhEmGee Faaji Friday 9.0",
+    "when": "Today, from 5pm",
+    "body": "Gospel music and Yoruba praise at Daystar Christian Centre, Oregun, Ikeja, hosted by EmmaOMG.",
+    "cta": "",
+    "source": "Source: Lagos Arena Guide",
+    "say": "Tonight from five, OhEmGee Faaji Friday brings gospel music and Yoruba praise to Daystar Christian Centre in Oregun, Ikeja."
+   },
+   {
+    "kicker": "Kaduna",
+    "title": "Northern Christmas carol",
+    "when": "Sat 19 Dec, 3pm",
+    "body": "At least 1,400 singers and over 3,000 worshippers are expected at RCCG Revelation Tower, Sabo Tasha.",
+    "cta": "",
+    "source": "Source: The Sun",
+    "say": "On Saturday, the Northern Christian Association holds its Christmas carol in Kaduna, with at least one thousand, four hundred singers expected."
+   },
+   {
+    "kicker": "Outreach",
+    "title": "RCCG Let's Go A Fishing",
+    "when": "22 to 27 Dec",
+    "body": "The Redeemed Church's Christmas evangelism programme begins next Tuesday.",
+    "cta": "",
+    "source": "Source: WithinNigeria",
+    "say": "From next Tuesday, the Redeemed Christian Church of God begins Let's Go A Fishing, its Christmas evangelism programme."
+   },
+   {
+    "kicker": "Coming up",
+    "title": "Young Ministers Retreat at 10",
+    "when": "26 to 30 Dec",
+    "body": "The tenth edition holds at the Old Auditorium, Redemption City, convened by Pastor Daniel Olawande.",
+    "cta": "",
+    "source": "Source: City People",
+    "say": "After Christmas, the Young Ministers Retreat marks ten years, from the twenty-sixth to the thirtieth of December at Redemption City."
+   }
+  ]
+ },
+ "vibe_gist": {
+  "big": "THE VIBE HQ GIST",
+  "tag": "THE VIBE HQ",
+  "header": "THE VIBE HQ GIST",
+  "sub": "What Nigeria is talking about on X, Google and TikTok",
+  "date": "Friday 18 December 2026",
+  "outro": "The Vibe HQ, every day on PlayMode 24",
+  "say_intro": "Hey hey, it's Friday the eighteenth of December, and Lagos is busy tonight. Here's your Vibe H Q Gist.",
+  "say_outro": "That's the gist. Pick your show and enjoy responsibly. Switch to your PlayMode.",
+  "cards": [
+   {
+    "kicker": "Lagos tonight",
+    "title": "Wizkid opens Detty December Fest",
+    "when": "Today, from 6pm",
+    "body": "The festival's grand opening is at the Detty December Village, Ilubirin, Lagos Island.",
+    "cta": "",
+    "source": "Source: Lagos Arena Guide",
+    "say": "Wizkid opens Detty December Fest tonight at Ilubirin on Lagos Island, from six p.m."
+   },
+   {
+    "kicker": "Lagos tonight",
+    "title": "YBNL reunion at Oasis Ground",
+    "when": "Today, 8pm",
+    "body": "Olamide leads Adekunle Gold, Fireboy DML, Lil Kesh, Young Jonn and Pheelz on stage in Victoria Island.",
+    "cta": "",
+    "source": "Source: Lagos Arena Guide",
+    "say": "Also tonight, Olamide brings the YBNL family back together, with Adekunle Gold, Fireboy and more, at Oasis Ground, Victoria Island."
+   },
+   {
+    "kicker": "Trending",
+    "title": "Davido's ORIADE, night two",
+    "when": "Today, 7pm",
+    "body": "The residency continues at the Wole Soyinka Centre, Iganmu. Saturday is the final night.",
+    "cta": "",
+    "source": "Source: Lagos Arena Guide",
+    "say": "Davido's ORIADE residency continues tonight at the Wole Soyinka Centre, with the final night on Saturday."
+   },
+   {
+    "kicker": "This weekend",
+    "title": "BNXN opens ICONIQ Fest",
+    "when": "Sat 19 Dec, Lekki Coliseum",
+    "body": "FOLA plays on Sunday, then Oxlade, Ruger and Mr P through to 23 December.",
+    "cta": "",
+    "source": "Source: Detty and Co",
+    "say": "On Saturday, BNXN kicks off ICONIQ Fest at the Lekki Coliseum, with FOLA on Sunday."
+   },
+   {
+    "kicker": "Sunday",
+    "title": "Asake closes Future Fest",
+    "when": "Sun 20 Dec",
+    "body": "Asake headlines Oasis Ground, Victoria Island. Brandy plays Flytime's House of R&B the same night.",
+    "cta": "",
+    "source": "Source: Detty and Co",
+    "say": "On Sunday, Asake closes Future Fest in Victoria Island, while R and B star Brandy plays the Eko Convention Centre."
+   }
+  ]
+ },
+ "news_jollof": {
+  "big": "NEWS JOLLOF",
+  "tag": "AT 12",
+  "header": "NEWS JOLLOF AT 12",
+  "sub": "The gist wey matter, for Pidgin",
+  "date": "Friday 18 December 2026",
+  "outro": "News Jollof, every day for 12 noon on PlayMode 24",
+  "say_intro": "Good afternoon o! Na News Jollof at twelve, the gist wey matter this Friday. Make we enter am!",
+  "say_outro": "Na so we see am. Enjoy your weekend, and switch to your PlayMode!",
+  "cards": [
+   {
+    "kicker": "Light",
+    "title": "Grid don fall two times for 24 hours",
+    "when": "Wednesday and Thursday",
+    "body": "NISO say dem never rule out sabotage. Light don dey return small small for Abuja and Lagos.",
+    "cta": "",
+    "source": "Source: Vanguard, Punch",
+    "say": "National grid don fall two times inside twenty-four hours. N I S O say dem never rule out sabotage, and light don dey return small small."
+   },
+   {
+    "kicker": "Fuel",
+    "title": "Dangote reduce petrol price again",
+    "when": "Thursday",
+    "body": "Loading point price don come N1,054 a litre. For Abuja filling station, e still dey N1,179 to N1,240.",
+    "cta": "",
+    "source": "Source: PM News",
+    "say": "Dangote don reduce petrol price again, to one thousand and fifty-four naira for loading point. But for filling station, e still dey above one thousand, one hundred naira."
+   },
+   {
+    "kicker": "Transport",
+    "title": "Christmas transport go cost",
+    "when": "From about 21 December",
+    "body": "Lagos to Abuja bus fit reach N80,000 for peak period. If you fit, book early.",
+    "cta": "",
+    "source": "Source: Blueprint",
+    "say": "If you wan travel go village, book early o. From around the twenty-first, Lagos to Abuja bus fit reach eighty thousand naira."
+   },
+   {
+    "kicker": "Football",
+    "title": "Arsenal and Man U go clash Sunday",
+    "when": "Sun 20 Dec",
+    "body": "Arsenal v Man United na 5:30pm. For NPFL, Rangers go host Kano Pillars for Awka by 4pm.",
+    "cta": "",
+    "source": "Source: Sport News Africa, Pulse Nigeria",
+    "say": "Football weekend don land! Arsenal go face Man U on Sunday by five thirty, and Rangers go host Kano Pillars for Awka by four."
+   },
+   {
+    "kicker": "Weather",
+    "title": "Small rain fit fall for Lagos",
+    "when": "Today",
+    "body": "Lagos fit see drizzle this morning, 31 degrees. Onitsha, Port Harcourt, Enugu and Benin go hot reach 35.",
+    "cta": "",
+    "source": "Source: Open-Meteo",
+    "say": "Lagos fit see small drizzle this morning. Other places go hot well well, reach thirty-five degrees. Drink water o!"
+   }
+  ]
+ },
+ "live_events": [],
+ "ticker": [
+  "National grid collapses twice in 24 hours; NISO says sabotage not ruled out",
+  "Dangote cuts petrol loading price to N1,054 a litre",
+  "Peace Committee: 241 election-related incidents since August",
+  "Real Madrid win 3-1 at Real Avila; Brighton draw in Athens",
+  "Tonight: Bayern v Werder Bremen 8:30pm, Lecce v Inter 8:45pm WAT",
+  "Sunday: Arsenal v Man United 5:30pm WAT; Rangers v Kano Pillars 4pm",
+  "Lagos tonight: Wizkid at Ilubirin, YBNL reunion, Davido's ORIADE",
+  "On PlayMode 24 today: Sports Desk at 4pm, PlayMode Prime 5 to 8pm, the 8pm movie"
+ ]
+}
