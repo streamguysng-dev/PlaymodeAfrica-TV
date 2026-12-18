@@ -222,7 +222,7 @@
   "say_outro": "That's PlayMode Sports. Enjoy a big football weekend, and switch to your PlayMode.",
   "cards": [
    {
-    "kicker": "Conference League",
+    "kicker": "Europe",
     "title": "Dessers' Panathinaikos hold Brighton",
     "when": "Thursday, Athens",
     "body": "It ended 1-1 and Brighton reach the last 16 unbeaten. Super Eagles striker Cyriel Dessers came on in the 79th minute.",
@@ -231,7 +231,7 @@
     "say": "Panathinaikos held Brighton to a one-all draw in Athens, with Super Eagles striker Cyriel Dessers coming off the bench. Brighton still reach the last sixteen unbeaten."
    },
    {
-    "kicker": "Copa del Rey",
+    "kicker": "Spain",
     "title": "Real Madrid win 3-1 at Real Avila",
     "when": "Thursday",
     "body": "Dumfries, Espi and Vinicius scored to send Madrid into the last 16.",
@@ -240,7 +240,7 @@
     "say": "Real Madrid won three-one at Real Avila in the Copa del Rey. Vinicius was among the scorers, and Madrid are into the last sixteen."
    },
    {
-    "kicker": "Carabao Cup",
+    "kicker": "League Cup",
     "title": "Everton hit four, semis drawn",
     "when": "Semis from week of 11 Jan",
     "body": "Everton beat Fleetwood 4-0. The semi-finals: Liverpool v Crystal Palace, and Everton v holders Man City.",
@@ -258,7 +258,7 @@
     "say": "Tonight, Bayern Munich host Werder Bremen at eight thirty p.m., and Inter visit Lecce at eight forty-five p.m."
    },
    {
-    "kicker": "Premier League",
+    "kicker": "England",
     "title": "Arsenal v Man United on Sunday",
     "when": "Sun 20 Dec, 5:30pm WAT",
     "body": "Liverpool host Spurs on Saturday at 6:30pm. Chelsea v Aston Villa closes the round on Monday at 9pm.",
@@ -345,7 +345,7 @@
   "say_outro": "That's the gist. Pick your show and enjoy responsibly. Switch to your PlayMode.",
   "cards": [
    {
-    "kicker": "Lagos tonight",
+    "kicker": "Tonight",
     "title": "Wizkid opens Detty December Fest",
     "when": "Today, from 6pm",
     "body": "The festival's grand opening is at the Detty December Village, Ilubirin, Lagos Island.",
@@ -354,7 +354,7 @@
     "say": "Wizkid opens Detty December Fest tonight at Ilubirin on Lagos Island, from six p.m."
    },
    {
-    "kicker": "Lagos tonight",
+    "kicker": "Tonight",
     "title": "YBNL reunion at Oasis Ground",
     "when": "Today, 8pm",
     "body": "Olamide leads Adekunle Gold, Fireboy DML, Lil Kesh, Young Jonn and Pheelz on stage in Victoria Island.",
@@ -372,7 +372,7 @@
     "say": "Davido's ORIADE residency continues tonight at the Wole Soyinka Centre, with the final night on Saturday."
    },
    {
-    "kicker": "This weekend",
+    "kicker": "Saturday",
     "title": "BNXN opens ICONIQ Fest",
     "when": "Sat 19 Dec, Lekki Coliseum",
     "body": "FOLA plays on Sunday, then Oxlade, Ruger and Mr P through to 23 December.",
