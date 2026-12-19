@@ -1,0 +1,462 @@
+{
+ "date": "2026-12-19",
+ "weather": {
+  "Lagos": [
+   [
+    0,
+    2
+   ],
+   [
+    33,
+    32
+   ],
+   [
+    26,
+    26
+   ],
+   [
+    0,
+    27
+   ]
+  ],
+  "Abuja": [
+   [
+    3,
+    0
+   ],
+   [
+    34,
+    35
+   ],
+   [
+    23,
+    24
+   ],
+   [
+    0,
+    0
+   ]
+  ],
+  "Onitsha": [
+   [
+    3,
+    0
+   ],
+   [
+    36,
+    34
+   ],
+   [
+    22,
+    22
+   ],
+   [
+    0,
+    0
+   ]
+  ],
+  "Port Harcourt": [
+   [
+    3,
+    51
+   ],
+   [
+    35,
+    35
+   ],
+   [
+    24,
+    25
+   ],
+   [
+    0,
+    35
+   ]
+  ],
+  "Enugu": [
+   [
+    3,
+    0
+   ],
+   [
+    35,
+    34
+   ],
+   [
+    23,
+    22
+   ],
+   [
+    0,
+    0
+   ]
+  ],
+  "Kano": [
+   [
+    3,
+    3
+   ],
+   [
+    27,
+    29
+   ],
+   [
+    15,
+    15
+   ],
+   [
+    0,
+    0
+   ]
+  ],
+  "Ibadan": [
+   [
+    0,
+    0
+   ],
+   [
+    35,
+    34
+   ],
+   [
+    23,
+    22
+   ],
+   [
+    0,
+    0
+   ]
+  ],
+  "Benin City": [
+   [
+    3,
+    0
+   ],
+   [
+    36,
+    35
+   ],
+   [
+    22,
+    23
+   ],
+   [
+    0,
+    0
+   ]
+  ]
+ },
+ "weather_say": [
+  "Good morning, it's Saturday the nineteenth of December. Here is your PlayMode weather across Nigeria.",
+  "Today is dry across all eight cities. Onitsha and Benin City are hottest at thirty-six degrees, Lagos reaches thirty-three, and Abuja thirty-four.",
+  "Tomorrow, Port Harcourt may see some drizzle and Lagos a small chance of rain. Abuja is hottest at thirty-five, and Kano stays cool at night, at fifteen.",
+  "Stay cool, drink plenty of water, and enjoy your weekend. Switch to your PlayMode."
+ ],
+ "news_clips": [],
+ "sports_clips": [],
+ "headlines": {
+  "big": "PLAYMODE HEADLINES",
+  "tag": "PLAYMODE NEWS",
+  "header": "PLAYMODE HEADLINES",
+  "sub": "The stories Nigeria is talking about today",
+  "date": "Saturday 19 December 2026",
+  "outro": "News every day at 9am, noon and 6pm",
+  "say_intro": "Good morning, it's Saturday the nineteenth of December. Here are your PlayMode headlines.",
+  "say_outro": "That's your PlayMode headlines for this Saturday. Switch to your PlayMode.",
+  "cards": [
+   {
+    "kicker": "Power",
+    "title": "Lagos licenses eight new power firms",
+    "when": "Wednesday, Ikeja",
+    "body": "The state regulator LASERC gave out licences for generation and local distribution. Lagos wants over 3,000MW of supply by March 2027.",
+    "cta": "",
+    "source": "Source: Nairametrics",
+    "say": "Lagos State has licensed eight more companies to generate and distribute electricity. The state regulator says it wants more than three thousand megawatts by March next year."
+   },
+   {
+    "kicker": "Grid",
+    "title": "Light returning after grid collapse",
+    "when": "Since Thursday",
+    "body": "NISO says supply is back in parts of Abuja, Lagos, Benin, Onitsha and Lokoja. Security agencies are helping to find the cause.",
+    "cta": "",
+    "source": "Source: Vanguard",
+    "say": "Power is returning after Thursday's grid collapse. The system operator says supply is back in parts of Abuja, Lagos, Benin and Onitsha, and the cause is still being investigated."
+   },
+   {
+    "kicker": "Travel",
+    "title": "Christmas flights top N400,000",
+    "when": "From today",
+    "body": "Some Lagos to Enugu tickets now cost above N400,000, and Lagos to Anambra hits N410,500 on 26 December.",
+    "cta": "",
+    "source": "Source: MSME Africa",
+    "say": "Flying home for Christmas is costly. Some Lagos to Enugu tickets now cost more than four hundred thousand naira, so compare airlines and book early."
+   },
+   {
+    "kicker": "Ebonyi",
+    "title": "Assembly keeps its Speaker",
+    "when": "Friday",
+    "body": "A day after removing Speaker Moses Ije-Odunwa, lawmakers passed a vote of confidence in him, saying the claims against him were unfounded.",
+    "cta": "",
+    "source": "Source: Naija News",
+    "say": "In Ebonyi State, lawmakers have reversed the removal of their Speaker, Moses Ije-Odunwa, one day later, and passed a vote of confidence in him."
+   },
+   {
+    "kicker": "Security",
+    "title": "Five killed in Plateau ambushes",
+    "when": "Friday morning",
+    "body": "Gunmen attacked travellers on two roads in Bokkos. Two people injured are being treated in hospital. Residents want more security.",
+    "cta": "",
+    "source": "Source: ThisDay, Vanguard",
+    "say": "In Plateau State, five people were killed in two road ambushes in Bokkos on Friday. Residents are calling for stronger security in the area."
+   }
+  ]
+ },
+ "sports": {
+  "big": "PLAYMODE SPORTS",
+  "tag": "PLAYMODE SPORTS",
+  "header": "PLAYMODE SPORTS",
+  "sub": "Fixtures, results and the big sports stories",
+  "date": "Saturday 19 December 2026",
+  "outro": "Sports Desk daily at 4pm, Sports Weekend from 2pm",
+  "say_intro": "Good morning, it's Saturday the nineteenth of December. Here's your PlayMode Sports.",
+  "say_outro": "That's PlayMode Sports. Enjoy a big football weekend, and switch to your PlayMode.",
+  "cards": [
+   {
+    "kicker": "Today",
+    "title": "Liverpool v Spurs at Anfield",
+    "when": "Today, 6:30pm WAT",
+    "body": "Man City host Hull at 4pm. Brentford v Newcastle starts the day at 1:30pm.",
+    "cta": "",
+    "source": "Source: Sport News Africa",
+    "say": "In the Premier League today, Manchester City host Hull at four p.m., and Liverpool take on Tottenham at Anfield, kick-off at six thirty p.m."
+   },
+   {
+    "kicker": "Sunday",
+    "title": "Arsenal v Man United",
+    "when": "Sun 20 Dec, 5:30pm WAT",
+    "body": "Leaders Arsenal have 34 points. United are 19th on 11, but Mikel Arteta says they will not go down.",
+    "cta": "",
+    "source": "Source: Sport News Africa, arsenal.com",
+    "say": "Tomorrow at five thirty p.m., league leaders Arsenal host Manchester United, who sit nineteenth. Mikel Arteta says United will not be relegated."
+   },
+   {
+    "kicker": "Europe",
+    "title": "Barca tonight, Roma v Juve",
+    "when": "Today, 8:45pm and 9pm WAT",
+    "body": "Roma host Juventus at 8:45pm, then Barcelona face Real Sociedad at 9pm. Real Madrid visit Deportivo on Sunday at 9pm.",
+    "cta": "",
+    "source": "Source: Sport News Africa, LiveSoccerTV",
+    "say": "Tonight, Roma host Juventus at eight forty-five p.m., and Barcelona face Real Sociedad at nine. Real Madrid visit Deportivo tomorrow night."
+   },
+   {
+    "kicker": "Results",
+    "title": "Inter hit five, Bayern win",
+    "when": "Friday",
+    "body": "Barella scored twice as Inter won 5-1 at Lecce. Bayern beat Werder Bremen 2-0 with goals from Luis Diaz and Upamecano.",
+    "cta": "",
+    "source": "Source: Yahoo Sports, ESPN",
+    "say": "Last night, Inter thrashed Lecce five-one, with Barella scoring twice, and Bayern Munich beat Werder Bremen two-nil."
+   },
+   {
+    "kicker": "NPFL",
+    "title": "Rivers United host Enyimba",
+    "when": "Sun 20 Dec, 4pm",
+    "body": "Ikorodu City face Nasarawa United in Onikan today at 6pm. Sporting Lagos meet Shooting Stars on Sunday at 6pm.",
+    "cta": "",
+    "source": "Source: Daily Sports",
+    "say": "In the N P F L, Ikorodu City host Nasarawa United today at six p.m., and Rivers United welcome Enyimba tomorrow at four."
+   },
+   {
+    "kicker": "Africa",
+    "title": "CAF Champions League today",
+    "when": "Today, from 5pm WAT",
+    "body": "Zamalek host Young Africans at 5pm, and RSB Berkane meet Simba at 8pm.",
+    "cta": "",
+    "source": "Source: LiveSoccerTV",
+    "say": "In the CAF Champions League today, Zamalek host Young Africans at five p.m., and Berkane take on Simba at eight p.m."
+   }
+  ]
+ },
+ "gospel_gist": {
+  "big": "GOSPEL GIST",
+  "tag": "PLAYMODE GOSPEL",
+  "header": "PLAYMODE GOSPEL GIST",
+  "sub": "Church news, events and gist from across Nigeria",
+  "date": "Saturday 19 December 2026",
+  "outro": "PlayMode Gospel, daily on PlayMode 24",
+  "say_intro": "Good morning, it's Saturday the nineteenth of December. Here's your Gospel Gist.",
+  "say_outro": "That's your Gospel Gist. Have a blessed weekend, and switch to your PlayMode.",
+  "cards": [
+   {
+    "kicker": "Today",
+    "title": "Northern Christmas carol",
+    "when": "Today, 3pm, Kaduna",
+    "body": "At least 1,400 singers and over 3,000 worshippers are expected at RCCG Revelation Tower, Sabo Tasha.",
+    "cta": "",
+    "source": "Source: The Sun",
+    "say": "This afternoon at three, the Northern Christmas carol holds in Kaduna, with at least one thousand, four hundred singers expected."
+   },
+   {
+    "kicker": "Sunday",
+    "title": "Daystar Christmas Celebration",
+    "when": "Sun 20 Dec",
+    "body": "Christmas services at Daystar centres in Oregun, Lekki, Ikorodu, Alimosho and Badagry.",
+    "cta": "",
+    "source": "Source: WithinNigeria",
+    "say": "Tomorrow, Daystar Christian Centre holds its Christmas Celebration Service at its centres in Oregun, Lekki, Ikorodu, Alimosho and Badagry."
+   },
+   {
+    "kicker": "Outreach",
+    "title": "RCCG Let's Go A Fishing",
+    "when": "22 to 27 Dec",
+    "body": "The Redeemed Church's Christmas evangelism takes members into communities across the country.",
+    "cta": "",
+    "source": "Source: WithinNigeria",
+    "say": "From Tuesday, the Redeemed Christian Church of God begins Let's Go A Fishing, its Christmas evangelism week."
+   },
+   {
+    "kicker": "Retreat",
+    "title": "Deeper Life December Retreat",
+    "when": "24 to 28 Dec",
+    "body": "The main venue is the conference centre on the Lagos-Ibadan Expressway, with other centres nationwide.",
+    "cta": "",
+    "source": "Source: WithinNigeria",
+    "say": "Deeper Life's December Retreat runs from Christmas Eve to the twenty-eighth, at its conference centre on the Lagos Ibadan Expressway and other centres."
+   },
+   {
+    "kicker": "Church news",
+    "title": "Adeboye: speak up, don't cover up",
+    "when": "This week",
+    "body": "The RCCG General Overseer told members to report wrongdoing by pastors instead of keeping silent.",
+    "cta": "",
+    "source": "Source: Naija News",
+    "say": "Pastor Enoch Adeboye has told members of the Redeemed Church to report wrongdoing by pastors, and not to cover it up."
+   }
+  ]
+ },
+ "vibe_gist": {
+  "big": "THE VIBE HQ GIST",
+  "tag": "THE VIBE HQ",
+  "header": "THE VIBE HQ GIST",
+  "sub": "What Nigeria is talking about on X, Google and TikTok",
+  "date": "Saturday 19 December 2026",
+  "outro": "The Vibe HQ, every day on PlayMode 24",
+  "say_intro": "Hey hey, it's Saturday the nineteenth of December! Here's your Vibe HQ Gist.",
+  "say_outro": "That's the gist for now. Stay vibing, and switch to your PlayMode.",
+  "cards": [
+   {
+    "kicker": "Tonight",
+    "title": "ORIADE residency final night",
+    "when": "Today, National Theatre",
+    "body": "Davido closes his three-night show marking 15 years in music at the National Theatre, Iganmu.",
+    "cta": "",
+    "source": "Source: WithinNigeria, TVC News",
+    "say": "Tonight is the final night of Davido's ORIADE residency at the National Theatre, marking fifteen years in music."
+   },
+   {
+    "kicker": "Monday",
+    "title": "Lauryn Hill at Detty December Fest",
+    "when": "Mon 21 Dec, Ilubirin",
+    "body": "Ms. Lauryn Hill headlines with YG Marley and Zion Marley at Detty December Village, Lagos Island.",
+    "cta": "",
+    "source": "Source: Africa.com, DOT TIX",
+    "say": "On Monday, Lauryn Hill headlines Detty December Fest at Ilubirin, with YG Marley and Zion Marley."
+   },
+   {
+    "kicker": "Today",
+    "title": "Detty Fiesta on the water",
+    "when": "Today, Badagry",
+    "body": "A water festival with a boat cruise holds at Gberefu Island, Badagry, home of the Point of No Return.",
+    "cta": "",
+    "source": "Source: The Sun",
+    "say": "Today, the Detty Fiesta water festival takes over Gberefu Island in Badagry, with a boat cruise."
+   },
+   {
+    "kicker": "Art",
+    "title": "Olamide shows his paintings",
+    "when": "This week, Lagos",
+    "body": "Baddo made his visual arts debut with a one-day exhibition on family heritage, inspired by his mother's hometown.",
+    "cta": "",
+    "source": "Source: Naija News",
+    "say": "Olamide has shown another side of himself, with his first art exhibition in Lagos, inspired by family and heritage."
+   },
+   {
+    "kicker": "Trending on Google",
+    "title": "B4 B4 and Behind the Scenes top 2026",
+    "when": "Google Year in Search",
+    "body": "Davido's B4 B4 was Nigeria's most searched song this year, and Funke Akindele's Behind the Scenes the top Nollywood film.",
+    "cta": "",
+    "source": "Source: Pulse Nigeria",
+    "say": "On Google this year, Nigerians searched most for Davido's B4 B4, and Funke Akindele's Behind the Scenes was the top Nollywood film."
+   }
+  ]
+ },
+ "news_jollof": {
+  "big": "NEWS JOLLOF",
+  "tag": "AT 12",
+  "header": "NEWS JOLLOF AT 12",
+  "sub": "The gist wey matter, for Pidgin",
+  "date": "Saturday 19 December 2026",
+  "outro": "News Jollof, every day for 12 noon on PlayMode 24",
+  "say_intro": "Good afternoon o! Na News Jollof at twelve, the gist wey matter today. Make we enter am!",
+  "say_outro": "Na so we see am for today. News Jollof go return tomorrow. Switch to your PlayMode!",
+  "cards": [
+   {
+    "kicker": "Light",
+    "title": "Light don dey return small small",
+    "when": "Since Thursday",
+    "body": "After grid fall, NISO say light don come back for parts of Abuja, Lagos, Benin and Onitsha.",
+    "cta": "",
+    "source": "Source: Vanguard",
+    "say": "After the grid fall on Thursday, light don dey return small small for Abuja, Lagos, Benin and Onitsha."
+   },
+   {
+    "kicker": "Lagos",
+    "title": "Eight new power companies for Lagos",
+    "when": "This week",
+    "body": "Lagos don give eight companies licence to produce and share light. Dem wan pass 3,000MW by March.",
+    "cta": "",
+    "source": "Source: Nairametrics",
+    "say": "Lagos don give eight new companies licence to produce and share light. Government say dem wan reach three thousand megawatts by March."
+   },
+   {
+    "kicker": "Transport",
+    "title": "Flight ticket don cost well well",
+    "when": "From today",
+    "body": "Some Lagos to Enugu tickets don pass N400,000. If you wan travel, compare price and book early.",
+    "cta": "",
+    "source": "Source: MSME Africa",
+    "say": "Christmas flight ticket don cost well well. Some Lagos to Enugu tickets don pass four hundred thousand naira, so book early o."
+   },
+   {
+    "kicker": "Football",
+    "title": "Arsenal and Man U go clash Sunday",
+    "when": "Sun 20 Dec, 5:30pm",
+    "body": "Liverpool go face Spurs today by 6:30pm. Tomorrow, Arsenal wey dey top go host Man United.",
+    "cta": "",
+    "source": "Source: Sport News Africa",
+    "say": "Football dey! Liverpool go face Spurs today by six thirty, and tomorrow Arsenal go host Man United by five thirty."
+   },
+   {
+    "kicker": "Weather",
+    "title": "Sun go hot well well today",
+    "when": "Today",
+    "body": "Everywhere go dry today. Onitsha and Benin go reach 36 degrees. Small rain fit fall for Port Harcourt tomorrow.",
+    "cta": "",
+    "source": "Source: Open-Meteo",
+    "say": "Sun go hot today, Onitsha and Benin go reach thirty-six degrees. Drink water well well!"
+   }
+  ]
+ },
+ "live_events": [],
+ "ticker": [
+  "Lagos licenses eight new power firms; target is 3,000MW by March 2027",
+  "Power returning in Abuja, Lagos, Benin and Onitsha after Thursday's grid collapse",
+  "Christmas airfares: some Lagos to Enugu tickets now above N400,000",
+  "Today: Man City v Hull 4pm, Liverpool v Spurs 6:30pm WAT",
+  "Tonight: Roma v Juventus 8:45pm, Barcelona v Real Sociedad 9pm WAT",
+  "Sunday: Arsenal v Man United 5:30pm WAT; Rivers United v Enyimba 4pm",
+  "Davido's ORIADE residency ends tonight at the National Theatre",
+  "On PlayMode 24 today: Sports Weekend from 2pm, PlayMode Prime 5 to 8pm, the 8pm movie"
+ ]
+}
