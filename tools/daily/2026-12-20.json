@@ -1,0 +1,480 @@
+{
+ "date": "2026-12-20",
+ "weather": {
+  "Lagos": [
+   [
+    0,
+    1
+   ],
+   [
+    32,
+    32
+   ],
+   [
+    26,
+    27
+   ],
+   [
+    2,
+    76
+   ]
+  ],
+  "Abuja": [
+   [
+    2,
+    0
+   ],
+   [
+    35,
+    34
+   ],
+   [
+    21,
+    24
+   ],
+   [
+    0,
+    0
+   ]
+  ],
+  "Onitsha": [
+   [
+    0,
+    0
+   ],
+   [
+    34,
+    34
+   ],
+   [
+    22,
+    24
+   ],
+   [
+    0,
+    0
+   ]
+  ],
+  "Port Harcourt": [
+   [
+    0,
+    0
+   ],
+   [
+    36,
+    35
+   ],
+   [
+    26,
+    25
+   ],
+   [
+    20,
+    27
+   ]
+  ],
+  "Enugu": [
+   [
+    0,
+    1
+   ],
+   [
+    34,
+    35
+   ],
+   [
+    23,
+    24
+   ],
+   [
+    0,
+    0
+   ]
+  ],
+  "Kano": [
+   [
+    3,
+    1
+   ],
+   [
+    29,
+    31
+   ],
+   [
+    15,
+    15
+   ],
+   [
+    0,
+    0
+   ]
+  ],
+  "Ibadan": [
+   [
+    0,
+    3
+   ],
+   [
+    34,
+    34
+   ],
+   [
+    22,
+    23
+   ],
+   [
+    0,
+    0
+   ]
+  ],
+  "Benin City": [
+   [
+    0,
+    1
+   ],
+   [
+    35,
+    35
+   ],
+   [
+    23,
+    24
+   ],
+   [
+    0,
+    0
+   ]
+  ]
+ },
+ "weather_say": [
+  "Good morning, it's Sunday the twentieth of December. Here is your PlayMode weather across Nigeria.",
+  "Today is dry almost everywhere. Port Harcourt is hottest at thirty-six degrees, Abuja reaches thirty-five, and Lagos thirty-two.",
+  "Tomorrow, Lagos has a good chance of rain, so keep an umbrella close. Port Harcourt, Enugu and Benin City reach thirty-five, and Kano stays cool at night.",
+  "Stay cool, drink plenty of water, and enjoy your Sunday. Switch to your PlayMode."
+ ],
+ "news_clips": [],
+ "sports_clips": [],
+ "headlines": {
+  "big": "PLAYMODE HEADLINES",
+  "tag": "PLAYMODE NEWS",
+  "header": "PLAYMODE HEADLINES",
+  "sub": "The stories Nigeria is talking about today",
+  "date": "Sunday 20 December 2026",
+  "outro": "News every day at 9am, noon and 6pm",
+  "say_intro": "Good morning, it's Sunday the twentieth of December. Here are your PlayMode headlines.",
+  "say_outro": "That's your PlayMode headlines for this Sunday. Switch to your PlayMode.",
+  "cards": [
+   {
+    "kicker": "Fuel",
+    "title": "Dangote cuts petrol price again",
+    "when": "Thursday",
+    "body": "The refinery's loading price fell to N1,054 a litre from N1,082, its second cut in three days. Abuja pumps sold at N1,179 to N1,240.",
+    "cta": "",
+    "source": "Source: PM News",
+    "say": "Dangote Refinery has cut its petrol price again, to one thousand and fifty-four naira a litre. It is the second cut in three days."
+   },
+   {
+    "kicker": "Energy",
+    "title": "Nigeria to build petrol reserve",
+    "when": "This weekend, Abuja",
+    "body": "NNPC and the regulator NMDPRA signed a deal for a national fuel reserve. Suleja is the pilot site and Enugu comes next by 2027.",
+    "cta": "",
+    "source": "Source: ThisDay, Premium Times",
+    "say": "NNPC and the fuel regulator have signed a deal to build a national petrol reserve, to protect supply. Suleja is the first site, and Enugu is next."
+   },
+   {
+    "kicker": "Travel",
+    "title": "Half-price train fares for Christmas",
+    "when": "17 Dec to 18 Jan",
+    "body": "Passenger trains such as Lagos to Ibadan and Abuja to Kaduna are 50% off. Some Lagos to Anambra bus seats cost N45,000 to N55,000.",
+    "cta": "",
+    "source": "Source: ThisDay",
+    "say": "Going home for Christmas? Train fares are half price until the eighteenth of January, on routes like Lagos to Ibadan and Abuja to Kaduna."
+   },
+   {
+    "kicker": "Sport",
+    "title": "Bigger grants for top athletes",
+    "when": "From January 2027",
+    "body": "The National Sports Commission will raise elite athletes' training grant to $40,000 a year, paid quarterly. First payment is due 16 January.",
+    "cta": "",
+    "source": "Source: Naija News",
+    "say": "The National Sports Commission says top Nigerian athletes will get forty thousand dollars a year in training grants from January, paid every quarter."
+   },
+   {
+    "kicker": "Champions",
+    "title": "Akwa Ibom rewards Flamingos stars",
+    "when": "Friday, Uyo",
+    "body": "Governor Umo Eno gave N10m each to Mary Akpan and two team officials, and pledged N100m to the U-17 World Cup winning squad.",
+    "cta": "",
+    "source": "Source: Premium Times",
+    "say": "Akwa Ibom has rewarded three members of the Flamingos, Nigeria's under-seventeen women's world champions, and pledged one hundred million naira to the whole team."
+   }
+  ]
+ },
+ "sports": {
+  "big": "PLAYMODE SPORTS",
+  "tag": "PLAYMODE SPORTS",
+  "header": "PLAYMODE SPORTS",
+  "sub": "Fixtures, results and the big sports stories",
+  "date": "Sunday 20 December 2026",
+  "outro": "Sports Desk daily at 4pm, Sports Weekend from 2pm",
+  "say_intro": "Good morning, it's Sunday the twentieth of December. Here is your PlayMode sports.",
+  "say_outro": "That's your PlayMode sports. Enjoy the games today. Switch to your PlayMode.",
+  "cards": [
+   {
+    "kicker": "Big match",
+    "title": "Arsenal v Man United today",
+    "when": "Today, 5:30pm WAT",
+    "body": "Leaders Arsenal are three points clear after City won. United are 19th with 11 points from 15 games.",
+    "cta": "",
+    "source": "Source: Al Jazeera, Sport News Africa",
+    "say": "The big one today. Leaders Arsenal host Manchester United at the Emirates, kick-off at five thirty p.m. United are nineteenth in the table."
+   },
+   {
+    "kicker": "Results",
+    "title": "Liverpool and City both win",
+    "when": "Saturday",
+    "body": "Cody Gakpo scored twice as Liverpool beat Spurs 2-1 to go third. Erling Haaland's double gave Man City a 2-1 win over Hull.",
+    "cta": "",
+    "source": "Source: Sky Sports",
+    "say": "Saturday's results. Cody Gakpo scored twice as Liverpool beat Spurs two one, and Erling Haaland hit two as Manchester City beat Hull two one."
+   },
+   {
+    "kicker": "Europe",
+    "title": "Barca win 12 in a row, Juve roll",
+    "when": "Saturday",
+    "body": "Raphinha scored twice as Barcelona beat Real Sociedad 3-0 to stay top. Juventus won 3-0 at Roma.",
+    "cta": "",
+    "source": "Source: beIN Sports",
+    "say": "In Spain, Raphinha scored twice as Barcelona beat Real Sociedad three nil, their twelfth win in a row. In Italy, Juventus won three nil at Roma."
+   },
+   {
+    "kicker": "Tonight",
+    "title": "Atalanta v Napoli, Real Madrid away",
+    "when": "Today, 8:45pm and 9pm WAT",
+    "body": "Atalanta host Napoli at 8:45pm. Real Madrid visit Deportivo La Coruna at 9pm. Chelsea v Aston Villa is on Monday at 9pm.",
+    "cta": "",
+    "source": "Source: Sport News Africa, Scouting Stats",
+    "say": "Tonight, Atalanta host Napoli at a quarter to nine, then Real Madrid visit Deportivo at nine p.m. Chelsea play Aston Villa on Monday night."
+   },
+   {
+    "kicker": "NPFL",
+    "title": "Rivers United host Enyimba",
+    "when": "Today, 4pm, Port Harcourt",
+    "body": "Unbeaten Rivers chase leaders Rangers. Enyimba are 19th and winless in six. Ikorodu City beat Nasarawa United 1-0 on Saturday.",
+    "cta": "",
+    "source": "Source: Naija News, Complete Sports",
+    "say": "In the N P F L, Rivers United host Enyimba at four p.m. Enyimba need a win to climb out of trouble. Ikorodu City beat Nasarawa United one nil."
+   },
+   {
+    "kicker": "Nigerians abroad",
+    "title": "Dele-Bashiru scores for Lazio",
+    "when": "Friday",
+    "body": "Fisayo Dele-Bashiru scored and set up a goal as Lazio won 6-2 at Frosinone. He says a tendon problem is not serious.",
+    "cta": "",
+    "source": "Source: Soccernet NG, Premium Times",
+    "say": "Super Eagles midfielder Fisayo Dele-Bashiru scored and made a goal as Lazio thrashed Frosinone six two. He says his tendon knock is nothing serious."
+   }
+  ]
+ },
+ "gospel_gist": {
+  "big": "GOSPEL GIST",
+  "tag": "PLAYMODE GOSPEL",
+  "header": "PLAYMODE GOSPEL GIST",
+  "sub": "Church news, events and gist from across Nigeria",
+  "date": "Sunday 20 December 2026",
+  "outro": "PlayMode Gospel, daily on PlayMode 24",
+  "say_intro": "Good morning, it's Sunday the twentieth of December. Here is your PlayMode Gospel Gist.",
+  "say_outro": "That's your Gospel Gist. Have a blessed Sunday. Switch to your PlayMode.",
+  "cards": [
+   {
+    "kicker": "Today",
+    "title": "Daystar Christmas Celebration",
+    "when": "Sun 20 Dec",
+    "body": "Christmas celebration services hold today at Daystar centres in Oregun, Lekki, Ikorodu, Alimosho and Badagry.",
+    "cta": "",
+    "source": "Source: WithinNigeria",
+    "say": "Daystar Christian Centre holds its Christmas Celebration Service today, at its centres in Oregun, Lekki, Ikorodu, Alimosho and Badagry."
+   },
+   {
+    "kicker": "Today",
+    "title": "Christ Embassy LIMA Awards",
+    "when": "Sun 20 Dec",
+    "body": "Christ Embassy holds its LIMA Awards today, ahead of a Christmas Eve Praise Service on 24 December.",
+    "cta": "",
+    "source": "Source: WithinNigeria",
+    "say": "Christ Embassy holds its LIMA Awards today, and its Christmas Eve Praise Service follows on the twenty-fourth of December."
+   },
+   {
+    "kicker": "Church news",
+    "title": "Kukah marks 50 years a priest",
+    "when": "This weekend, Sokoto",
+    "body": "Bishop Matthew Kukah says his scholarship scheme, started in 1996, has produced over 1,000 graduates. He prefers school fees to new cars.",
+    "cta": "",
+    "source": "Source: Vanguard",
+    "say": "Bishop Matthew Kukah of Sokoto marks fifty years as a priest. His scholarship scheme has produced more than one thousand graduates."
+   },
+   {
+    "kicker": "Carols",
+    "title": "Christmas Unplugged in Uyo",
+    "when": "Friday, Uyo",
+    "body": "Akwa Ibom's Christmas Unplugged 4.0 carol night drew worshippers to Uyo, where the governor also honoured the Flamingos.",
+    "cta": "",
+    "source": "Source: Premium Times",
+    "say": "Akwa Ibom's Christmas Unplugged carol night lit up Uyo on Friday, with songs of praise and a special tribute to the Flamingos."
+   },
+   {
+    "kicker": "Outreach",
+    "title": "RCCG Let's Go A Fishing",
+    "when": "22 to 27 Dec",
+    "body": "The Redeemed Church's Christmas evangelism week takes members into communities across the country.",
+    "cta": "",
+    "source": "Source: WithinNigeria",
+    "say": "From Tuesday, the Redeemed Christian Church of God begins Let's Go A Fishing, its Christmas evangelism week in communities nationwide."
+   },
+   {
+    "kicker": "Retreat",
+    "title": "Deeper Life December Retreat",
+    "when": "24 to 28 Dec",
+    "body": "The Lagos venue is the conference centre on the Lagos-Ibadan Expressway, with other retreat centres nationwide.",
+    "cta": "",
+    "source": "Source: WithinNigeria",
+    "say": "Deeper Life Bible Church holds its December Retreat from the twenty-fourth to the twenty-eighth, on the Lagos Ibadan Expressway and centres nationwide."
+   }
+  ]
+ },
+ "vibe_gist": {
+  "big": "THE VIBE HQ GIST",
+  "tag": "THE VIBE HQ",
+  "header": "THE VIBE HQ GIST",
+  "sub": "What Nigeria is talking about on X, Google and TikTok",
+  "date": "Sunday 20 December 2026",
+  "outro": "The Vibe HQ, every day on PlayMode 24",
+  "say_intro": "Hey hey, it's Sunday the twentieth of December. Welcome to The Vibe HQ Gist.",
+  "say_outro": "That's the gist for today. Stay on the vibe. Switch to your PlayMode.",
+  "cards": [
+   {
+    "kicker": "Trending on X",
+    "title": "Davido backs a Big Three tour",
+    "when": "This week",
+    "body": "Davido says a joint tour with Wizkid and Burna Boy, an idea from 2Baba, could be the biggest music tour ever.",
+    "cta": "",
+    "source": "Source: Naija News",
+    "say": "Trending on X. Davido says a joint tour with Wizkid and Burna Boy, an idea first floated by Tuface, could be the biggest tour in music history."
+   },
+   {
+    "kicker": "Tonight",
+    "title": "Asake brings Future Fest home",
+    "when": "Today, Victoria Island",
+    "body": "Asake headlines his M$NEY in Lagos show at Future Fest tonight, one of the big homecoming shows of Detty December.",
+    "cta": "",
+    "source": "Source: Pulse Nigeria, DancehallMag",
+    "say": "Tonight, Asake headlines Future Fest in Victoria Island, one of the biggest homecoming shows of Detty December."
+   },
+   {
+    "kicker": "Tonight",
+    "title": "Brandy at House of R&B",
+    "when": "Today, Lagos",
+    "body": "R&B star Brandy performs at Flytime Fest's House of R&B in Lagos tonight.",
+    "cta": "",
+    "source": "Source: Pulse Nigeria",
+    "say": "R and B lovers, Brandy is in Lagos tonight, performing at the Flytime Fest House of R and B."
+   },
+   {
+    "kicker": "Monday",
+    "title": "Lauryn Hill, Lil Baby in Lagos",
+    "when": "Mon 21 Dec",
+    "body": "Lauryn Hill and Wyclef Jean headline Detty December Fest, while Lil Baby and Kehlani play Rhythm Unplugged.",
+    "cta": "",
+    "source": "Source: Pulse Nigeria",
+    "say": "Monday is huge. Lauryn Hill and Wyclef Jean headline Detty December Fest, while Lil Baby and Kehlani play Rhythm Unplugged."
+   },
+   {
+    "kicker": "On Google",
+    "title": "Gospel songs top lyric searches",
+    "when": "Year in Search 2026",
+    "body": "Chinyere Udoma's Ihe Di Gi Mma and Lawrence Oyor's 7 Eyes, 7 Wings, 7 Scrolls were among the most searched lyrics.",
+    "cta": "",
+    "source": "Source: Arise News",
+    "say": "On Google, Nigerians searched gospel lyrics a lot this year, with Chinyere Udoma's Ihe Di Gi Mma and Lawrence Oyor among the top."
+   },
+   {
+    "kicker": "Match day",
+    "title": "Arsenal v United fan parties",
+    "when": "Today, Enugu and Owerri",
+    "body": "Fans in Enugu and Owerri get match-day viewing events for Arsenal against Manchester United this evening.",
+    "cta": "",
+    "source": "Source: Premium Times",
+    "say": "Football fever is real. Fans in Enugu and Owerri are getting match-day viewing parties for Arsenal against Manchester United this evening."
+   }
+  ]
+ },
+ "news_jollof": {
+  "big": "NEWS JOLLOF",
+  "tag": "AT 12",
+  "header": "NEWS JOLLOF AT 12",
+  "sub": "The gist wey matter, for Pidgin",
+  "date": "Sunday 20 December 2026",
+  "outro": "News Jollof, every day for 12 noon on PlayMode 24",
+  "say_intro": "Good afternoon o! Na News Jollof at twelve, the gist wey matter today. Make we enter am!",
+  "say_outro": "Na so we see am. News Jollof go come back tomorrow. Switch to your PlayMode!",
+  "cards": [
+   {
+    "kicker": "Fuel",
+    "title": "Dangote don cut petrol price again",
+    "when": "Thursday",
+    "body": "Dangote price for loading point don drop to N1,054 from N1,082. Na the second time in three days.",
+    "cta": "",
+    "source": "Source: PM News",
+    "say": "Good news for motorists! Dangote don cut petrol price again, to one thousand and fifty-four naira for loading point. Na second time in three days."
+   },
+   {
+    "kicker": "Fuel",
+    "title": "Government wan keep fuel for store",
+    "when": "This weekend",
+    "body": "NNPC and NMDPRA don sign deal to build fuel reserve so scarcity no go worry us. Suleja first, Enugu next.",
+    "cta": "",
+    "source": "Source: ThisDay",
+    "say": "NNPC and NMDPRA don sign agreement to build fuel store for the country, so scarcity no go worry us. Suleja go start am first."
+   },
+   {
+    "kicker": "Transport",
+    "title": "Train fare don cut half for Christmas",
+    "when": "Till 18 Jan",
+    "body": "If you dey travel go Ibadan or Kaduna, train fare na half price now. Bus to Anambra dey reach N55,000.",
+    "cta": "",
+    "source": "Source: ThisDay",
+    "say": "You dey travel for Christmas? Train fare don cut half till eighteenth of January, for Lagos to Ibadan and Abuja to Kaduna."
+   },
+   {
+    "kicker": "Football",
+    "title": "Arsenal and Man U go clash today",
+    "when": "Today, 5:30pm",
+    "body": "Arsenal wey dey top go face Man United by 5:30pm. For NPFL, Rivers United go host Enyimba by 4pm.",
+    "cta": "",
+    "source": "Source: Al Jazeera, Naija News",
+    "say": "Football lovers, today na the day! Arsenal go face Man United by five thirty. For N P F L, Rivers United go host Enyimba by four."
+   },
+   {
+    "kicker": "Weather",
+    "title": "Rain fit fall for Lagos tomorrow",
+    "when": "Today and tomorrow",
+    "body": "Today, sun go shine for most places. Port Harcourt go reach 36 degrees. Tomorrow, carry umbrella for Lagos.",
+    "cta": "",
+    "source": "Source: Open-Meteo",
+    "say": "Sun go hot today, Port Harcourt go reach thirty-six degrees. But tomorrow, rain fit fall for Lagos, so carry umbrella."
+   }
+  ]
+ },
+ "live_events": [],
+ "ticker": [
+  "Dangote cuts petrol loading price to N1,054 a litre, second cut in three days",
+  "NNPC and NMDPRA sign deal for national petrol reserve; Suleja is the pilot site",
+  "Christmas travel: train fares half price until 18 January",
+  "Today: Arsenal v Man United 5:30pm WAT; Rivers United v Enyimba 4pm",
+  "Tonight: Atalanta v Napoli 8:45pm, Deportivo v Real Madrid 9pm WAT",
+  "Saturday: Liverpool 2-1 Spurs, Man City 2-1 Hull, Barcelona 3-0 Real Sociedad",
+  "Detty December: Asake's Future Fest and Brandy's House of R&B tonight in Lagos",
+  "On PlayMode 24 today: Sports Weekend from 2pm, PlayMode Prime 5 to 8pm, the 8pm movie"
+ ]
+}
