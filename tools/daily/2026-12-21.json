@@ -1,0 +1,470 @@
+{
+ "date": "2026-12-21",
+ "weather": {
+  "Lagos": [
+   [
+    1,
+    51
+   ],
+   [
+    32,
+    33
+   ],
+   [
+    27,
+    27
+   ],
+   [
+    73,
+    12
+   ]
+  ],
+  "Abuja": [
+   [
+    2,
+    0
+   ],
+   [
+    34,
+    35
+   ],
+   [
+    24,
+    25
+   ],
+   [
+    0,
+    0
+   ]
+  ],
+  "Onitsha": [
+   [
+    0,
+    0
+   ],
+   [
+    35,
+    36
+   ],
+   [
+    23,
+    24
+   ],
+   [
+    0,
+    0
+   ]
+  ],
+  "Port Harcourt": [
+   [
+    0,
+    1
+   ],
+   [
+    36,
+    36
+   ],
+   [
+    25,
+    25
+   ],
+   [
+    14,
+    8
+   ]
+  ],
+  "Enugu": [
+   [
+    0,
+    0
+   ],
+   [
+    36,
+    36
+   ],
+   [
+    22,
+    24
+   ],
+   [
+    0,
+    0
+   ]
+  ],
+  "Kano": [
+   [
+    3,
+    1
+   ],
+   [
+    30,
+    31
+   ],
+   [
+    15,
+    16
+   ],
+   [
+    0,
+    0
+   ]
+  ],
+  "Ibadan": [
+   [
+    0,
+    3
+   ],
+   [
+    34,
+    34
+   ],
+   [
+    23,
+    24
+   ],
+   [
+    0,
+    0
+   ]
+  ],
+  "Benin City": [
+   [
+    0,
+    1
+   ],
+   [
+    35,
+    35
+   ],
+   [
+    24,
+    25
+   ],
+   [
+    0,
+    0
+   ]
+  ]
+ },
+ "weather_say": [
+  "Good morning, it's Monday the twenty-first of December. Here is your PlayMode weather across Nigeria.",
+  "Today, Lagos has a good chance of a shower, with a high of thirty-two degrees. Port Harcourt and Enugu are hottest at thirty-six, and Abuja reaches thirty-four.",
+  "Tomorrow is dry almost everywhere. Onitsha, Enugu and Port Harcourt reach thirty-six, Abuja thirty-five, Lagos thirty-three, and Kano stays cool at night.",
+  "Stay cool, drink plenty of water, and have a great week. Switch to your PlayMode."
+ ],
+ "news_clips": [],
+ "sports_clips": [],
+ "headlines": {
+  "big": "PLAYMODE HEADLINES",
+  "tag": "PLAYMODE NEWS",
+  "header": "PLAYMODE HEADLINES",
+  "sub": "The stories Nigeria is talking about today",
+  "date": "Monday 21 December 2026",
+  "outro": "News every day at 9am, noon and 6pm",
+  "say_intro": "Good morning, it's Monday the twenty-first of December. Here are your PlayMode headlines.",
+  "say_outro": "That's your PlayMode headlines for this Monday. Switch to your PlayMode.",
+  "cards": [
+   {
+    "kicker": "Lagos",
+    "title": "Probe ordered into FESTAC gas blast",
+    "when": "Saturday, Amuwo Odofin",
+    "body": "A blast at a gas station near First Gate injured six people and damaged 42 cars. Governor Sanwo-Olu ordered an investigation and stricter safety checks.",
+    "cta": "",
+    "source": "Source: Premium Times",
+    "say": "Governor Sanwo-Olu has ordered an investigation into Saturday's gas station explosion in FESTAC. Six people were injured, and emergency officials say no one died."
+   },
+   {
+    "kicker": "Election 2027",
+    "title": "INEC promotes 5,022 staff",
+    "when": "Ahead of 16 January",
+    "body": "INEC says preparations for the 2027 polls are intensifying. It also says over four million invalid entries were removed from the voters' register.",
+    "cta": "",
+    "source": "Source: The Guardian",
+    "say": "The electoral commission has promoted more than five thousand staff as preparations for next month's general election intensify. It says over four million invalid entries were removed from the register."
+   },
+   {
+    "kicker": "Diaspora",
+    "title": "New consulates for Houston, Chicago",
+    "when": "Announced this week",
+    "body": "President Tinubu approved two new Nigerian consulates in the United States, after a long call from Nigerians living in the South and Mid-West.",
+    "cta": "",
+    "source": "Source: Premium Times",
+    "say": "Nigerians in America will get two new consulates, in Houston and Chicago. The Foreign Affairs ministry says consular services across the United States will be expanded."
+   },
+   {
+    "kicker": "Travel",
+    "title": "Christmas flights get pricey",
+    "when": "Peak days 21 to 27 Dec",
+    "body": "Some one-way Lagos to Anambra fares hit N410,500, and Lagos to Enugu tickets reach N311,000 this week, booking sites show.",
+    "cta": "",
+    "source": "Source: Legit.ng",
+    "say": "Flying home for Christmas is costly. Some one-way tickets from Lagos to Anambra have hit four hundred and ten thousand naira, and Lagos to Enugu up to three hundred and eleven thousand."
+   },
+   {
+    "kicker": "Money",
+    "title": "Naira steady before Christmas",
+    "when": "Friday close",
+    "body": "The official rate closed at N1,399 to the dollar. Street dealers sell at N1,530 and buy at N1,525.",
+    "cta": "",
+    "source": "Source: WithinNigeria",
+    "say": "The naira is steady going into Christmas week. The official rate closed at about one thousand, three hundred and ninety-nine naira to the dollar, and street dealers sell at one thousand, five hundred and thirty."
+   },
+   {
+    "kicker": "Football",
+    "title": "Arsenal beat Man United 3-2",
+    "when": "Sunday, Emirates",
+    "body": "Kai Havertz was among the scorers as leaders Arsenal moved six points clear. The defeat leaves Manchester United bottom of the table.",
+    "cta": "",
+    "source": "Source: Sky Sports, Naija News",
+    "say": "Arsenal beat Manchester United three-two to go six points clear at the top. United are now bottom of the Premier League."
+   }
+  ]
+ },
+ "sports": {
+  "big": "PLAYMODE SPORTS",
+  "tag": "PLAYMODE SPORTS",
+  "header": "PLAYMODE SPORTS",
+  "sub": "Fixtures, results and the big sports stories",
+  "date": "Monday 21 December 2026",
+  "outro": "Sports Desk daily at 4pm, Sports Weekend from 2pm",
+  "say_intro": "Good morning, it's Monday the twenty-first of December. Here is your PlayMode sports.",
+  "say_outro": "That's your PlayMode sports. Catch Sports Desk at four p.m. Switch to your PlayMode.",
+  "cards": [
+   {
+    "kicker": "Tonight",
+    "title": "Chelsea v Aston Villa",
+    "when": "Today, 9pm WAT",
+    "body": "Chelsea host Aston Villa at Stamford Bridge in the last Premier League game before the Boxing Day round.",
+    "cta": "",
+    "source": "Source: Football Web Pages, Sky Sports",
+    "say": "Tonight, Chelsea host Aston Villa at Stamford Bridge. Kick-off is at nine p.m."
+   },
+   {
+    "kicker": "Premier League",
+    "title": "Arsenal six clear, United bottom",
+    "when": "Sunday",
+    "body": "Arsenal won 3-2 against Man United to reach 37 points. City are second on 31, Brighton beat Ipswich 4-0, and Ipswich sacked Gary O'Neil.",
+    "cta": "",
+    "source": "Source: Sky Sports",
+    "say": "Arsenal beat Manchester United three-two and lead by six points. Brighton thrashed Ipswich four-nil, and Ipswich have sacked their manager, Gary O'Neil."
+   },
+   {
+    "kicker": "Europe",
+    "title": "Mbappe double for Real Madrid",
+    "when": "Sunday",
+    "body": "Kylian Mbappe scored twice and Jude Bellingham added a third as Real won 3-0 at Deportivo. Atalanta drew 2-2 with Napoli.",
+    "cta": "",
+    "source": "Source: TVC News, beIN Sports",
+    "say": "Kylian Mbappe scored twice as Real Madrid won three-nil at Deportivo. In Italy, Atalanta came back twice to draw two-all with Napoli."
+   },
+   {
+    "kicker": "NPFL",
+    "title": "Rivers United join title race",
+    "when": "Sunday",
+    "body": "Temple Thankgod scored early as Rivers beat Enyimba 1-0. Kano Pillars won 1-0 at Rangers. Rangers and Rivers both have 35 points.",
+    "cta": "",
+    "source": "Source: Soccernet NG, Premium Times",
+    "say": "In the NPFL, Rivers United beat Enyimba one-nil, and Kano Pillars won at Enugu Rangers. Rangers and Rivers are level on thirty-five points."
+   },
+   {
+    "kicker": "Super Eagles",
+    "title": "Osimhen set to return in January",
+    "when": "From 17 January",
+    "body": "Galatasaray drew 1-1 with Alanyaspor but stay five points clear in Turkey. Osimhen, injured since November, is expected back for the restart.",
+    "cta": "",
+    "source": "Source: Legit.ng",
+    "say": "Victor Osimhen is expected back for Galatasaray when the Turkish league restarts on the seventeenth of January. The leaders are five points clear."
+   },
+   {
+    "kicker": "Boxing Day",
+    "title": "Big festive fixtures",
+    "when": "Sat 26 and Sun 27 Dec",
+    "body": "Saturday: Hull v Liverpool and Newcastle v Man City. Sunday: Man United v Nottingham Forest, then Crystal Palace v Arsenal.",
+    "cta": "",
+    "source": "Source: Football Web Pages",
+    "say": "After Christmas, Newcastle host Manchester City on Boxing Day, and on Sunday the leaders Arsenal visit Crystal Palace."
+   }
+  ]
+ },
+ "gospel_gist": {
+  "big": "GOSPEL GIST",
+  "tag": "PLAYMODE GOSPEL",
+  "header": "PLAYMODE GOSPEL GIST",
+  "sub": "Church news, events and gist from across Nigeria",
+  "date": "Monday 21 December 2026",
+  "outro": "PlayMode Gospel, daily on PlayMode 24",
+  "say_intro": "Good morning, it's Monday the twenty-first of December. Here is your PlayMode Gospel Gist.",
+  "say_outro": "That's your Gospel Gist. Have a blessed Christmas week. Switch to your PlayMode.",
+  "cards": [
+   {
+    "kicker": "Evangelism",
+    "title": "RCCG Let's Go A Fishing",
+    "when": "22 to 27 Dec",
+    "body": "The Redeemed Church's Christmas evangelism week starts tomorrow, with members taking the gospel into communities across the country.",
+    "cta": "",
+    "source": "Source: WithinNigeria",
+    "say": "The Redeemed Christian Church of God begins its Let's Go A Fishing evangelism week tomorrow. It runs until the twenty-seventh of December."
+   },
+   {
+    "kicker": "Retreat",
+    "title": "Deeper Life December Retreat",
+    "when": "24 to 28 Dec",
+    "body": "Lagos worshippers meet at the conference centre on the Lagos-Ibadan Expressway, with other retreat centres across the country.",
+    "cta": "",
+    "source": "Source: WithinNigeria",
+    "say": "The Deeper Life global December retreat runs from Christmas Eve to the twenty-eighth. Lagos worshippers gather on the Lagos Ibadan Expressway."
+   },
+   {
+    "kicker": "Christmas Eve",
+    "title": "Christ Embassy Praise Service",
+    "when": "Thu 24 Dec",
+    "body": "Christ Embassy holds its Christmas Eve Praise Service, followed by a Sons of Ministry conference from 27 to 29 December.",
+    "cta": "",
+    "source": "Source: WithinNigeria",
+    "say": "Christ Embassy holds its Christmas Eve Praise Service on Thursday, followed by its Sons of Ministry conference from the twenty-seventh."
+   },
+   {
+    "kicker": "Ministers",
+    "title": "Young Ministers Retreat",
+    "when": "26 to 30 Dec, Redemption City",
+    "body": "The RCCG Young Ministers Retreat holds at the Old Auditorium, Redemption City, Ogun State, after Christmas.",
+    "cta": "",
+    "source": "Source: City People",
+    "say": "After Christmas, the Young Ministers Retreat holds at Redemption City in Ogun State, from the twenty-sixth to the thirtieth of December."
+   },
+   {
+    "kicker": "Crossover",
+    "title": "Watchnight services announced",
+    "when": "Thu 31 Dec",
+    "body": "KICC holds its watchnight service from 6pm at the Prayer Dome, Lagos. Daystar's New Year's Eve service runs 6pm to 9pm and online.",
+    "cta": "",
+    "source": "Source: WithinNigeria",
+    "say": "Planning your crossover? Kingsway International Christian Centre starts its watchnight service at six p.m., and Daystar holds its New Year's Eve service from six to nine."
+   }
+  ]
+ },
+ "vibe_gist": {
+  "big": "THE VIBE HQ GIST",
+  "tag": "THE VIBE HQ",
+  "header": "THE VIBE HQ GIST",
+  "sub": "What Nigeria is talking about on X, Google and TikTok",
+  "date": "Monday 21 December 2026",
+  "outro": "The Vibe HQ, every day on PlayMode 24",
+  "say_intro": "Hey hey, it's Monday the twenty-first of December. Welcome to The Vibe HQ Gist.",
+  "say_outro": "That's the gist for today. Stay on the vibe. Switch to your PlayMode.",
+  "cards": [
+   {
+    "kicker": "Tonight",
+    "title": "Lauryn Hill lands in Lagos",
+    "when": "Mon 21 Dec, Ilubirin",
+    "body": "Lauryn Hill headlines Detty December Fest tonight, joined by Wyclef Jean, YG Marley and Zion Marley.",
+    "cta": "",
+    "source": "Source: Pulse Nigeria",
+    "say": "Tonight, Lauryn Hill headlines Detty December Fest in Lagos, with Wyclef Jean, Y G Marley and Zion Marley."
+   },
+   {
+    "kicker": "Rhythm Unplugged",
+    "title": "Lil Baby and Kehlani tonight",
+    "when": "Mon 21 Dec, Eko Convention Centre",
+    "body": "Rhythm Unplugged brings Lil Baby, Kehlani and Yung Miami to Victoria Island tonight.",
+    "cta": "",
+    "source": "Source: Pulse Nigeria, Lagos Arena Guide",
+    "say": "Lil Baby and Kehlani are in Lagos tonight for Rhythm Unplugged at the Eko Convention Centre."
+   },
+   {
+    "kicker": "ICONIQ Fest",
+    "title": "Oxlade, Ruger, Mr P back to back",
+    "when": "21 to 23 Dec, Lekki Coliseum",
+    "body": "Oxlade plays Plug The Ox tonight, Ruger takes Tuesday, and Mr P closes on Wednesday with four cars to give away.",
+    "cta": "",
+    "source": "Source: Legit.ng",
+    "say": "Oxlade performs tonight at ICONIQ Fest in Lekki. Ruger is on Tuesday, and Mr P closes on Wednesday, with four cars to give away to fans."
+   },
+   {
+    "kicker": "Flytime Fest",
+    "title": "Latto opens Flytime Fest",
+    "when": "Tue 22 Dec, Eko Convention Centre",
+    "body": "American rap star Latto and A Boogie wit da Hoodie lead day one of Flytime Fest tomorrow.",
+    "cta": "",
+    "source": "Source: Pulse Nigeria",
+    "say": "Flytime Fest kicks off tomorrow, with American stars Latto and A Boogie wit da Hoodie on day one."
+   },
+   {
+    "kicker": "Football talk",
+    "title": "Everyone's talking Man United",
+    "when": "Sunday",
+    "body": "United's 3-2 loss at Arsenal sent them to the bottom of the Premier League. Bruno Fernandes insists they will not go down.",
+    "cta": "",
+    "source": "Source: Sky Sports",
+    "say": "Football fans can't stop talking about Manchester United, who are bottom of the table after losing at Arsenal. Bruno Fernandes says they will not go down."
+   }
+  ]
+ },
+ "news_jollof": {
+  "big": "NEWS JOLLOF",
+  "tag": "AT 12",
+  "header": "NEWS JOLLOF AT 12",
+  "sub": "The gist wey matter, for Pidgin",
+  "date": "Monday 21 December 2026",
+  "outro": "News Jollof, every day for 12 noon on PlayMode 24",
+  "say_intro": "Good afternoon o! Na News Jollof at twelve, the gist wey matter today. Make we enter am!",
+  "say_outro": "Na so we go do am today. See you tomorrow for twelve. Switch to your PlayMode!",
+  "cards": [
+   {
+    "kicker": "Travel",
+    "title": "Flight ticket don cost well well",
+    "when": "This Christmas",
+    "body": "Ticket from Lagos to Anambra don reach N410,500 for some days. Lagos to Enugu fit reach N311,000.",
+    "cta": "",
+    "source": "Source: Legit.ng",
+    "say": "If you wan fly go village this Christmas, prepare your pocket o. Lagos to Anambra ticket don reach four hundred and ten thousand naira."
+   },
+   {
+    "kicker": "Money",
+    "title": "Dollar still dey N1,399",
+    "when": "Friday close",
+    "body": "Official rate na N1,399 for one dollar. For street, dem dey sell am N1,530.",
+    "cta": "",
+    "source": "Source: WithinNigeria",
+    "say": "Dollar never shift. Official rate na about one thousand, three hundred and ninety-nine naira, and for street dem dey sell am one thousand, five hundred and thirty."
+   },
+   {
+    "kicker": "Lagos",
+    "title": "Gas explode for FESTAC",
+    "when": "Saturday",
+    "body": "Six people wound, 42 motor spoil, but nobody die. Governor Sanwo-Olu don order make dem investigate am.",
+    "cta": "",
+    "source": "Source: Premium Times",
+    "say": "Gas station explode for FESTAC on Saturday. Six people wound, but nobody die. Governor Sanwo-Olu don order investigation."
+   },
+   {
+    "kicker": "Football",
+    "title": "Arsenal beat Man U 3-2",
+    "when": "Tonight, 9pm",
+    "body": "Man U don drop reach bottom of the table. Tonight, Chelsea go face Aston Villa by 9pm.",
+    "cta": "",
+    "source": "Source: Sky Sports",
+    "say": "Arsenal beat Man U three-two, and United don drop reach bottom of the table. Tonight, Chelsea go play Aston Villa by nine o'clock."
+   },
+   {
+    "kicker": "Weather",
+    "title": "Rain fit fall for Lagos today",
+    "when": "Today and tomorrow",
+    "body": "Lagos fit get small rain today. Port Harcourt and Enugu go hot reach 36 degrees. Tomorrow, everywhere go dry.",
+    "cta": "",
+    "source": "Source: Open-Meteo",
+    "say": "Rain fit fall for Lagos today, so carry umbrella. Port Harcourt and Enugu go hot reach thirty-six degrees."
+   }
+  ]
+ },
+ "live_events": [],
+ "ticker": [
+  "FESTAC gas blast: Sanwo-Olu orders probe; six injured, no deaths",
+  "INEC promotes 5,022 staff ahead of the 16 January elections",
+  "Arsenal 3-2 Man United: Gunners six clear, United bottom",
+  "Tonight: Chelsea v Aston Villa, 9pm WAT",
+  "Real Madrid win 3-0 at Deportivo; Rivers United beat Enyimba in the NPFL",
+  "Detty December tonight: Lauryn Hill, Lil Baby and Kehlani in Lagos",
+  "On PlayMode 24 today: Sports Desk at 4pm, PlayMode Prime 5 to 8pm, the 8pm movie"
+ ]
+}
