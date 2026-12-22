@@ -1,0 +1,470 @@
+{
+ "date": "2026-12-22",
+ "weather": {
+  "Lagos": [
+   [
+    51,
+    1
+   ],
+   [
+    32,
+    32
+   ],
+   [
+    28,
+    28
+   ],
+   [
+    67,
+    80
+   ]
+  ],
+  "Abuja": [
+   [
+    2,
+    0
+   ],
+   [
+    35,
+    35
+   ],
+   [
+    25,
+    25
+   ],
+   [
+    0,
+    0
+   ]
+  ],
+  "Onitsha": [
+   [
+    1,
+    51
+   ],
+   [
+    36,
+    35
+   ],
+   [
+    24,
+    26
+   ],
+   [
+    2,
+    2
+   ]
+  ],
+  "Port Harcourt": [
+   [
+    1,
+    51
+   ],
+   [
+    36,
+    36
+   ],
+   [
+    26,
+    26
+   ],
+   [
+    47,
+    86
+   ]
+  ],
+  "Enugu": [
+   [
+    0,
+    2
+   ],
+   [
+    36,
+    36
+   ],
+   [
+    24,
+    25
+   ],
+   [
+    0,
+    10
+   ]
+  ],
+  "Kano": [
+   [
+    3,
+    3
+   ],
+   [
+    30,
+    32
+   ],
+   [
+    16,
+    16
+   ],
+   [
+    0,
+    0
+   ]
+  ],
+  "Ibadan": [
+   [
+    3,
+    3
+   ],
+   [
+    34,
+    34
+   ],
+   [
+    24,
+    25
+   ],
+   [
+    0,
+    0
+   ]
+  ],
+  "Benin City": [
+   [
+    51,
+    51
+   ],
+   [
+    36,
+    36
+   ],
+   [
+    25,
+    26
+   ],
+   [
+    10,
+    8
+   ]
+  ]
+ },
+ "weather_say": [
+  "Good morning, it's Tuesday the twenty-second of December. Here is your PlayMode weather across Nigeria.",
+  "Today, Lagos may see some drizzle, with a high of thirty-two degrees. Onitsha, Enugu, Port Harcourt and Benin City are hottest at thirty-six, and Abuja reaches thirty-five.",
+  "Tomorrow, showers are likely in Lagos and Port Harcourt. Abuja stays dry at thirty-five degrees, and Kano is the coolest, with chilly nights around sixteen.",
+  "Carry an umbrella in the south, stay cool, and have a lovely day. Switch to your PlayMode."
+ ],
+ "news_clips": [],
+ "sports_clips": [],
+ "headlines": {
+  "big": "PLAYMODE HEADLINES",
+  "tag": "PLAYMODE NEWS",
+  "header": "PLAYMODE HEADLINES",
+  "sub": "The stories Nigeria is talking about today",
+  "date": "Tuesday 22 December 2026",
+  "outro": "News every day at 9am, noon and 6pm",
+  "say_intro": "Good morning, it's Tuesday the twenty-second of December. Here are your PlayMode headlines.",
+  "say_outro": "Those are your PlayMode headlines. News again at noon and six p.m. Switch to your PlayMode.",
+  "cards": [
+   {
+    "kicker": "Security",
+    "title": "FG shuts some Niger border points",
+    "when": "Announced Monday, Abuja",
+    "body": "Selected crossings with Niger are closed after thousands of migrants expelled from Niger arrived. A task force led by Immigration will manage their exit by 31 December.",
+    "cta": "",
+    "source": "Source: ICIR, Naija News",
+    "say": "The federal government has closed selected border crossings with Niger, after thousands of migrants expelled from Niger arrived in the north-east. A task force will manage their departure."
+   },
+   {
+    "kicker": "Holidays",
+    "title": "Three public holidays declared",
+    "when": "25 Dec, 28 Dec, 1 Jan",
+    "body": "The Interior Minister declared Friday 25 December, Monday 28 December for Boxing Day, and Friday 1 January 2027 as public holidays.",
+    "cta": "",
+    "source": "Source: Channels Television",
+    "say": "The federal government has declared Christmas Day, Monday the twenty-eighth for Boxing Day, and New Year's Day as public holidays."
+   },
+   {
+    "kicker": "Fuel",
+    "title": "Dangote cuts petrol depot price",
+    "when": "Latest cut, 17 Dec",
+    "body": "Dangote Refinery cut its gantry price to N1,054 a litre, down from N1,082. Some Abuja stations now sell between N1,179 and N1,240.",
+    "cta": "",
+    "source": "Source: PM News",
+    "say": "Dangote Refinery has cut its petrol depot price to one thousand and fifty-four naira a litre. Some Abuja filling stations now sell below one thousand, two hundred and fifty naira."
+   },
+   {
+    "kicker": "Borno",
+    "title": "Zulum presents 2027 budget",
+    "when": "Monday, Maiduguri",
+    "body": "Governor Babagana Zulum presented a budget estimate of N0.97 trillion for 2027 to the Borno State House of Assembly.",
+    "cta": "",
+    "source": "Source: Naija News",
+    "say": "Borno State Governor Babagana Zulum has presented a budget of almost one trillion naira for twenty twenty-seven to the State House of Assembly."
+   },
+   {
+    "kicker": "Football",
+    "title": "Pinnick joins Morocco 2030 council",
+    "when": "Announced Monday",
+    "body": "Former NFF president Amaju Pinnick has joined the advisory council of the Morocco 2030 Foundation, the NFF announced.",
+    "cta": "",
+    "source": "Source: Naija News",
+    "say": "Former Nigeria Football Federation president Amaju Pinnick has joined the advisory council of Morocco's twenty thirty World Cup foundation."
+   },
+   {
+    "kicker": "Premier League",
+    "title": "Ten-man Villa beat Chelsea 2-0",
+    "when": "Monday night",
+    "body": "Alysson scored twice as Aston Villa won at Stamford Bridge despite going down to ten men, in a chaotic London game.",
+    "cta": "",
+    "source": "Source: Sky Sports",
+    "say": "Aston Villa beat Chelsea two-nil at Stamford Bridge, with Alysson scoring twice, even after Villa were reduced to ten men."
+   }
+  ]
+ },
+ "sports": {
+  "big": "PLAYMODE SPORTS",
+  "tag": "PLAYMODE SPORTS",
+  "header": "PLAYMODE SPORTS",
+  "sub": "Fixtures, results and the big sports stories",
+  "date": "Tuesday 22 December 2026",
+  "outro": "Sports Desk daily at 4pm, Sports Weekend from 2pm",
+  "say_intro": "Good morning, it's Tuesday the twenty-second of December. Here is your PlayMode sports.",
+  "say_outro": "That's your PlayMode sports. Catch Sports Desk at four p.m. Switch to your PlayMode.",
+  "cards": [
+   {
+    "kicker": "Premier League",
+    "title": "Villa stun Chelsea 2-0",
+    "when": "Monday night",
+    "body": "Alysson struck twice as ten-man Aston Villa won at Stamford Bridge, the last Premier League game before Christmas.",
+    "cta": "",
+    "source": "Source: Sky Sports, Football Web Pages",
+    "say": "Aston Villa won two-nil at Chelsea, with Alysson scoring both goals, even after Villa went down to ten men."
+   },
+   {
+    "kicker": "Boxing Day",
+    "title": "Big games on Saturday",
+    "when": "Sat 26 Dec, WAT",
+    "body": "Villa v Leeds 1:30pm, Hull v Liverpool 6:30pm and Newcastle v Man City 9pm headline the Boxing Day round.",
+    "cta": "",
+    "source": "Source: Football Web Pages",
+    "say": "On Boxing Day, Aston Villa host Leeds at one thirty p.m., Hull face Liverpool at six thirty, and Newcastle take on Manchester City at nine p.m."
+   },
+   {
+    "kicker": "Sunday",
+    "title": "Arsenal at Crystal Palace",
+    "when": "Sun 27 Dec, WAT",
+    "body": "Coventry v Chelsea 3pm, Man United v Forest 5:30pm, then leaders Arsenal visit Crystal Palace at 8pm.",
+    "cta": "",
+    "source": "Source: Football Web Pages",
+    "say": "On Sunday, Coventry host Chelsea at three p.m., Manchester United face Forest at five thirty, and leaders Arsenal visit Crystal Palace at eight p.m."
+   },
+   {
+    "kicker": "Europe",
+    "title": "Juve win 3-0 in Rome",
+    "when": "Weekend results",
+    "body": "Juventus won 3-0 at Roma, Barcelona beat Real Sociedad 3-0 and Sevilla thrashed Racing 4-0 before the winter break.",
+    "cta": "",
+    "source": "Source: Football Web Pages",
+    "say": "At the weekend, Juventus won three-nil at Roma, Barcelona beat Real Sociedad three-nil, and Sevilla thrashed Racing four-nil."
+   },
+   {
+    "kicker": "Naija Stars Abroad",
+    "title": "Adams scores, Ilenikhena rescues",
+    "when": "Weekend",
+    "body": "Akor Adams scored for Venezia, but Akinsanmiro's Monza won 2-1. George Ilenikhena's late goal earned Al Ittihad a 4-4 draw.",
+    "cta": "",
+    "source": "Source: Soccernet NG, OwnGoal Nigeria",
+    "say": "Akor Adams scored for Venezia, but fellow Nigerian Ebenezer Akinsanmiro helped Monza win two-one. In Saudi Arabia, George Ilenikhena scored a late equaliser in a four-all thriller."
+   },
+   {
+    "kicker": "NPFL",
+    "title": "Rivers top at the break",
+    "when": "After matchday 18",
+    "body": "Rivers United lead on goal difference from Rangers, both on 35 points. Kano Pillars are third on 33 after winning in Enugu.",
+    "cta": "",
+    "source": "Source: The Guardian, allAfrica",
+    "say": "In the NPFL, Rivers United lead Enugu Rangers on goal difference, both on thirty-five points. Kano Pillars are close behind on thirty-three."
+   }
+  ]
+ },
+ "gospel_gist": {
+  "big": "GOSPEL GIST",
+  "tag": "PLAYMODE GOSPEL",
+  "header": "PLAYMODE GOSPEL GIST",
+  "sub": "Church news, events and gist from across Nigeria",
+  "date": "Tuesday 22 December 2026",
+  "outro": "PlayMode Gospel, daily on PlayMode 24",
+  "say_intro": "Good morning, it's Tuesday the twenty-second of December. Here is your PlayMode Gospel Gist.",
+  "say_outro": "That's your Gospel Gist. Have a blessed Christmas week. Switch to your PlayMode.",
+  "cards": [
+   {
+    "kicker": "Starts today",
+    "title": "RCCG Let's Go A Fishing",
+    "when": "22 to 27 Dec",
+    "body": "The Redeemed Church's Christmas evangelism week begins today, taking the gospel into communities beyond church buildings.",
+    "cta": "",
+    "source": "Source: WithinNigeria",
+    "say": "The Redeemed Christian Church of God begins its Let's Go A Fishing week today, taking the gospel into communities until the twenty-seventh."
+   },
+   {
+    "kicker": "Church gist",
+    "title": "'A blessed December'",
+    "when": "This week, Abuja",
+    "body": "Pastor Sarah Omakwu of Family Worship Centre rejected the phrase Detty December, calling the season a time of purity, joy and goodwill.",
+    "cta": "",
+    "source": "Source: Leadership",
+    "say": "Pastor Sarah Omakwu of Family Worship Centre, Abuja, says there is no dirty December, only a blessed December, full of joy and goodwill."
+   },
+   {
+    "kicker": "Retreat",
+    "title": "Deeper Life December Retreat",
+    "when": "24 to 28 Dec",
+    "body": "Lagos worshippers gather at the conference centre on the Lagos-Ibadan Expressway, with other centres across the country.",
+    "cta": "",
+    "source": "Source: WithinNigeria",
+    "say": "The Deeper Life December Retreat runs from the twenty-fourth to the twenty-eighth, at the Lagos-Ibadan Expressway centre and across the country."
+   },
+   {
+    "kicker": "Christmas Eve",
+    "title": "Christ Embassy Praise Service",
+    "when": "Thu 24 Dec",
+    "body": "Christ Embassy holds its Christmas Eve Praise Service, then a Sons of Ministry conference from 27 to 29 December.",
+    "cta": "",
+    "source": "Source: WithinNigeria",
+    "say": "Christ Embassy holds its Christmas Eve Praise Service on Thursday, followed by the Sons of Ministry conference after Christmas."
+   },
+   {
+    "kicker": "Crossover",
+    "title": "Watchnight plans are out",
+    "when": "Thu 31 Dec",
+    "body": "KICC holds its watchnight from 6pm at the Prayer Dome, Lagos. Daystar's New Year's Eve service runs 6pm to 9pm and online.",
+    "cta": "",
+    "source": "Source: WithinNigeria",
+    "say": "For the crossover, KICC holds its watchnight from six p.m. at the Prayer Dome, and Daystar's New Year's Eve service runs from six to nine p.m."
+   }
+  ]
+ },
+ "vibe_gist": {
+  "big": "THE VIBE HQ GIST",
+  "tag": "THE VIBE HQ",
+  "header": "THE VIBE HQ GIST",
+  "sub": "What Nigeria is talking about on X, Google and TikTok",
+  "date": "Tuesday 22 December 2026",
+  "outro": "The Vibe HQ, every day on PlayMode 24",
+  "say_intro": "Hey hey, it's Tuesday the twenty-second of December. Here's your Vibe HQ gist, what Nigeria is talking about today.",
+  "say_outro": "That's the gist for today. Stay with the vibe. Switch to your PlayMode.",
+  "cards": [
+   {
+    "kicker": "Tonight",
+    "title": "Latto opens Flytime Fest",
+    "when": "Tue 22 Dec, Eko Convention Centre",
+    "body": "American rap stars Latto and A Boogie wit da Hoodie lead day one, with Flytime running until Christmas Eve.",
+    "cta": "",
+    "source": "Source: EURweb, Lagos Arena Guide",
+    "say": "Flytime Fest opens tonight at Eko Convention Centre, with American rap stars Latto and A Boogie wit da Hoodie leading day one."
+   },
+   {
+    "kicker": "Tonight",
+    "title": "Ruger takes Lekki Coliseum",
+    "when": "Tue 22 Dec, Lekki",
+    "body": "Ruger headlines his ICONIQ Fest night tonight, and Mr P closes the run on Wednesday with his Thank You concert.",
+    "cta": "",
+    "source": "Source: Lagos Arena Guide",
+    "say": "Ruger headlines his concert at the Lekki Coliseum tonight, and Mr P takes the stage tomorrow night."
+   },
+   {
+    "kicker": "Wednesday",
+    "title": "The Cavemen and Lagbaja",
+    "when": "Wed 23 Dec, Lekki",
+    "body": "AfroJazz Fest brings highlife band The Cavemen and the masked legend Lagbaja to Amore Gardens.",
+    "cta": "",
+    "source": "Source: Lagos Arena Guide",
+    "say": "Tomorrow, AfroJazz Fest brings The Cavemen and the masked legend Lagbaja together at Amore Gardens in Lekki."
+   },
+   {
+    "kicker": "Boxing Day",
+    "title": "Adekunle Gold, with orchestra",
+    "when": "Sat 26 Dec, Iganmu",
+    "body": "Adekunle Gold plays The Greatest Showman with the MUSON Orchestra at the Wole Soyinka Centre, 6pm to 11pm.",
+    "cta": "",
+    "source": "Source: Lagos Arena Guide",
+    "say": "On Boxing Day, Adekunle Gold performs with the MUSON Orchestra at the Wole Soyinka Centre in Iganmu."
+   },
+   {
+    "kicker": "Trending on Google",
+    "title": "Everyone's searching Chelsea v Villa",
+    "when": "Monday night",
+    "body": "Over 50,000 Google searches in Nigeria followed Villa's 2-0 win at Chelsea, where Alysson scored twice.",
+    "cta": "",
+    "source": "Source: Google Trends, Sky Sports",
+    "say": "Chelsea versus Aston Villa is top of Google searches in Nigeria, after Villa won two-nil with two goals from Alysson."
+   }
+  ]
+ },
+ "news_jollof": {
+  "big": "NEWS JOLLOF",
+  "tag": "AT 12",
+  "header": "NEWS JOLLOF AT 12",
+  "sub": "The gist wey matter, for Pidgin",
+  "date": "Tuesday 22 December 2026",
+  "outro": "News Jollof, every day for 12 noon on PlayMode 24",
+  "say_intro": "Good afternoon o! Na News Jollof at twelve, the gist wey matter today. Make we enter am!",
+  "say_outro": "Na so we see am for today. News Jollof go come back tomorrow. Switch to your PlayMode!",
+  "cards": [
+   {
+    "kicker": "Holiday",
+    "title": "Christmas holiday don land",
+    "when": "25 Dec, 28 Dec, 1 Jan",
+    "body": "Government don declare Friday 25 and Monday 28 December, plus 1 January, as public holiday.",
+    "cta": "",
+    "source": "Source: Channels Television",
+    "say": "Government don declare holiday! Christmas Day, Monday twenty-eight for Boxing Day, and New Year Day. Make una enjoy am well."
+   },
+   {
+    "kicker": "Fuel",
+    "title": "Dangote don reduce fuel price",
+    "when": "Latest, 17 Dec",
+    "body": "Dangote cut depot price to N1,054 per litre. Some filling station for Abuja dey sell N1,179 to N1,240.",
+    "cta": "",
+    "source": "Source: PM News",
+    "say": "Dangote don reduce fuel depot price to one thousand and fifty-four naira. Some filling station for Abuja don drop their price too."
+   },
+   {
+    "kicker": "Border",
+    "title": "Some Niger border don close",
+    "when": "From Monday",
+    "body": "Government close some border with Niger because many people wey Niger pursue don enter. Dem must comot by 31 December.",
+    "cta": "",
+    "source": "Source: ICIR",
+    "say": "Government don close some border with Niger Republic. Plenty people wey Niger pursue comot don enter, and dem go leave before December thirty-one."
+   },
+   {
+    "kicker": "Ball",
+    "title": "Villa beat Chelsea 2-0",
+    "when": "Monday night",
+    "body": "Even with ten men, Villa beat Chelsea for London. Boxing Day match go start Saturday, 1:30pm.",
+    "cta": "",
+    "source": "Source: Sky Sports",
+    "say": "Aston Villa beat Chelsea two-nil, even with ten men. Boxing Day match dey come Saturday, from one thirty p.m."
+   },
+   {
+    "kicker": "Weather",
+    "title": "Rain fit fall for Lagos",
+    "when": "Today and tomorrow",
+    "body": "Lagos fit get small rain today and tomorrow. Port Harcourt rain go strong tomorrow. Onitsha and Enugu go hot reach 36.",
+    "cta": "",
+    "source": "Source: Open-Meteo",
+    "say": "Lagos fit get small rain today and tomorrow, so carry umbrella. Onitsha, Enugu and Port Harcourt go hot reach thirty-six degrees."
+   }
+  ]
+ },
+ "live_events": [],
+ "ticker": [
+  "FG closes selected Nigeria-Niger border crossings; migrants to leave by 31 December",
+  "Public holidays: Friday 25 December, Monday 28 December and Friday 1 January",
+  "Dangote cuts petrol depot price to N1,054 a litre",
+  "Ten-man Aston Villa win 2-0 at Chelsea",
+  "Boxing Day: Newcastle v Man City, 9pm WAT; Sunday: Palace v Arsenal, 8pm WAT",
+  "Tonight in Lagos: Latto opens Flytime Fest; Ruger at Lekki Coliseum",
+  "On PlayMode 24 today: Sports Desk at 4pm, PlayMode Prime 5 to 8pm, the 8pm movie"
+ ]
+}
