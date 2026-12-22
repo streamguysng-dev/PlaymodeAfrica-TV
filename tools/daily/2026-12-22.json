@@ -210,7 +210,7 @@
     "say": "Former Nigeria Football Federation president Amaju Pinnick has joined the advisory council of Morocco's twenty thirty World Cup foundation."
    },
    {
-    "kicker": "Premier League",
+    "kicker": "Result",
     "title": "Ten-man Villa beat Chelsea 2-0",
     "when": "Monday night",
     "body": "Alysson scored twice as Aston Villa won at Stamford Bridge despite going down to ten men, in a chaotic London game.",
@@ -231,7 +231,7 @@
   "say_outro": "That's your PlayMode sports. Catch Sports Desk at four p.m. Switch to your PlayMode.",
   "cards": [
    {
-    "kicker": "Premier League",
+    "kicker": "Result",
     "title": "Villa stun Chelsea 2-0",
     "when": "Monday night",
     "body": "Alysson struck twice as ten-man Aston Villa won at Stamford Bridge, the last Premier League game before Christmas.",
@@ -267,7 +267,7 @@
     "say": "At the weekend, Juventus won three-nil at Roma, Barcelona beat Real Sociedad three-nil, and Sevilla thrashed Racing four-nil."
    },
    {
-    "kicker": "Naija Stars Abroad",
+    "kicker": "Abroad",
     "title": "Adams scores, Ilenikhena rescues",
     "when": "Weekend",
     "body": "Akor Adams scored for Venezia, but Akinsanmiro's Monza won 2-1. George Ilenikhena's late goal earned Al Ittihad a 4-4 draw.",
@@ -324,7 +324,7 @@
     "say": "The Deeper Life December Retreat runs from the twenty-fourth to the twenty-eighth, at the Lagos-Ibadan Expressway centre and across the country."
    },
    {
-    "kicker": "Christmas Eve",
+    "kicker": "Thursday",
     "title": "Christ Embassy Praise Service",
     "when": "Thu 24 Dec",
     "body": "Christ Embassy holds its Christmas Eve Praise Service, then a Sons of Ministry conference from 27 to 29 December.",
@@ -390,7 +390,7 @@
     "say": "On Boxing Day, Adekunle Gold performs with the MUSON Orchestra at the Wole Soyinka Centre in Iganmu."
    },
    {
-    "kicker": "Trending on Google",
+    "kicker": "Trending",
     "title": "Everyone's searching Chelsea v Villa",
     "when": "Monday night",
     "body": "Over 50,000 Google searches in Nigeria followed Villa's 2-0 win at Chelsea, where Alysson scored twice.",
