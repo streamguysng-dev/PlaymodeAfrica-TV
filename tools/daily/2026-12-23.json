@@ -1,0 +1,480 @@
+{
+ "date": "2026-12-23",
+ "weather": {
+  "Lagos": [
+   [
+    51,
+    51
+   ],
+   [
+    32,
+    32
+   ],
+   [
+    28,
+    28
+   ],
+   [
+    84,
+    92
+   ]
+  ],
+  "Abuja": [
+   [
+    0,
+    3
+   ],
+   [
+    35,
+    34
+   ],
+   [
+    25,
+    24
+   ],
+   [
+    0,
+    0
+   ]
+  ],
+  "Onitsha": [
+   [
+    3,
+    53
+   ],
+   [
+    35,
+    35
+   ],
+   [
+    25,
+    26
+   ],
+   [
+    12,
+    45
+   ]
+  ],
+  "Port Harcourt": [
+   [
+    53,
+    80
+   ],
+   [
+    36,
+    33
+   ],
+   [
+    26,
+    25
+   ],
+   [
+    90,
+    98
+   ]
+  ],
+  "Enugu": [
+   [
+    51,
+    53
+   ],
+   [
+    36,
+    34
+   ],
+   [
+    24,
+    25
+   ],
+   [
+    10,
+    33
+   ]
+  ],
+  "Kano": [
+   [
+    3,
+    3
+   ],
+   [
+    32,
+    33
+   ],
+   [
+    17,
+    17
+   ],
+   [
+    0,
+    0
+   ]
+  ],
+  "Ibadan": [
+   [
+    51,
+    3
+   ],
+   [
+    34,
+    34
+   ],
+   [
+    24,
+    25
+   ],
+   [
+    0,
+    4
+   ]
+  ],
+  "Benin City": [
+   [
+    51,
+    51
+   ],
+   [
+    36,
+    34
+   ],
+   [
+    26,
+    26
+   ],
+   [
+    6,
+    28
+   ]
+  ]
+ },
+ "weather_say": [
+  "Good morning, it's Wednesday the twenty-third of December. Here is your PlayMode weather across Nigeria.",
+  "Today, Port Harcourt, Enugu and Benin City are hottest at thirty-six degrees, with rain likely in Port Harcourt and Lagos. Abuja stays sunny at thirty-five.",
+  "Tomorrow, showers are likely in Port Harcourt and Lagos. Onitsha is hottest at thirty-five, Abuja stays dry, and Kano nights stay cool at seventeen degrees.",
+  "Keep an umbrella close in the south, stay cool, and have a lovely day. Switch to your PlayMode."
+ ],
+ "news_clips": [],
+ "sports_clips": [],
+ "headlines": {
+  "big": "PLAYMODE HEADLINES",
+  "tag": "PLAYMODE NEWS",
+  "header": "PLAYMODE HEADLINES",
+  "sub": "The stories Nigeria is talking about today",
+  "date": "Wednesday 23 December 2026",
+  "outro": "News every day at 9am, noon and 6pm",
+  "say_intro": "Good morning, it's Wednesday the twenty-third of December. Here are your PlayMode headlines.",
+  "say_outro": "Those are your PlayMode headlines. News again at noon and six p.m. Switch to your PlayMode.",
+  "cards": [
+   {
+    "kicker": "Fuel",
+    "title": "Dangote raises petrol depot price",
+    "when": "Effective 21-22 Dec",
+    "body": "Dangote's gantry price rose by N24 to N1,100 a litre, reversing earlier cuts, as crude oil climbed back above 90 dollars a barrel.",
+    "cta": "",
+    "source": "Source: Leadership, Legit.ng",
+    "say": "Dangote Refinery has raised its petrol depot price to one thousand, one hundred naira a litre, as world crude prices climbed back above ninety dollars."
+   },
+   {
+    "kicker": "Security",
+    "title": "FG sanctions terror financiers",
+    "when": "Announced Tuesday, Abuja",
+    "body": "The Nigeria Sanctions Committee named seven people and four firms linked to Ansaru, IPOB/ESN and ISWAP. Their funds must be frozen.",
+    "cta": "",
+    "source": "Source: Channels Television",
+    "say": "The Nigeria Sanctions Committee has named seven people and four companies accused of financing armed groups. Banks have been told to freeze their funds."
+   },
+   {
+    "kicker": "Budget",
+    "title": "2027 budget comes on Tuesday",
+    "when": "Tue 29 Dec, 1pm",
+    "body": "President Tinubu will present the 2027 Appropriation Bill to a joint sitting of the National Assembly in Abuja.",
+    "cta": "",
+    "source": "Source: Naija News, Arise News",
+    "say": "President Tinubu will present the twenty twenty-seven budget to a joint sitting of the National Assembly next Tuesday, the twenty-ninth of December, at one p.m."
+   },
+   {
+    "kicker": "Borders",
+    "title": "Talks on moving migrants",
+    "when": "North-East",
+    "body": "After closing some Niger border points, the FG says expelled migrants are held at set locations and is discussing moving about 13,000 to Chad.",
+    "cta": "",
+    "source": "Source: Naija News, Legit.ng",
+    "say": "The federal government says migrants expelled from Niger are being kept at designated locations, and it is in talks about relocating around thirteen thousand of them to Chad."
+   },
+   {
+    "kicker": "Holidays",
+    "title": "Christmas holidays are near",
+    "when": "25 Dec, 28 Dec, 1 Jan",
+    "body": "Friday 25 December, Monday 28 December and Friday 1 January are public holidays, the Federal Government says.",
+    "cta": "",
+    "source": "Source: Vanguard",
+    "say": "A reminder: Christmas Day on Friday, Monday the twenty-eighth, and New Year's Day are all public holidays."
+   },
+   {
+    "kicker": "Football",
+    "title": "Lazio win the Italian Super Cup",
+    "when": "Tuesday night, Milan",
+    "body": "Gustav Isaksen scored twice as Lazio beat Inter 2-1, giving Nigeria's Fisayo Dele-Bashiru his first major club trophy.",
+    "cta": "",
+    "source": "Source: Yahoo Sports, AllNigeriaSoccer",
+    "say": "Lazio beat Inter two-one to win the Italian Super Cup, and Nigeria's Fisayo Dele-Bashiru celebrates his first major club trophy."
+   }
+  ]
+ },
+ "sports": {
+  "big": "PLAYMODE SPORTS",
+  "tag": "PLAYMODE SPORTS",
+  "header": "PLAYMODE SPORTS",
+  "sub": "Fixtures, results and the big sports stories",
+  "date": "Wednesday 23 December 2026",
+  "outro": "Sports Desk daily at 4pm, Sports Weekend from 2pm",
+  "say_intro": "Good morning, it's Wednesday the twenty-third of December. Here is your PlayMode sports.",
+  "say_outro": "That's your PlayMode sports. Catch Sports Desk at four p.m. Switch to your PlayMode.",
+  "cards": [
+   {
+    "kicker": "Super Cup",
+    "title": "Lazio beat Inter 2-1",
+    "when": "Tuesday night",
+    "body": "Isaksen struck twice at San Siro before Djed Spence pulled one back. Dele-Bashiru lifts his first big trophy with Lazio.",
+    "cta": "",
+    "source": "Source: Yahoo Sports, AllNigeriaSoccer",
+    "say": "Lazio won the Italian Super Cup, beating Inter two-one with two goals from Gustav Isaksen. It is a first major trophy for Nigeria's Fisayo Dele-Bashiru."
+   },
+   {
+    "kicker": "Boxing Day",
+    "title": "Newcastle v Man City at 9pm",
+    "when": "Sat 26 Dec, WAT",
+    "body": "Villa v Leeds 1:30pm, four games at 4pm, Hull v Liverpool 6:30pm, then Newcastle host Man City at 9pm.",
+    "cta": "",
+    "source": "Source: Premier League",
+    "say": "On Boxing Day, Villa host Leeds at one thirty p.m., Hull face Liverpool at six thirty, and Newcastle take on Manchester City at nine p.m."
+   },
+   {
+    "kicker": "Sunday",
+    "title": "Palace v Arsenal at 8pm",
+    "when": "Sun 27 Dec, WAT",
+    "body": "Coventry v Chelsea 3pm and Man United v Forest 5:30pm, before Arsenal visit Crystal Palace at 8pm.",
+    "cta": "",
+    "source": "Source: Premier League",
+    "say": "On Sunday, Coventry host Chelsea at three p.m., Manchester United face Forest at five thirty, and Arsenal visit Crystal Palace at eight p.m."
+   },
+   {
+    "kicker": "Midweek",
+    "title": "Villa v Liverpool next Wednesday",
+    "when": "29-30 Dec, WAT",
+    "body": "Everton v Man City is Tuesday at 9:15pm. On Wednesday, Villa host Liverpool and Ipswich host Chelsea, both 9:15pm.",
+    "cta": "",
+    "source": "Source: Premier League",
+    "say": "Next Tuesday, Everton host Manchester City at nine fifteen p.m. On Wednesday, Villa face Liverpool and Ipswich play Chelsea, also at nine fifteen."
+   },
+   {
+    "kicker": "NPFL",
+    "title": "NPFL back on Monday",
+    "when": "Mon 28 Dec",
+    "body": "Matchday 19 moves from 30 to 28 December. Rivers United lead Rangers on goal difference, both on 35 points.",
+    "cta": "",
+    "source": "Source: Africa Top Sports, The Guardian",
+    "say": "The NPFL returns on Monday the twenty-eighth, two days earlier than planned. Rivers United lead Enugu Rangers on goal difference."
+   },
+   {
+    "kicker": "Abroad",
+    "title": "Nwaiwu sets Super Lig record",
+    "when": "This week",
+    "body": "Trabzonspor's Chibuike Nwaiwu is now the most valuable defender in Turkey's Super Lig, and Andrew Fasanya signed a new Aberdeen deal.",
+    "cta": "",
+    "source": "Source: AllNigeriaSoccer, Afrik-Foot",
+    "say": "Super Eagles defender Chibuike Nwaiwu is now the most valuable defender in Turkey, and teenager Andrew Fasanya has signed a new contract at Aberdeen."
+   }
+  ]
+ },
+ "gospel_gist": {
+  "big": "GOSPEL GIST",
+  "tag": "PLAYMODE GOSPEL",
+  "header": "PLAYMODE GOSPEL GIST",
+  "sub": "Church news, events and gist from across Nigeria",
+  "date": "Wednesday 23 December 2026",
+  "outro": "PlayMode Gospel, daily on PlayMode 24",
+  "say_intro": "Good morning, it's Wednesday the twenty-third of December. Here is your PlayMode Gospel Gist.",
+  "say_outro": "That's your Gospel Gist. Have a blessed Christmas. Switch to your PlayMode.",
+  "cards": [
+   {
+    "kicker": "Christmas word",
+    "title": "'You have not failed Christmas'",
+    "when": "This week",
+    "body": "African Church Archbishop Peter Ogunmuyiwa urged simple, generous celebration: if you cannot afford new clothes, you have not failed Christmas.",
+    "cta": "",
+    "source": "Source: The Guardian",
+    "say": "Archbishop Peter Ogunmuyiwa says celebrate simply and generously. If you cannot afford new clothes, you have not failed Christmas."
+   },
+   {
+    "kicker": "Peace call",
+    "title": "Archbishop Martins on peace",
+    "when": "Lagos",
+    "body": "Catholic Archbishop of Lagos Alfred Martins urged Christians to make peace in families and show practical love to all, whatever their faith.",
+    "cta": "",
+    "source": "Source: The Guardian",
+    "say": "The Catholic Archbishop of Lagos, Alfred Martins, says Christmas is a time to make peace in our families and show love to everyone."
+   },
+   {
+    "kicker": "From Thursday",
+    "title": "Deeper Life December Retreat",
+    "when": "24 to 28 Dec",
+    "body": "Lagos worshippers gather at the conference centre on the Lagos-Ibadan Expressway, with other centres across the country.",
+    "cta": "",
+    "source": "Source: WithinNigeria",
+    "say": "The Deeper Life December Retreat starts tomorrow and runs to the twenty-eighth, on the Lagos-Ibadan Expressway and in centres nationwide."
+   },
+   {
+    "kicker": "Christmas Eve",
+    "title": "Christ Embassy Praise Service",
+    "when": "Thu 24 Dec",
+    "body": "Christ Embassy holds its Christmas Eve Praise Service, then a Sons of Ministry conference from 27 to 29 December.",
+    "cta": "",
+    "source": "Source: WithinNigeria",
+    "say": "Christ Embassy holds its Christmas Eve Praise Service tomorrow, followed by the Sons of Ministry conference after Christmas."
+   },
+   {
+    "kicker": "Retreat",
+    "title": "Young Ministers Retreat at 10",
+    "when": "26 to 30 Dec",
+    "body": "The tenth Young Ministers Retreat, themed City Takers, holds at the Old Auditorium, Redemption City, convened by Pastor Daniel Olawande.",
+    "cta": "",
+    "source": "Source: City People",
+    "say": "The Young Ministers Retreat marks ten years from Boxing Day to the thirtieth, at Redemption City, with the theme City Takers."
+   },
+   {
+    "kicker": "Crossover",
+    "title": "Watchnight plans are out",
+    "when": "Thu 31 Dec",
+    "body": "KICC holds its watchnight from 6pm at the Prayer Dome, Lagos. Daystar's New Year's Eve service runs 6pm to 9pm and online.",
+    "cta": "",
+    "source": "Source: WithinNigeria",
+    "say": "For the crossover, KICC holds its watchnight from six p.m. at the Prayer Dome, and Daystar's New Year's Eve service runs from six to nine p.m."
+   }
+  ]
+ },
+ "vibe_gist": {
+  "big": "THE VIBE HQ GIST",
+  "tag": "THE VIBE HQ",
+  "header": "THE VIBE HQ GIST",
+  "sub": "What Nigeria is talking about on X, Google and TikTok",
+  "date": "Wednesday 23 December 2026",
+  "outro": "The Vibe HQ, every day on PlayMode 24",
+  "say_intro": "Hey hey, it's Wednesday the twenty-third of December. Here's your Vibe HQ gist, what Nigeria is talking about today.",
+  "say_outro": "That's the gist for today. Stay with the vibe. Switch to your PlayMode.",
+  "cards": [
+   {
+    "kicker": "Tonight",
+    "title": "Mr P closes ICONIQ Fest",
+    "when": "Wed 23 Dec, Lekki",
+    "body": "Mr P takes the Lekki Coliseum stage tonight, the last night of the ICONIQ Fest run.",
+    "cta": "",
+    "source": "Source: Detty and Co, Lagos Arena Guide",
+    "say": "Mr P closes the ICONIQ Fest run tonight at the Lekki Coliseum."
+   },
+   {
+    "kicker": "Tonight",
+    "title": "The Cavemen meet Lagbaja",
+    "when": "Wed 23 Dec, Lekki",
+    "body": "AfroJazz Fest: To the Roots brings highlife band The Cavemen and the masked legend Lagbaja to Amore Gardens.",
+    "cta": "",
+    "source": "Source: Detty and Co, Lagos Arena Guide",
+    "say": "Tonight, AfroJazz Fest brings The Cavemen and the masked legend Lagbaja together at Amore Gardens in Lekki."
+   },
+   {
+    "kicker": "Trending",
+    "title": "Everyone wants a Big 3 tour",
+    "when": "Talk of the week",
+    "body": "2Baba floated a Davido and Wizkid joint tour, and Davido says a Big 3 tour with Burna Boy would beat any in history. Nothing is confirmed.",
+    "cta": "",
+    "source": "Source: Vanguard, WithinNigeria",
+    "say": "Everyone is talking about a Big Three tour. Davido says a joint tour with Wizkid and Burna Boy would be the biggest ever, but nothing is confirmed yet."
+   },
+   {
+    "kicker": "Box office",
+    "title": "The Four sets a record",
+    "when": "In cinemas now",
+    "body": "Funke Akindele's The Four took N279 million in its opening weekend, the biggest Nollywood opening ever.",
+    "cta": "",
+    "source": "Source: Nairametrics, Legit.ng",
+    "say": "Funke Akindele's The Four made two hundred and seventy-nine million naira in its first weekend, the biggest Nollywood opening of all time."
+   },
+   {
+    "kicker": "Coming up",
+    "title": "Summer Walker, then Young Thug",
+    "when": "27 and 28 Dec, Ilubirin",
+    "body": "Detty December Fest brings Summer Walker and Fridayy on Sunday, then Young Thug on Monday, at Detty Village.",
+    "cta": "",
+    "source": "Source: GhanaWeb, Detty and Co",
+    "say": "Detty December Fest brings Summer Walker and Fridayy on Sunday, and Young Thug on Monday, at Detty Village in Ilubirin."
+   }
+  ]
+ },
+ "news_jollof": {
+  "big": "NEWS JOLLOF",
+  "tag": "AT 12",
+  "header": "NEWS JOLLOF AT 12",
+  "sub": "The gist wey matter, for Pidgin",
+  "date": "Wednesday 23 December 2026",
+  "outro": "News Jollof, every day for 12 noon on PlayMode 24",
+  "say_intro": "Good afternoon o! Na News Jollof at twelve, the gist wey matter today. Make we enter am!",
+  "say_outro": "Na so we take reach the end. Make una enjoy the day. Switch to your PlayMode.",
+  "cards": [
+   {
+    "kicker": "Fuel",
+    "title": "Fuel depot price don go up small",
+    "when": "From 21 Dec",
+    "body": "Dangote don raise depot price by N24 to N1,100 for one litre, as crude oil price climb again.",
+    "cta": "",
+    "source": "Source: Leadership, Legit.ng",
+    "say": "Dangote don raise fuel depot price reach one thousand, one hundred naira for one litre. Pump price fit shake small."
+   },
+   {
+    "kicker": "Holiday",
+    "title": "Christmas holiday don near",
+    "when": "25 Dec, 28 Dec, 1 Jan",
+    "body": "Friday 25 December, Monday 28 December and Friday 1 January na public holiday.",
+    "cta": "",
+    "source": "Source: Vanguard",
+    "say": "Holiday dey come! Friday for Christmas, Monday twenty-eight, and New Year Day. Plan your movement well."
+   },
+   {
+    "kicker": "Budget",
+    "title": "Tinubu go present budget Tuesday",
+    "when": "Tue 29 Dec, 1pm",
+    "body": "President go present the 2027 budget to National Assembly for Abuja next Tuesday.",
+    "cta": "",
+    "source": "Source: Naija News, Arise News",
+    "say": "Next Tuesday, President Tinubu go carry the twenty twenty-seven budget go National Assembly for one o'clock."
+   },
+   {
+    "kicker": "Football",
+    "title": "Boxing Day ball don set",
+    "when": "Sat 26 Dec, 9pm",
+    "body": "Newcastle go face Man City for 9pm on Saturday. Sunday, Arsenal go visit Crystal Palace for 8pm.",
+    "cta": "",
+    "source": "Source: Premier League",
+    "say": "Boxing Day, Newcastle go face Man City for nine p.m. Sunday, Arsenal go visit Crystal Palace for eight."
+   },
+   {
+    "kicker": "Weather",
+    "title": "Rain fit fall for Lagos",
+    "when": "Today",
+    "body": "Lagos and Port Harcourt fit see rain today. Abuja go dey sunny, 35 degrees.",
+    "cta": "",
+    "source": "Source: Open-Meteo",
+    "say": "Rain fit fall for Lagos and Port Harcourt today, so carry umbrella. Abuja go dey hot, thirty-five degrees."
+   }
+  ]
+ },
+ "live_events": [],
+ "ticker": [
+  "Dangote raises petrol depot price to N1,100 a litre",
+  "FG sanctions seven people, four firms over terrorism financing",
+  "Tinubu presents 2027 budget on Tuesday 29 December at 1pm",
+  "Public holidays: Friday 25 December, Monday 28 December and Friday 1 January",
+  "Lazio beat Inter 2-1 to win the Italian Super Cup",
+  "Boxing Day: Newcastle v Man City, 9pm WAT; Sunday: Palace v Arsenal, 8pm WAT",
+  "Tonight in Lagos: Mr P at Lekki Coliseum; The Cavemen and Lagbaja at AfroJazz Fest",
+  "On PlayMode 24 today: Sports Desk at 4pm, PlayMode Prime 5 to 8pm, the 8pm movie"
+ ]
+}
