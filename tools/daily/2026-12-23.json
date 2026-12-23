@@ -297,7 +297,7 @@
   "say_outro": "That's your Gospel Gist. Have a blessed Christmas. Switch to your PlayMode.",
   "cards": [
    {
-    "kicker": "Christmas word",
+    "kicker": "Message",
     "title": "'You have not failed Christmas'",
     "when": "This week",
     "body": "African Church Archbishop Peter Ogunmuyiwa urged simple, generous celebration: if you cannot afford new clothes, you have not failed Christmas.",
@@ -315,7 +315,7 @@
     "say": "The Catholic Archbishop of Lagos, Alfred Martins, says Christmas is a time to make peace in our families and show love to everyone."
    },
    {
-    "kicker": "From Thursday",
+    "kicker": "Starts Thu",
     "title": "Deeper Life December Retreat",
     "when": "24 to 28 Dec",
     "body": "Lagos worshippers gather at the conference centre on the Lagos-Ibadan Expressway, with other centres across the country.",
@@ -324,7 +324,7 @@
     "say": "The Deeper Life December Retreat starts tomorrow and runs to the twenty-eighth, on the Lagos-Ibadan Expressway and in centres nationwide."
    },
    {
-    "kicker": "Christmas Eve",
+    "kicker": "Thursday",
     "title": "Christ Embassy Praise Service",
     "when": "Thu 24 Dec",
     "body": "Christ Embassy holds its Christmas Eve Praise Service, then a Sons of Ministry conference from 27 to 29 December.",
