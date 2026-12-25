@@ -1,0 +1,498 @@
+{
+ "date": "2026-12-25",
+ "weather": {
+  "Lagos": [
+   [
+    80,
+    2
+   ],
+   [
+    30,
+    32
+   ],
+   [
+    27,
+    27
+   ],
+   [
+    91,
+    43
+   ]
+  ],
+  "Abuja": [
+   [
+    3,
+    3
+   ],
+   [
+    33,
+    35
+   ],
+   [
+    24,
+    26
+   ],
+   [
+    2,
+    2
+   ]
+  ],
+  "Onitsha": [
+   [
+    51,
+    3
+   ],
+   [
+    33,
+    35
+   ],
+   [
+    26,
+    25
+   ],
+   [
+    45,
+    20
+   ]
+  ],
+  "Port Harcourt": [
+   [
+    80,
+    51
+   ],
+   [
+    33,
+    34
+   ],
+   [
+    26,
+    25
+   ],
+   [
+    88,
+    37
+   ]
+  ],
+  "Enugu": [
+   [
+    95,
+    3
+   ],
+   [
+    34,
+    34
+   ],
+   [
+    24,
+    24
+   ],
+   [
+    47,
+    35
+   ]
+  ],
+  "Kano": [
+   [
+    3,
+    3
+   ],
+   [
+    30,
+    30
+   ],
+   [
+    18,
+    17
+   ],
+   [
+    0,
+    0
+   ]
+  ],
+  "Ibadan": [
+   [
+    51,
+    2
+   ],
+   [
+    33,
+    35
+   ],
+   [
+    25,
+    24
+   ],
+   [
+    54,
+    0
+   ]
+  ],
+  "Benin City": [
+   [
+    51,
+    53
+   ],
+   [
+    34,
+    35
+   ],
+   [
+    26,
+    26
+   ],
+   [
+    53,
+    42
+   ]
+  ]
+ },
+ "weather_say": [
+  "Merry Christmas! It's Friday the twenty-fifth of December. Here is your PlayMode weather across Nigeria.",
+  "Today, showers are likely in Lagos and Port Harcourt. Enugu and Benin City are hottest at thirty-four degrees, while Abuja stays dry at thirty-three.",
+  "On Boxing Day, Lagos turns brighter with a lower chance of rain. Abuja, Ibadan, Onitsha and Benin City reach thirty-five degrees, and Kano stays clear.",
+  "Keep an umbrella close if you're out in the south today. Have a lovely Christmas. Switch to your PlayMode."
+ ],
+ "news_clips": [],
+ "sports_clips": [],
+ "headlines": {
+  "big": "PLAYMODE HEADLINES",
+  "tag": "PLAYMODE NEWS",
+  "header": "PLAYMODE HEADLINES",
+  "sub": "The stories Nigeria is talking about today",
+  "date": "Friday 25 December 2026",
+  "outro": "News every day at 9am, noon and 6pm",
+  "say_intro": "Good morning and Merry Christmas! It's Friday the twenty-fifth of December. Here are your PlayMode headlines.",
+  "say_outro": "Those are your PlayMode headlines. News again at noon and six p.m. Switch to your PlayMode.",
+  "cards": [
+   {
+    "kicker": "Christmas",
+    "title": "Tinubu calls for prayers and unity",
+    "when": "Message issued Thursday",
+    "body": "The President urged Nigerians to pray for the nation and to support the poor, the displaced and frontline soldiers.",
+    "cta": "",
+    "source": "Source: Channels Television",
+    "say": "President Tinubu, in his Christmas message, called for prayers for Nigeria's progress and asked citizens to support the poor, the displaced and soldiers on the front line."
+   },
+   {
+    "kicker": "Security",
+    "title": "Police on alert for the festive season",
+    "when": "Christmas to New Year",
+    "body": "The IGP has deployed officers, plus air and marine patrols, to guard churches, markets, motor parks and highways.",
+    "cta": "",
+    "source": "Source: P.M. News",
+    "say": "The Inspector-General of Police has ordered officers, with air and marine patrols, to guard churches, markets, motor parks and highways through Christmas and the New Year."
+   },
+   {
+    "kicker": "Travel",
+    "title": "Festive fares climb across Nigeria",
+    "when": "Checked Thursday",
+    "body": "Some Lagos to South-East flights hit N510,000, while buses from Lagos to Abuja cost about N79,000.",
+    "cta": "",
+    "source": "Source: Leadership",
+    "say": "Christmas travel is costly this year. Some flights from Lagos to the South-East reached five hundred and ten thousand naira, and road fares have roughly doubled on many routes."
+   },
+   {
+    "kicker": "Fuel",
+    "title": "Dangote depot price up to N1,100",
+    "when": "Changed this week",
+    "body": "Dangote's gantry price rose to N1,100 a litre as crude passed $90, while NNPC cut its Abuja pump price to N1,159.",
+    "cta": "",
+    "source": "Source: BusinessDay, Pen Agency News",
+    "say": "Dangote Refinery raised its depot petrol price to one thousand, one hundred naira a litre as crude oil rose, while N N P C cut its Abuja pump price to one thousand, one hundred and fifty-nine naira."
+   },
+   {
+    "kicker": "World",
+    "title": "Pope Leo prays for peace",
+    "when": "Christmas Eve, Vatican",
+    "body": "At Christmas Eve Mass, Pope Leo prayed that the peace of Christmas would spread. Crowds gathered in Bethlehem's Manger Square.",
+    "cta": "",
+    "source": "Source: ABC News",
+    "say": "At his Christmas Eve Mass, Pope Leo prayed that the peace of Christmas would spread across the world, as crowds gathered in Manger Square in Bethlehem."
+   },
+   {
+    "kicker": "Holidays",
+    "title": "Monday is also a public holiday",
+    "when": "25 Dec, 28 Dec, 1 Jan",
+    "body": "The Federal Government declared today and Monday 28 December public holidays, with Friday 1 January for the New Year.",
+    "cta": "",
+    "source": "Source: Legit.ng",
+    "say": "Today and Monday are public holidays for Christmas and Boxing Day, and Friday the first of January is a holiday for the New Year."
+   }
+  ]
+ },
+ "sports": {
+  "big": "PLAYMODE SPORTS",
+  "tag": "PLAYMODE SPORTS",
+  "header": "PLAYMODE SPORTS",
+  "sub": "Fixtures, results and the big sports stories",
+  "date": "Friday 25 December 2026",
+  "outro": "Sports Desk daily at 4pm, Sports Weekend from 2pm",
+  "say_intro": "Merry Christmas! It's Friday the twenty-fifth of December. Here is your PlayMode Sports bulletin.",
+  "say_outro": "That's your PlayMode Sports. Catch Sports Desk at four p.m. Switch to your PlayMode.",
+  "cards": [
+   {
+    "kicker": "Boxing Day",
+    "title": "Newcastle v Man City at 9pm",
+    "when": "Sat 26 Dec, WAT",
+    "body": "Villa v Leeds 1:30pm, four games at 4pm, Hull v Liverpool 6:30pm, then Newcastle host Man City at 9pm.",
+    "cta": "",
+    "source": "Source: Sports Illustrated, Premier League",
+    "say": "Tomorrow, Aston Villa host Leeds at half past one, Hull face Liverpool at half past six, and Newcastle host Manchester City at nine p.m."
+   },
+   {
+    "kicker": "Sunday",
+    "title": "Palace v Arsenal at 8pm",
+    "when": "Sun 27 Dec, WAT",
+    "body": "Coventry v Chelsea at 3pm and Man United v Forest at 5:30pm, before leaders Arsenal visit Crystal Palace at 8pm.",
+    "cta": "",
+    "source": "Source: Sports Illustrated, Premier League",
+    "say": "On Sunday, Coventry play Chelsea at three, Manchester United host Forest at half past five, and Arsenal visit Crystal Palace at eight p.m."
+   },
+   {
+    "kicker": "Top of the table",
+    "title": "Arsenal lead at Christmas",
+    "when": "After 16 games",
+    "body": "Arsenal sit top with 37 points, six clear of Manchester City, after beating Man United 3-2 last Sunday.",
+    "cta": "",
+    "source": "Source: Al Jazeera",
+    "say": "Arsenal are top of the Premier League at Christmas with thirty-seven points, six clear of Manchester City."
+   },
+   {
+    "kicker": "Bottom",
+    "title": "Man United last at Christmas",
+    "when": "First time since 1936",
+    "body": "Pochettino's United spend Christmas bottom of the table for the first time in 90 years. Forest visit on Sunday.",
+    "cta": "",
+    "source": "Source: Al Jazeera, Sky Sports",
+    "say": "Manchester United are bottom of the table at Christmas for the first time since nineteen thirty-six. They host Nottingham Forest on Sunday."
+   },
+   {
+    "kicker": "Nigerians abroad",
+    "title": "Orban on 16 league goals",
+    "when": "Turkish Super Lig",
+    "body": "Gift Orban has 16 goals in 16 games for Amedspor. Tolu Arokodare has 17 in all competitions for Ajax.",
+    "cta": "",
+    "source": "Source: Soccernet NG",
+    "say": "Gift Orban has sixteen goals in sixteen league games in Turkey, and Tolu Arokodare has seventeen goals in all competitions for Ajax."
+   },
+   {
+    "kicker": "NPFL",
+    "title": "Matchday 19 on Monday",
+    "when": "Mon 28 Dec",
+    "body": "The league moved Matchday 19 forward to Monday so players can spend New Year with family. Rangers lead on 35 points.",
+    "cta": "",
+    "source": "Source: Nigeriasoccernet",
+    "say": "In the Nigeria Premier Football League, matchday nineteen is now on Monday the twenty-eighth. Champions Rangers lead with thirty-five points."
+   }
+  ]
+ },
+ "gospel_gist": {
+  "big": "GOSPEL GIST",
+  "tag": "PLAYMODE GOSPEL",
+  "header": "PLAYMODE GOSPEL GIST",
+  "sub": "Church news, events and gist from across Nigeria",
+  "date": "Friday 25 December 2026",
+  "outro": "PlayMode Gospel, daily on PlayMode 24",
+  "say_intro": "Merry Christmas! It's Friday the twenty-fifth of December, and this is your PlayMode Gospel Gist.",
+  "say_outro": "That's your Gospel Gist. Have a blessed Christmas Day. Switch to your PlayMode.",
+  "cards": [
+   {
+    "kicker": "Christmas message",
+    "title": "Kano CAN calls for peace",
+    "when": "Said 23 Dec, Kano",
+    "body": "Bishop John Niyiring, Kano CAN chairman, urged Christians to promote peace, reconciliation and responsible citizenship.",
+    "cta": "",
+    "source": "Source: The Sun",
+    "say": "In Kano, the Christian Association chairman, Bishop John Niyiring, urged Christians to promote peace, reconciliation and responsible citizenship this Christmas."
+   },
+   {
+    "kicker": "New music",
+    "title": "Ngozi Okoh drops Christmas song",
+    "when": "Out today",
+    "body": "The gospel minister releases a new song on Christmas Day, after her single O Di Ebube came out on 11 December.",
+    "cta": "",
+    "source": "Source: Vanguard",
+    "say": "Gospel minister Ngozi Okoh releases a new song today, following her single, O Di Ebube, which came out earlier this month."
+   },
+   {
+    "kicker": "Retreat",
+    "title": "Deeper Life December Retreat",
+    "when": "Runs to Mon 28 Dec",
+    "body": "Worshippers are gathered at the camp on the Lagos-Ibadan Expressway and at centres across the country.",
+    "cta": "",
+    "source": "Source: WithinNigeria",
+    "say": "The Deeper Life December Retreat continues until Monday, at the camp on the Lagos-Ibadan Expressway and at centres across the country."
+   },
+   {
+    "kicker": "Conference",
+    "title": "Christ Embassy Sons of Ministry",
+    "when": "27 to 29 Dec",
+    "body": "Christ Embassy's Sons of Ministry conference runs from Sunday to Tuesday.",
+    "cta": "",
+    "source": "Source: WithinNigeria",
+    "say": "Christ Embassy's Sons of Ministry conference runs from Sunday the twenty-seventh to Tuesday the twenty-ninth of December."
+   },
+   {
+    "kicker": "Crossover",
+    "title": "Harvesters Reset service",
+    "when": "Thu 31 Dec",
+    "body": "Harvesters holds its Reset End of the Year Service at all campuses, with worship, prayer and thanksgiving.",
+    "cta": "",
+    "source": "Source: P.M. News",
+    "say": "Harvesters Church holds its Reset End of the Year crossover service at all its campuses on New Year's Eve."
+   },
+   {
+    "kicker": "Vatican",
+    "title": "Pope: we are no longer alone",
+    "when": "Christmas Eve Mass",
+    "body": "Pope Leo told worshippers that Christmas reminds us we are no longer alone, and prayed for peace worldwide.",
+    "cta": "",
+    "source": "Source: Catholic World Report, ABC News",
+    "say": "Pope Leo told worshippers that Christmas reminds us we are no longer alone, and prayed that its peace would spread around the world."
+   }
+  ]
+ },
+ "vibe_gist": {
+  "big": "THE VIBE HQ GIST",
+  "tag": "THE VIBE HQ",
+  "header": "THE VIBE HQ GIST",
+  "sub": "What Nigeria is talking about on X, Google and TikTok",
+  "date": "Friday 25 December 2026",
+  "outro": "The Vibe HQ, every day on PlayMode 24",
+  "say_intro": "Hey hey, Merry Christmas! It's Friday the twenty-fifth of December. This is The Vibe HQ Gist.",
+  "say_outro": "That's the gist for today. Enjoy your Christmas. Switch to your PlayMode.",
+  "cards": [
+   {
+    "kicker": "Trending on X",
+    "title": "Elumelu's all-white party",
+    "when": "Wednesday, Ikoyi",
+    "body": "Burna Boy brought Davido on stage for With You, and Rema, Tems and Flavour also performed at the Lagos party.",
+    "cta": "",
+    "source": "Source: P.M. News",
+    "say": "Tony Elumelu is trending after his all-white party in Lagos, where Burna Boy brought Davido on stage, and Rema, Tems and Flavour also performed."
+   },
+   {
+    "kicker": "Box office",
+    "title": "The Four hits N656m",
+    "when": "12 days in cinemas",
+    "body": "Funke Akindele's The Four is the fastest Nollywood film past N650 million, says distributor FilmOne.",
+    "cta": "",
+    "source": "Source: Arbiterz, FilmOne",
+    "say": "Funke Akindele's The Four made six hundred and fifty-six million naira in twelve days, the fastest Nollywood film to pass that mark."
+   },
+   {
+    "kicker": "Trending on TikTok",
+    "title": "Young Jonn's Glass in the Air",
+    "when": "This week",
+    "body": "Glass in the Air is one of Nigeria's top TikTok sounds, and Young Jonn performed Elumelu at the all-white party.",
+    "cta": "",
+    "source": "Source: Tokchart, P.M. News",
+    "say": "Young Jonn's Glass in the Air is one of the top trending sounds on TikTok in Nigeria this week."
+   },
+   {
+    "kicker": "Trending on X",
+    "title": "Ronaldo lifts Saudi Super Cup",
+    "when": "Wednesday, Kuwait",
+    "body": "Ronaldo and Al-Nassr trended after a 3-1 win over Al-Ahli, with Ronaldo scoring a penalty.",
+    "cta": "",
+    "source": "Source: Al Jazeera, GetDayTrends",
+    "say": "Ronaldo and Al-Nassr were big on X after their three-one Saudi Super Cup win, with Ronaldo scoring from the spot."
+   },
+   {
+    "kicker": "Music",
+    "title": "Davido's ORIADE residency",
+    "when": "17 to 19 Dec, Lagos",
+    "body": "Davido marked 15 years in music with three nights at the National Theatre, with Diamond Platnumz among the guests.",
+    "cta": "",
+    "source": "Source: NotJustOk",
+    "say": "Davido marked fifteen years in music with three nights at the National Theatre, with guests including Diamond Platnumz."
+   },
+   {
+    "kicker": "Trending on X",
+    "title": "Christmas Eve tops the trends",
+    "when": "Thursday",
+    "body": "Christmas Eve was Nigeria's top X trend, with over 250,000 posts of wishes and celebrations.",
+    "cta": "",
+    "source": "Source: GetDayTrends",
+    "say": "Christmas Eve was Nigeria's top trend on X, with more than two hundred and fifty thousand posts of wishes and celebrations."
+   }
+  ]
+ },
+ "news_jollof": {
+  "big": "NEWS JOLLOF",
+  "tag": "AT 12",
+  "header": "NEWS JOLLOF AT 12",
+  "sub": "The gist wey matter, for Pidgin",
+  "date": "Friday 25 December 2026",
+  "outro": "News Jollof, every day for 12 noon on PlayMode 24",
+  "say_intro": "Good afternoon o, and Merry Christmas! Na News Jollof at twelve, the gist wey matter today. Make we enter am!",
+  "say_outro": "Na so we take reach the end. Enjoy your Christmas o! Switch to your PlayMode.",
+  "cards": [
+   {
+    "kicker": "Transport",
+    "title": "Transport fare don cost well well",
+    "when": "For this Christmas",
+    "body": "Some flight from Lagos to South-East reach N510,000. Bus from Lagos to Abuja na about N79,000.",
+    "cta": "",
+    "source": "Source: Leadership",
+    "say": "Transport fare don cost well well this Christmas. Some flight from Lagos go South-East reach five hundred and ten thousand naira."
+   },
+   {
+    "kicker": "Fuel",
+    "title": "Dangote depot price don go up",
+    "when": "N1,100 per litre",
+    "body": "Dangote raise depot petrol price to N1,100. NNPC reduce dia Abuja pump price to N1,159.",
+    "cta": "",
+    "source": "Source: BusinessDay, Pen Agency News",
+    "say": "Dangote don raise depot price of petrol to one thousand, one hundred naira, but N N P C reduce dia Abuja pump price small."
+   },
+   {
+    "kicker": "Security",
+    "title": "Police dey everywhere for festive",
+    "when": "Christmas reach New Year",
+    "body": "IGP don send police, helicopter and boat patrol to guard church, market, motor park and highway.",
+    "cta": "",
+    "source": "Source: P.M. News",
+    "say": "Police don spread for church, market, motor park and highway for this festive period. Una enjoy, but shine your eye."
+   },
+   {
+    "kicker": "Holiday",
+    "title": "Monday na holiday too",
+    "when": "25 Dec, 28 Dec, 1 Jan",
+    "body": "Today and Monday 28 December na public holiday. First of January na another one.",
+    "cta": "",
+    "source": "Source: Legit.ng",
+    "say": "Today na holiday, Monday too na holiday, and first of January na another holiday. Rest well o!"
+   },
+   {
+    "kicker": "Football",
+    "title": "Man U dey bottom for Christmas",
+    "when": "First time since 1936",
+    "body": "Manchester United dey last for Premier League table. Arsenal dey top with 37 points.",
+    "cta": "",
+    "source": "Source: Al Jazeera",
+    "say": "Manchester United dey bottom of the table for Christmas, first time since nineteen thirty-six. Arsenal dey top."
+   },
+   {
+    "kicker": "Weather",
+    "title": "Rain fit fall for Lagos today",
+    "when": "Today",
+    "body": "Lagos and Port Harcourt fit see rain today. Abuja go dey dry, 33 degrees.",
+    "cta": "",
+    "source": "Source: Open-Meteo",
+    "say": "Rain fit fall for Lagos and Port Harcourt today. Abuja go dey dry, thirty-three degrees. Carry umbrella o!"
+   }
+  ]
+ },
+ "live_events": [],
+ "ticker": [
+  "Merry Christmas from PlayMode TV!",
+  "Tinubu urges prayers and support for the poor and soldiers in Christmas message",
+  "Police deploy officers, air and marine patrols for the festive season",
+  "Public holidays: Friday 25 December, Monday 28 December and Friday 1 January",
+  "Dangote depot petrol up to N1,100; NNPC Abuja pump price cut to N1,159",
+  "Boxing Day: Newcastle v Man City, 9pm WAT; Sunday: Palace v Arsenal, 8pm WAT",
+  "Funke Akindele's The Four passes N656m at the box office",
+  "On PlayMode 24 today: Sports Desk at 4pm, PlayMode Prime 5 to 8pm, the 8pm movie"
+ ]
+}
