@@ -249,7 +249,7 @@
     "say": "On Sunday, Coventry play Chelsea at three, Manchester United host Forest at half past five, and Arsenal visit Crystal Palace at eight p.m."
    },
    {
-    "kicker": "Top of the table",
+    "kicker": "Leaders",
     "title": "Arsenal lead at Christmas",
     "when": "After 16 games",
     "body": "Arsenal sit top with 37 points, six clear of Manchester City, after beating Man United 3-2 last Sunday.",
@@ -267,7 +267,7 @@
     "say": "Manchester United are bottom of the table at Christmas for the first time since nineteen thirty-six. They host Nottingham Forest on Sunday."
    },
    {
-    "kicker": "Nigerians abroad",
+    "kicker": "Abroad",
     "title": "Orban on 16 league goals",
     "when": "Turkish Super Lig",
     "body": "Gift Orban has 16 goals in 16 games for Amedspor. Tolu Arokodare has 17 in all competitions for Ajax.",
@@ -297,7 +297,7 @@
   "say_outro": "That's your Gospel Gist. Have a blessed Christmas Day. Switch to your PlayMode.",
   "cards": [
    {
-    "kicker": "Christmas message",
+    "kicker": "Message",
     "title": "Kano CAN calls for peace",
     "when": "Said 23 Dec, Kano",
     "body": "Bishop John Niyiring, Kano CAN chairman, urged Christians to promote peace, reconciliation and responsible citizenship.",
@@ -363,7 +363,7 @@
   "say_outro": "That's the gist for today. Enjoy your Christmas. Switch to your PlayMode.",
   "cards": [
    {
-    "kicker": "Trending on X",
+    "kicker": "X trend",
     "title": "Elumelu's all-white party",
     "when": "Wednesday, Ikoyi",
     "body": "Burna Boy brought Davido on stage for With You, and Rema, Tems and Flavour also performed at the Lagos party.",
@@ -381,7 +381,7 @@
     "say": "Funke Akindele's The Four made six hundred and fifty-six million naira in twelve days, the fastest Nollywood film to pass that mark."
    },
    {
-    "kicker": "Trending on TikTok",
+    "kicker": "TikTok",
     "title": "Young Jonn's Glass in the Air",
     "when": "This week",
     "body": "Glass in the Air is one of Nigeria's top TikTok sounds, and Young Jonn performed Elumelu at the all-white party.",
@@ -390,7 +390,7 @@
     "say": "Young Jonn's Glass in the Air is one of the top trending sounds on TikTok in Nigeria this week."
    },
    {
-    "kicker": "Trending on X",
+    "kicker": "X trend",
     "title": "Ronaldo lifts Saudi Super Cup",
     "when": "Wednesday, Kuwait",
     "body": "Ronaldo and Al-Nassr trended after a 3-1 win over Al-Ahli, with Ronaldo scoring a penalty.",
@@ -408,7 +408,7 @@
     "say": "Davido marked fifteen years in music with three nights at the National Theatre, with guests including Diamond Platnumz."
    },
    {
-    "kicker": "Trending on X",
+    "kicker": "X trend",
     "title": "Christmas Eve tops the trends",
     "when": "Thursday",
     "body": "Christmas Eve was Nigeria's top X trend, with over 250,000 posts of wishes and celebrations.",
