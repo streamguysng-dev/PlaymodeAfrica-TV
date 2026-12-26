@@ -1,0 +1,471 @@
+{
+ "date": "2026-12-26",
+ "weather": {
+  "Lagos": [
+   [
+    55,
+    51
+   ],
+   [
+    31,
+    31
+   ],
+   [
+    27,
+    26
+   ],
+   [
+    71,
+    92
+   ]
+  ],
+  "Abuja": [
+   [
+    3,
+    3
+   ],
+   [
+    36,
+    35
+   ],
+   [
+    26,
+    24
+   ],
+   [
+    6,
+    0
+   ]
+  ],
+  "Onitsha": [
+   [
+    3,
+    51
+   ],
+   [
+    35,
+    35
+   ],
+   [
+    24,
+    25
+   ],
+   [
+    54,
+    2
+   ]
+  ],
+  "Port Harcourt": [
+   [
+    80,
+    51
+   ],
+   [
+    34,
+    34
+   ],
+   [
+    24,
+    26
+   ],
+   [
+    73,
+    52
+   ]
+  ],
+  "Enugu": [
+   [
+    45,
+    3
+   ],
+   [
+    35,
+    34
+   ],
+   [
+    23,
+    20
+   ],
+   [
+    40,
+    0
+   ]
+  ],
+  "Kano": [
+   [
+    3,
+    3
+   ],
+   [
+    28,
+    29
+   ],
+   [
+    16,
+    16
+   ],
+   [
+    0,
+    0
+   ]
+  ],
+  "Ibadan": [
+   [
+    51,
+    53
+   ],
+   [
+    36,
+    35
+   ],
+   [
+    25,
+    25
+   ],
+   [
+    6,
+    2
+   ]
+  ],
+  "Benin City": [
+   [
+    82,
+    51
+   ],
+   [
+    33,
+    34
+   ],
+   [
+    24,
+    25
+   ],
+   [
+    73,
+    8
+   ]
+  ]
+ },
+ "weather_say": [
+  "Good morning, and happy Boxing Day! It's Saturday the twenty-sixth of December. Here is your PlayMode weather across Nigeria.",
+  "Today, rain is likely in Lagos, Port Harcourt and Benin City. Ibadan and Abuja are hottest at thirty-six degrees, while Kano stays dry and cooler at twenty-eight.",
+  "Tomorrow, Lagos has a very high chance of rain, around thirty-one degrees. Abuja, Ibadan and Onitsha reach thirty-five degrees, and the north stays dry.",
+  "Keep an umbrella handy in the south this weekend. Enjoy your holiday. Switch to your PlayMode."
+ ],
+ "news_clips": [],
+ "sports_clips": [],
+ "headlines": {
+  "big": "PLAYMODE HEADLINES",
+  "tag": "PLAYMODE NEWS",
+  "header": "PLAYMODE HEADLINES",
+  "sub": "The stories Nigeria is talking about today",
+  "date": "Saturday 26 December 2026",
+  "outro": "News every day at 9am, noon and 6pm",
+  "say_intro": "Good morning, and happy Boxing Day! It's Saturday the twenty-sixth of December. Here are your PlayMode headlines.",
+  "say_outro": "Those are your PlayMode headlines. News again at noon and six p.m. Switch to your PlayMode.",
+  "cards": [
+   {
+    "kicker": "Calabar",
+    "title": "19 die in Christmas Day stampede",
+    "when": "Friday, Cross River",
+    "body": "Police say at least 19 people died and 12 were hurt as crowds gathered for food and gifts at a charity event in Calabar.",
+    "cta": "",
+    "source": "Source: CBS News, TheCable",
+    "say": "Police say at least nineteen people died and twelve were injured in a stampede at a Christmas Day food distribution in Calabar, Cross River State."
+   },
+   {
+    "kicker": "Reaction",
+    "title": "Tinubu: keep giving, but safely",
+    "when": "Statement on Friday",
+    "body": "The President mourned the victims and urged organisers to give in an orderly way, with safety and dignity.",
+    "cta": "",
+    "source": "Source: TheCable",
+    "say": "President Tinubu mourned the Calabar victims and said kindness must continue, but giving should be organised safely and with dignity."
+   },
+   {
+    "kicker": "Christmas",
+    "title": "Reforms not felt by all yet, says Tinubu",
+    "when": "Christmas message",
+    "body": "The President said the gains of his reforms have not reached every Nigerian as hoped, and pledged to improve living conditions.",
+    "cta": "",
+    "source": "Source: Naija News",
+    "say": "In his Christmas message, President Tinubu said the gains of his economic reforms have not yet reached every Nigerian, and promised to keep improving living conditions."
+   },
+   {
+    "kicker": "Fuel",
+    "title": "Depot petrol price rises to N1,100",
+    "when": "Changed 21 to 22 Dec",
+    "body": "Dangote-linked marketers raised depot petrol to N1,100 a litre as crude rose, while NNPC cut its Abuja pump price to N1,159.",
+    "cta": "",
+    "source": "Source: Leadership via allAfrica",
+    "say": "Depot petrol prices rose to one thousand, one hundred naira a litre as crude oil climbed, though N N P C cut its Abuja pump price."
+   },
+   {
+    "kicker": "World",
+    "title": "Pope Leo calls for peace",
+    "when": "Christmas Day, Vatican",
+    "body": "At Christmas Mass, Pope Leo called for peace around the world, while Christians in Gaza prayed for an end to war.",
+    "cta": "",
+    "source": "Source: Al Jazeera",
+    "say": "At Christmas Mass, Pope Leo called for peace around the world, as Christians in Gaza gathered to pray for an end to war."
+   },
+   {
+    "kicker": "Football",
+    "title": "Aluko makes Premier League history",
+    "when": "Today, 4pm WAT",
+    "body": "Former Super Eagles forward Sone Aluko takes charge of Ipswich against Brentford, the first Nigerian to manage a Premier League side.",
+    "cta": "",
+    "source": "Source: Vanguard",
+    "say": "Former Super Eagles forward Sone Aluko takes charge of Ipswich against Brentford today, the first Nigerian to manage a team in a Premier League match."
+   }
+  ]
+ },
+ "sports": {
+  "big": "PLAYMODE SPORTS",
+  "tag": "PLAYMODE SPORTS",
+  "header": "PLAYMODE SPORTS",
+  "sub": "Fixtures, results and the big sports stories",
+  "date": "Saturday 26 December 2026",
+  "outro": "Sports Desk daily at 4pm, Sports Weekend from 2pm",
+  "say_intro": "Happy Boxing Day! It's Saturday the twenty-sixth of December. Here is your PlayMode Sports bulletin.",
+  "say_outro": "That's your PlayMode Sports. Catch Sports Desk at four p.m. Switch to your PlayMode.",
+  "cards": [
+   {
+    "kicker": "Boxing Day",
+    "title": "Newcastle v Man City at 9pm",
+    "when": "Today, WAT",
+    "body": "Villa v Leeds 1:30pm, four games at 4pm, Hull v Liverpool 6:30pm, then Newcastle host Man City at 9pm.",
+    "cta": "",
+    "source": "Source: Sports Illustrated, Premier League",
+    "say": "Seven Premier League games today. Villa host Leeds at half past one, Hull face Liverpool at half past six, and Newcastle host Manchester City at nine p.m."
+   },
+   {
+    "kicker": "History",
+    "title": "Aluko leads Ipswich v Brentford",
+    "when": "Today, 4pm WAT",
+    "body": "Sone Aluko becomes the first Nigerian to manage a Premier League match. Ipswich are 19th after ten games without a win.",
+    "cta": "",
+    "source": "Source: Vanguard, Yahoo Sports",
+    "say": "Sone Aluko becomes the first Nigerian to manage a Premier League match when Ipswich host Brentford at four p.m. Ipswich are nineteenth."
+   },
+   {
+    "kicker": "4pm games",
+    "title": "Spurs, Everton and Fulham at home",
+    "when": "Today, 4pm WAT",
+    "body": "Everton v Sunderland, Fulham v Brighton, Ipswich v Brentford and Tottenham v Bournemouth all kick off at 4pm.",
+    "cta": "",
+    "source": "Source: Sports Illustrated",
+    "say": "At four p.m., Everton host Sunderland, Fulham face Brighton, and Tottenham take on Bournemouth."
+   },
+   {
+    "kicker": "Sunday",
+    "title": "Palace v Arsenal at 8pm",
+    "when": "Sun 27 Dec, WAT",
+    "body": "Coventry v Chelsea at 3pm and Man United v Forest at 5:30pm, before leaders Arsenal visit Crystal Palace at 8pm.",
+    "cta": "",
+    "source": "Source: Sports Illustrated",
+    "say": "On Sunday, Coventry play Chelsea at three, Manchester United host Forest at half past five, and leaders Arsenal visit Crystal Palace at eight p.m."
+   },
+   {
+    "kicker": "Table",
+    "title": "Arsenal six points clear",
+    "when": "After 16 games",
+    "body": "Arsenal lead with 37 points, six ahead of Manchester City. Manchester United are bottom at Christmas.",
+    "cta": "",
+    "source": "Source: Al Jazeera",
+    "say": "Arsenal lead the Premier League with thirty-seven points, six clear of Manchester City, while Manchester United sit bottom."
+   },
+   {
+    "kicker": "NPFL",
+    "title": "Plateau v Rangers on Monday",
+    "when": "Mon 28 Dec, Jos",
+    "body": "Matchday 19 moves to Monday. Leaders Enugu Rangers, on 35 points, travel to Plateau United in Jos.",
+    "cta": "",
+    "source": "Source: Soccernet NG",
+    "say": "In the N P F L, matchday nineteen is on Monday. Leaders Enugu Rangers, on thirty-five points, visit Plateau United in Jos."
+   }
+  ]
+ },
+ "gospel_gist": {
+  "big": "GOSPEL GIST",
+  "tag": "PLAYMODE GOSPEL",
+  "header": "PLAYMODE GOSPEL GIST",
+  "sub": "Church news, events and gist from across Nigeria",
+  "date": "Saturday 26 December 2026",
+  "outro": "PlayMode Gospel, daily on PlayMode 24",
+  "say_intro": "Happy Boxing Day! It's Saturday the twenty-sixth of December, and this is your PlayMode Gospel Gist.",
+  "say_outro": "That's your Gospel Gist. Have a blessed weekend. Switch to your PlayMode.",
+  "cards": [
+   {
+    "kicker": "Retreat",
+    "title": "Deeper Life retreat ends Monday",
+    "when": "Runs to Mon 28 Dec",
+    "body": "The December Retreat continues at the camp on the Lagos-Ibadan Expressway and at centres nationwide.",
+    "cta": "",
+    "source": "Source: WithinNigeria",
+    "say": "The Deeper Life December Retreat continues until Monday, at the camp on the Lagos-Ibadan Expressway and at centres across the country."
+   },
+   {
+    "kicker": "Conference",
+    "title": "Christ Embassy Sons of Ministry",
+    "when": "27 to 29 Dec",
+    "body": "Christ Embassy's Sons of Ministry conference starts tomorrow, followed by global prayer and fasting from 29 to 31 December.",
+    "cta": "",
+    "source": "Source: WithinNigeria",
+    "say": "Christ Embassy's Sons of Ministry conference starts tomorrow, followed by global prayer and fasting from the twenty-ninth to the thirty-first."
+   },
+   {
+    "kicker": "Crossover",
+    "title": "Daystar New Year's Eve service",
+    "when": "Thu 31 Dec, 6 to 9pm",
+    "body": "Daystar holds its crossover at its Oregun, Lekki, Ikorodu, Alimosho and Badagry centres, and online.",
+    "cta": "",
+    "source": "Source: WithinNigeria",
+    "say": "Daystar Christian Centre holds its New Year's Eve service from six to nine p.m. at its Lagos centres and online."
+   },
+   {
+    "kicker": "Watchnight",
+    "title": "KICC watchnight in Lagos",
+    "when": "Thu 31 Dec, 6pm",
+    "body": "KICC holds its New Year's Eve watchnight service at its Prayer Dome in Lagos.",
+    "cta": "",
+    "source": "Source: WithinNigeria",
+    "say": "K I C C holds its watchnight service at its Prayer Dome in Lagos from six p.m. on New Year's Eve."
+   },
+   {
+    "kicker": "Gaza",
+    "title": "Gaza Christians pray for peace",
+    "when": "Christmas Eve",
+    "body": "Dozens prayed at Holy Family Church, which is sheltering at least 300 Christians who cannot return home.",
+    "cta": "",
+    "source": "Source: Al Jazeera",
+    "say": "In Gaza, Christians gathered at Holy Family Church to pray for peace. The church is sheltering at least three hundred people who cannot return home."
+   }
+  ]
+ },
+ "vibe_gist": {
+  "big": "THE VIBE HQ GIST",
+  "tag": "THE VIBE HQ",
+  "header": "THE VIBE HQ GIST",
+  "sub": "What Nigeria is talking about on X, Google and TikTok",
+  "date": "Saturday 26 December 2026",
+  "outro": "The Vibe HQ, every day on PlayMode 24",
+  "say_intro": "Hey hey, happy Boxing Day! It's Saturday the twenty-sixth of December. This is The Vibe HQ Gist.",
+  "say_outro": "That's the gist for today. Enjoy the holiday. Switch to your PlayMode.",
+  "cards": [
+   {
+    "kicker": "Trending",
+    "title": "Davido and Burna Boy reunite",
+    "when": "Flytime Fest, Lagos",
+    "body": "Davido brought Burna Boy out at Flytime Fest, their first stage reunion in years. Fans are still talking.",
+    "cta": "",
+    "source": "Source: Pulse Nigeria",
+    "say": "Davido brought out Burna Boy at Flytime Fest in Lagos, their first stage reunion in years, and fans are still talking about it."
+   },
+   {
+    "kicker": "Viral video",
+    "title": "Wizkid meets Juma Jux",
+    "when": "Christmas Eve, Lagos",
+    "body": "A clip of Wizkid greeting Tanzanian star Juma Jux at a Lagos club went viral over Christmas.",
+    "cta": "",
+    "source": "Source: Legit.ng",
+    "say": "A clip of Wizkid greeting Tanzanian singer Juma Jux in Lagos on Christmas Eve went viral across social media."
+   },
+   {
+    "kicker": "TikTok",
+    "title": "EF Moon's Me Gan Gan on top",
+    "when": "Chart of 25 Dec",
+    "body": "Me Gan Gan leads Nigeria's TikTok songs, ahead of Good Mood's Plan B and Seyi Vibez's Korin with Burna Boy.",
+    "cta": "",
+    "source": "Source: Tokchart",
+    "say": "E F Moon's Me Gan Gan is the top trending song on TikTok in Nigeria, ahead of Plan B and Seyi Vibez's Korin."
+   },
+   {
+    "kicker": "Box office",
+    "title": "Record N1.17bn cinema weekend",
+    "when": "18 to 20 December",
+    "body": "Nigeria's biggest box office weekend ever, led by Avengers: Doomsday. The Four passed N656m.",
+    "cta": "",
+    "source": "Source: Nairametrics",
+    "say": "Nigerian cinemas had their biggest weekend ever, over one point one seven billion naira, led by Avengers Doomsday."
+   },
+   {
+    "kicker": "Football buzz",
+    "title": "Aluko trends ahead of history",
+    "when": "Today, 4pm WAT",
+    "body": "Fans are hyped as Sone Aluko becomes the first Nigerian to manage a Premier League match.",
+    "cta": "",
+    "source": "Source: Vanguard, Naija News",
+    "say": "Fans are buzzing as Sone Aluko becomes the first Nigerian to manage a Premier League match, Ipswich against Brentford today."
+   }
+  ]
+ },
+ "news_jollof": {
+  "big": "NEWS JOLLOF",
+  "tag": "AT 12",
+  "header": "NEWS JOLLOF AT 12",
+  "sub": "The gist wey matter, for Pidgin",
+  "date": "Saturday 26 December 2026",
+  "outro": "News Jollof, every day for 12 noon on PlayMode 24",
+  "say_intro": "Good afternoon o, happy Boxing Day! Na News Jollof at twelve, the gist wey matter today. Make we enter am!",
+  "say_outro": "Na so we take reach the end. Enjoy your holiday o! Switch to your PlayMode.",
+  "cards": [
+   {
+    "kicker": "Sad news",
+    "title": "Stampede for Calabar: 19 don die",
+    "when": "Christmas Day",
+    "body": "Police talk say at least 19 people die and 12 wound for stampede wey happen for food sharing for Calabar.",
+    "cta": "",
+    "source": "Source: CBS News, TheCable",
+    "say": "Sad news from Calabar. Police talk say at least nineteen people die for stampede during Christmas food sharing. May dem rest in peace."
+   },
+   {
+    "kicker": "Fuel",
+    "title": "Depot petrol price don go up",
+    "when": "N1,100 per litre",
+    "body": "Depot price of petrol don reach N1,100 as crude price rise. NNPC reduce dia Abuja pump price to N1,159.",
+    "cta": "",
+    "source": "Source: Leadership via allAfrica",
+    "say": "Depot price of petrol don reach one thousand, one hundred naira, but N N P C reduce dia Abuja pump price small."
+   },
+   {
+    "kicker": "Holiday",
+    "title": "Monday na holiday too",
+    "when": "28 Dec and 1 Jan",
+    "body": "Monday 28 December na public holiday. First of January na another one.",
+    "cta": "",
+    "source": "Source: Legit.ng",
+    "say": "Monday na public holiday, and first of January na another holiday. Rest well o!"
+   },
+   {
+    "kicker": "Football",
+    "title": "Aluko don make history",
+    "when": "Today, 4pm",
+    "body": "Our own Sone Aluko go manage Ipswich against Brentford, first Nigerian to do am for Premier League.",
+    "cta": "",
+    "source": "Source: Vanguard",
+    "say": "Our own Sone Aluko go manage Ipswich against Brentford today. Na the first Nigerian to do am for Premier League!"
+   },
+   {
+    "kicker": "Weather",
+    "title": "Rain fit fall for Lagos",
+    "when": "Today",
+    "body": "Lagos, Port Harcourt and Benin fit see rain. Abuja and Ibadan go hot reach 36 degrees.",
+    "cta": "",
+    "source": "Source: Open-Meteo",
+    "say": "Rain fit fall for Lagos, Port Harcourt and Benin today. Abuja and Ibadan go hot, thirty-six degrees. Carry umbrella o!"
+   }
+  ]
+ },
+ "live_events": [],
+ "ticker": [
+  "Happy Boxing Day from PlayMode TV!",
+  "Calabar: at least 19 dead in Christmas Day stampede, police say",
+  "Depot petrol price up to N1,100; NNPC Abuja pump price at N1,159",
+  "Sone Aluko makes history as first Nigerian to manage a Premier League match: Ipswich v Brentford, 4pm WAT",
+  "Boxing Day big match: Newcastle v Man City, 9pm WAT; Sunday: Palace v Arsenal, 8pm WAT",
+  "Monday 28 December and Friday 1 January are public holidays",
+  "Record N1.17bn weekend at Nigerian cinemas",
+  "On PlayMode 24 today: Sports Desk at 4pm, PlayMode Prime 5 to 8pm, the 8pm movie"
+ ]
+}
