@@ -345,7 +345,7 @@
   "say_outro": "That's the gist for today. Enjoy your Sunday. Switch to your PlayMode.",
   "cards": [
    {
-    "kicker": "Trending on Google",
+    "kicker": "On Google",
     "title": "Boxing Day football rules search",
     "when": "Past 24 hours",
     "body": "Newcastle v Man City was Nigeria's top Google search, with Hull v Liverpool and Villa v Leeds close behind.",
@@ -372,7 +372,7 @@
     "say": "Nollywood's The Four has made over eight hundred and fifty million naira so far, and Baba Segi's Wives is close behind."
    },
    {
-    "kicker": "Still trending",
+    "kicker": "Trending",
     "title": "Davido and Burna Boy on one stage",
     "when": "22 and 23 December, Lagos",
     "body": "The pair performed together at Flytime Fest and again at the Elumelu reception, where they sang With You.",
@@ -381,7 +381,7 @@
     "say": "Davido and Burna Boy are still the talk of the week after performing together twice in Lagos, including With You at the Elumelu reception."
    },
    {
-    "kicker": "Year in music",
+    "kicker": "Music",
     "title": "Asake tops Spotify Wrapped",
     "when": "Nigeria, 2026",
     "body": "Asake was Nigeria's most-streamed artist of 2026, ahead of Wizkid and Seyi Vibez. Jogodo was the top song.",
