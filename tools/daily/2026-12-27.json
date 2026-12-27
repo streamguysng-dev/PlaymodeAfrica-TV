@@ -1,0 +1,462 @@
+{
+ "date": "2026-12-27",
+ "weather": {
+  "Lagos": [
+   [
+    51,
+    80
+   ],
+   [
+    31,
+    31
+   ],
+   [
+    28,
+    25
+   ],
+   [
+    75,
+    90
+   ]
+  ],
+  "Abuja": [
+   [
+    2,
+    3
+   ],
+   [
+    35,
+    33
+   ],
+   [
+    23,
+    24
+   ],
+   [
+    1,
+    0
+   ]
+  ],
+  "Onitsha": [
+   [
+    51,
+    51
+   ],
+   [
+    33,
+    33
+   ],
+   [
+    25,
+    25
+   ],
+   [
+    4,
+    12
+   ]
+  ],
+  "Port Harcourt": [
+   [
+    55,
+    80
+   ],
+   [
+    36,
+    32
+   ],
+   [
+    26,
+    25
+   ],
+   [
+    84,
+    88
+   ]
+  ],
+  "Enugu": [
+   [
+    3,
+    3
+   ],
+   [
+    33,
+    33
+   ],
+   [
+    22,
+    23
+   ],
+   [
+    0,
+    4
+   ]
+  ],
+  "Kano": [
+   [
+    3,
+    3
+   ],
+   [
+    29,
+    29
+   ],
+   [
+    16,
+    16
+   ],
+   [
+    0,
+    1
+   ]
+  ],
+  "Ibadan": [
+   [
+    3,
+    51
+   ],
+   [
+    35,
+    33
+   ],
+   [
+    25,
+    25
+   ],
+   [
+    6,
+    35
+   ]
+  ],
+  "Benin City": [
+   [
+    51,
+    51
+   ],
+   [
+    35,
+    35
+   ],
+   [
+    26,
+    26
+   ],
+   [
+    8,
+    14
+   ]
+  ]
+ },
+ "weather_say": [
+  "Good morning, it's Sunday the twenty-seventh of December. Here is your PlayMode weather across Nigeria.",
+  "Today, Port Harcourt is hottest at thirty-six degrees with a good chance of rain. Lagos may see drizzle, around thirty-one degrees, while Abuja stays dry at thirty-five.",
+  "Tomorrow, showers are likely in Lagos and Port Harcourt. Benin City reaches thirty-five degrees, Abuja is dry at thirty-three, and Kano stays cool and sunny.",
+  "Carry an umbrella if you are heading out in the south. Enjoy your Sunday. Switch to your PlayMode."
+ ],
+ "news_clips": [],
+ "sports_clips": [],
+ "headlines": {
+  "big": "PLAYMODE HEADLINES",
+  "tag": "PLAYMODE NEWS",
+  "header": "PLAYMODE HEADLINES",
+  "sub": "The stories Nigeria is talking about today",
+  "date": "Sunday 27 December 2026",
+  "outro": "News every day at 9am, noon and 6pm",
+  "say_intro": "Good morning, it's Sunday the twenty-seventh of December. Here are your PlayMode headlines.",
+  "say_outro": "Those are your PlayMode headlines. News again at noon and six p.m. Switch to your PlayMode.",
+  "cards": [
+   {
+    "kicker": "Bauchi",
+    "title": "Crowd crush at Government House",
+    "when": "Saturday, Bauchi",
+    "body": "Governor Bala Mohammed says about 20 women died in a surge at his Christmas reception. He declared mourning; police are investigating.",
+    "cta": "",
+    "source": "Source: CNN via Latin Times",
+    "say": "In Bauchi, Governor Bala Mohammed says about twenty women died in a crowd surge at his Christmas reception. Police have opened an investigation."
+   },
+   {
+    "kicker": "Calabar",
+    "title": "Tinubu summons Cross River governor",
+    "when": "After Christmas Day crush",
+    "body": "The President summoned Governor Bassey Otu over the Calabar stampede that killed 19. The state has ordered an inquiry and will pay hospital bills.",
+    "cta": "",
+    "source": "Source: Naija News, Latin Times",
+    "say": "President Tinubu has summoned Governor Bassey Otu over the Calabar stampede that killed nineteen people. The state has ordered a full inquiry."
+   },
+   {
+    "kicker": "Relief",
+    "title": "Food aid rolls out across the North",
+    "when": "Launched in Jos",
+    "body": "The Federal Government has begun giving food and nutrition support to vulnerable households across the three northern zones.",
+    "cta": "",
+    "source": "Source: Naija News",
+    "say": "The Federal Government has started distributing food and nutrition support to vulnerable households across northern Nigeria, beginning in Jos."
+   },
+   {
+    "kicker": "Security",
+    "title": "Chad says 56 soldiers killed",
+    "when": "Boko Haram attack",
+    "body": "Chad's government says 56 soldiers were killed in an attack by Boko Haram.",
+    "cta": "",
+    "source": "Source: Al Jazeera",
+    "say": "Neighbouring Chad says fifty-six of its soldiers were killed in an attack by Boko Haram."
+   },
+   {
+    "kicker": "World",
+    "title": "Ships hit mines near Hormuz",
+    "when": "Friday, Gulf of Oman",
+    "body": "Iran's navy says a tanker caught fire after hitting a mine east of the Strait of Hormuz, the third vessel hit in a day.",
+    "cta": "",
+    "source": "Source: Al Jazeera",
+    "say": "Iran's navy says a tanker caught fire after hitting a mine near the Strait of Hormuz, the third ship to be hit in a day."
+   },
+   {
+    "kicker": "Football",
+    "title": "City close gap on Arsenal",
+    "when": "Arsenal at Palace, 8pm",
+    "body": "Manchester City won 2-1 at Newcastle to sit three points behind leaders Arsenal, who visit Crystal Palace tonight.",
+    "cta": "",
+    "source": "Source: Guardian Nigeria, Sky Sports",
+    "say": "Manchester City won two one at Newcastle and are now three points behind Arsenal, who play Crystal Palace tonight at eight."
+   }
+  ]
+ },
+ "sports": {
+  "big": "PLAYMODE SPORTS",
+  "tag": "PLAYMODE SPORTS",
+  "header": "PLAYMODE SPORTS",
+  "sub": "Fixtures, results and the big sports stories",
+  "date": "Sunday 27 December 2026",
+  "outro": "Sports Desk daily at 4pm, Sports Weekend from 2pm",
+  "say_intro": "Good morning, it's Sunday the twenty-seventh of December. Here is your PlayMode Sports bulletin.",
+  "say_outro": "That's your PlayMode Sports. Catch Sports Desk at four p.m. Switch to your PlayMode.",
+  "cards": [
+   {
+    "kicker": "Big match",
+    "title": "Palace v Arsenal at 8pm",
+    "when": "Today, WAT",
+    "body": "Leaders Arsenal visit Crystal Palace at Selhurst Park needing a win to go six points clear again.",
+    "cta": "",
+    "source": "Source: Sky Sports, Guardian Nigeria",
+    "say": "Tonight's big match: leaders Arsenal visit Crystal Palace, kick-off at eight p.m. A win puts them six points clear again."
+   },
+   {
+    "kicker": "Also today",
+    "title": "Chelsea and Man United in action",
+    "when": "Today, WAT",
+    "body": "Coventry host Chelsea at 3pm, then Manchester United face Nottingham Forest at Old Trafford at 5:30pm.",
+    "cta": "",
+    "source": "Source: Sports Mole, Sky Sports",
+    "say": "Also today, Coventry host Chelsea at three p.m., and Manchester United face Nottingham Forest at half past five."
+   },
+   {
+    "kicker": "Result",
+    "title": "Doku winner lifts Man City",
+    "when": "Saturday, Newcastle 1-2 City",
+    "body": "Haaland scored first, Jacob Murphy levelled, and Jeremy Doku struck two minutes later to win it for City.",
+    "cta": "",
+    "source": "Source: Guardian Nigeria, Sky Sports",
+    "say": "On Boxing Day, Haaland scored first, Jacob Murphy levelled for Newcastle, and Jeremy Doku won it for Manchester City two minutes later."
+   },
+   {
+    "kicker": "Boxing Day",
+    "title": "Brighton thrash Fulham 4-0",
+    "when": "Saturday's results",
+    "body": "Villa 2-0 Leeds, Spurs 1-0 Bournemouth, Sunderland 2-0 Everton and Hull 1-1 Liverpool. Aluko's Ipswich drew 0-0 with Brentford.",
+    "cta": "",
+    "source": "Source: Sky Sports, Dongqiudi",
+    "say": "Brighton beat Fulham four nil, Villa beat Leeds two nil, and Hull held Liverpool. Sone Aluko's Ipswich drew nil nil with Brentford."
+   },
+   {
+    "kicker": "NPFL",
+    "title": "Kano Pillars v Rivers United",
+    "when": "Mon 28 Dec, 4pm WAT",
+    "body": "Leaders Rivers United visit Kano Pillars, who beat Enugu Rangers last time out, in Matchday 19.",
+    "cta": "",
+    "source": "Source: Sport News Africa, BusinessDay",
+    "say": "In the N P F L on Monday, leaders Rivers United visit Kano Pillars, kick-off at four p.m."
+   }
+  ]
+ },
+ "gospel_gist": {
+  "big": "GOSPEL GIST",
+  "tag": "PLAYMODE GOSPEL",
+  "header": "PLAYMODE GOSPEL GIST",
+  "sub": "Church news, events and gist from across Nigeria",
+  "date": "Sunday 27 December 2026",
+  "outro": "PlayMode Gospel, daily on PlayMode 24",
+  "say_intro": "Good morning, it's Sunday the twenty-seventh of December, and this is your PlayMode Gospel Gist.",
+  "say_outro": "That's your Gospel Gist. Have a blessed Sunday. Switch to your PlayMode.",
+  "cards": [
+   {
+    "kicker": "Conference",
+    "title": "Christ Embassy Sons of Ministry",
+    "when": "27 to 29 December",
+    "body": "LoveWorld's Sons of Ministry conference with Pastor Chris Oyakhilome begins today and runs until Tuesday.",
+    "cta": "",
+    "source": "Source: WithinNigeria",
+    "say": "Christ Embassy's Sons of Ministry conference with Pastor Chris Oyakhilome begins today and runs until Tuesday."
+   },
+   {
+    "kicker": "Retreat",
+    "title": "RCCG Young Ministers Retreat",
+    "when": "26 to 30 December",
+    "body": "The Young Ministers Retreat is on at the Old Auditorium, Redemption City, Ogun State, until Wednesday.",
+    "cta": "",
+    "source": "Source: City People",
+    "say": "The R C C G Young Ministers Retreat is under way at Redemption City in Ogun State, and runs until Wednesday."
+   },
+   {
+    "kicker": "Retreat",
+    "title": "Deeper Life retreat ends Monday",
+    "when": "Runs to Mon 28 Dec",
+    "body": "Pastor William Kumuyi's Global December Retreat continues at the conference centre on the Lagos-Ibadan Expressway.",
+    "cta": "",
+    "source": "Source: WithinNigeria",
+    "say": "Deeper Life's Global December Retreat with Pastor William Kumuyi continues on the Lagos Ibadan Expressway, ending on Monday."
+   },
+   {
+    "kicker": "Crossover",
+    "title": "Churches set New Year's Eve times",
+    "when": "Thursday 31 December",
+    "body": "Daystar holds its crossover service from 6 to 9pm, and KICC's watchnight in Lagos starts at 6pm.",
+    "cta": "",
+    "source": "Source: WithinNigeria",
+    "say": "Crossover plans are out. Daystar holds its New Year's Eve service from six to nine p.m., and K I C C's watchnight in Lagos starts at six."
+   },
+   {
+    "kicker": "Gist",
+    "title": "Nathaniel Bassey: family first",
+    "when": "Thanksgiving in Leicester",
+    "body": "The gospel singer told a thanksgiving service in the UK that his family comes first, even above major events.",
+    "cta": "",
+    "source": "Source: Naija News",
+    "say": "Gospel singer Nathaniel Bassey told a thanksgiving service in the United Kingdom that his family comes first, even before big events."
+   }
+  ]
+ },
+ "vibe_gist": {
+  "big": "THE VIBE HQ GIST",
+  "tag": "THE VIBE HQ",
+  "header": "THE VIBE HQ GIST",
+  "sub": "What Nigeria is talking about on X, Google and TikTok",
+  "date": "Sunday 27 December 2026",
+  "outro": "The Vibe HQ, every day on PlayMode 24",
+  "say_intro": "Hey hey, it's Sunday the twenty-seventh of December! This is The Vibe HQ Gist.",
+  "say_outro": "That's the gist for today. Enjoy your Sunday. Switch to your PlayMode.",
+  "cards": [
+   {
+    "kicker": "Trending on Google",
+    "title": "Boxing Day football rules search",
+    "when": "Past 24 hours",
+    "body": "Newcastle v Man City was Nigeria's top Google search, with Hull v Liverpool and Villa v Leeds close behind.",
+    "cta": "",
+    "source": "Source: Google Trends, Sky Sports",
+    "say": "Football ruled Google in Nigeria. Newcastle against Manchester City was the top search, with Hull against Liverpool close behind."
+   },
+   {
+    "kicker": "Box office",
+    "title": "Cinemas cross N2bn in one week",
+    "when": "18 to 24 December",
+    "body": "Nigerian cinemas sold over N2 billion in tickets in a week for the first time, led by Avengers: Doomsday.",
+    "cta": "",
+    "source": "Source: Nairametrics",
+    "say": "Nigerian cinemas sold over two billion naira in tickets in one week for the first time, led by Avengers Doomsday."
+   },
+   {
+    "kicker": "Nollywood",
+    "title": "The Four heads for N1bn",
+    "when": "Two weeks in cinemas",
+    "body": "The Four has made N851.9 million so far, while The Secret Lives of Baba Segi's Wives is on N682.8 million.",
+    "cta": "",
+    "source": "Source: Nairametrics",
+    "say": "Nollywood's The Four has made over eight hundred and fifty million naira so far, and Baba Segi's Wives is close behind."
+   },
+   {
+    "kicker": "Still trending",
+    "title": "Davido and Burna Boy on one stage",
+    "when": "22 and 23 December, Lagos",
+    "body": "The pair performed together at Flytime Fest and again at the Elumelu reception, where they sang With You.",
+    "cta": "",
+    "source": "Source: Afreeque, Pulse Nigeria",
+    "say": "Davido and Burna Boy are still the talk of the week after performing together twice in Lagos, including With You at the Elumelu reception."
+   },
+   {
+    "kicker": "Year in music",
+    "title": "Asake tops Spotify Wrapped",
+    "when": "Nigeria, 2026",
+    "body": "Asake was Nigeria's most-streamed artist of 2026, ahead of Wizkid and Seyi Vibez. Jogodo was the top song.",
+    "cta": "",
+    "source": "Source: BellaNaija",
+    "say": "As the year wraps up, Asake was Nigeria's most streamed artist on Spotify, ahead of Wizkid and Seyi Vibez."
+   }
+  ]
+ },
+ "news_jollof": {
+  "big": "NEWS JOLLOF",
+  "tag": "AT 12",
+  "header": "NEWS JOLLOF AT 12",
+  "sub": "The gist wey matter, for Pidgin",
+  "date": "Sunday 27 December 2026",
+  "outro": "News Jollof, every day for 12 noon on PlayMode 24",
+  "say_intro": "Good afternoon o! Na News Jollof at twelve, the gist wey matter today. Make we enter am!",
+  "say_outro": "Na so we take reach the end. Enjoy your Sunday o! Switch to your PlayMode.",
+  "cards": [
+   {
+    "kicker": "Sad news",
+    "title": "Crowd crush for Bauchi too",
+    "when": "Saturday",
+    "body": "Governor talk say about 20 women die when crowd push for Government House Christmas party. Police dey investigate.",
+    "cta": "",
+    "source": "Source: CNN via Latin Times",
+    "say": "Another sad news. For Bauchi, governor talk say about twenty women die when crowd push for Government House Christmas party."
+   },
+   {
+    "kicker": "Calabar",
+    "title": "Tinubu don call Otu",
+    "when": "After the stampede",
+    "body": "President don summon Cross River governor over the Calabar stampede wey kill 19. Inquiry don start.",
+    "cta": "",
+    "source": "Source: Naija News",
+    "say": "President Tinubu don call Cross River governor about the Calabar stampede wey kill nineteen people. Dem don start inquiry."
+   },
+   {
+    "kicker": "Holiday",
+    "title": "Monday na public holiday",
+    "when": "28 Dec and 1 Jan",
+    "body": "Government don declare Monday 28 December and Friday 1 January as public holiday. Rest well o.",
+    "cta": "",
+    "source": "Source: Legit.ng",
+    "say": "Una hear? Monday na public holiday, and Friday first of January too. Rest well o."
+   },
+   {
+    "kicker": "Football",
+    "title": "Arsenal go face Palace tonight",
+    "when": "8pm",
+    "body": "Man City don win Newcastle 2-1, so Arsenal lead don reduce to three points. Dem go play Palace by 8pm.",
+    "cta": "",
+    "source": "Source: Guardian Nigeria, Sky Sports",
+    "say": "Man City don beat Newcastle two one, so Arsenal lead don reduce to three points. Arsenal go play Palace by eight tonight."
+   },
+   {
+    "kicker": "Weather",
+    "title": "Rain fit fall for Lagos",
+    "when": "Today and tomorrow",
+    "body": "Lagos and Port Harcourt fit see rain today and tomorrow. Abuja and Kano go dry.",
+    "cta": "",
+    "source": "Source: Open-Meteo",
+    "say": "Rain fit fall for Lagos and Port Harcourt today and tomorrow, but Abuja and Kano go dry. Carry umbrella o."
+   }
+  ]
+ },
+ "live_events": [],
+ "ticker": [
+  "Good morning from PlayMode TV, Sunday 27 December",
+  "Bauchi: governor says about 20 women died in crowd surge at Christmas reception",
+  "Tinubu summons Cross River governor over Calabar stampede that killed 19",
+  "Big match today: Crystal Palace v Arsenal, 8pm WAT; Man Utd v Forest 5:30pm",
+  "Man City win 2-1 at Newcastle, three points behind Arsenal",
+  "Monday 28 December and Friday 1 January are public holidays",
+  "Nigerian cinemas cross N2 billion in a single week for the first time",
+  "On PlayMode 24 today: Sports Desk at 4pm, PlayMode Prime 5 to 8pm, the 8pm movie"
+ ]
+}
