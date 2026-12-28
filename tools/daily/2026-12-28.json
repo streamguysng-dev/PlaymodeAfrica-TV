@@ -1,0 +1,480 @@
+{
+ "date": "2026-12-28",
+ "weather": {
+  "Lagos": [
+   [
+    51,
+    53
+   ],
+   [
+    32,
+    31
+   ],
+   [
+    28,
+    27
+   ],
+   [
+    92,
+    88
+   ]
+  ],
+  "Abuja": [
+   [
+    3,
+    3
+   ],
+   [
+    32,
+    35
+   ],
+   [
+    25,
+    25
+   ],
+   [
+    2,
+    0
+   ]
+  ],
+  "Onitsha": [
+   [
+    51,
+    3
+   ],
+   [
+    32,
+    33
+   ],
+   [
+    25,
+    24
+   ],
+   [
+    18,
+    1
+   ]
+  ],
+  "Port Harcourt": [
+   [
+    95,
+    3
+   ],
+   [
+    31,
+    33
+   ],
+   [
+    24,
+    24
+   ],
+   [
+    89,
+    0
+   ]
+  ],
+  "Enugu": [
+   [
+    51,
+    2
+   ],
+   [
+    33,
+    34
+   ],
+   [
+    23,
+    22
+   ],
+   [
+    6,
+    0
+   ]
+  ],
+  "Kano": [
+   [
+    3,
+    53
+   ],
+   [
+    30,
+    28
+   ],
+   [
+    17,
+    16
+   ],
+   [
+    2,
+    6
+   ]
+  ],
+  "Ibadan": [
+   [
+    51,
+    3
+   ],
+   [
+    33,
+    34
+   ],
+   [
+    25,
+    25
+   ],
+   [
+    24,
+    2
+   ]
+  ],
+  "Benin City": [
+   [
+    51,
+    3
+   ],
+   [
+    34,
+    35
+   ],
+   [
+    26,
+    25
+   ],
+   [
+    26,
+    0
+   ]
+  ]
+ },
+ "weather_say": [
+  "Good morning, it's Monday the twenty-eighth of December. Here is your PlayMode weather across Nigeria.",
+  "Today, Lagos is wet, with drizzle and a high chance of rain at thirty-two degrees. Port Harcourt may see thunderstorms. Abuja stays dry at thirty-two, and Benin City is hottest at thirty-four.",
+  "Tomorrow, Lagos stays showery at thirty-one degrees, while the rest of the south dries out. Abuja and Benin City reach thirty-five, and Kano stays cool at night.",
+  "Keep an umbrella close in Lagos and enjoy the public holiday. Switch to your PlayMode."
+ ],
+ "news_clips": [],
+ "sports_clips": [],
+ "headlines": {
+  "big": "PLAYMODE HEADLINES",
+  "tag": "PLAYMODE NEWS",
+  "header": "PLAYMODE HEADLINES",
+  "sub": "The stories Nigeria is talking about today",
+  "date": "Monday 28 December 2026",
+  "outro": "News every day at 9am, noon and 6pm",
+  "say_intro": "Good morning, it's Monday the twenty-eighth of December. Here are your PlayMode headlines.",
+  "say_outro": "Those are your PlayMode headlines. Stay safe this holiday season. Switch to your PlayMode.",
+  "cards": [
+   {
+    "kicker": "Ebonyi",
+    "title": "12 die in third festive stampede",
+    "when": "Saturday, Ohaukwu",
+    "body": "Police say at least 12 died when crowds gathered to welcome a dignitary home. Twenty people are in hospital.",
+    "cta": "",
+    "source": "Source: Al Jazeera",
+    "say": "In Ebonyi State, police say at least twelve people died in a crowd crush on Saturday. It is the third deadly stampede of the festive season."
+   },
+   {
+    "kicker": "Bauchi",
+    "title": "Governor apologises after crush",
+    "when": "Government House, Bauchi",
+    "body": "Governor Bala Mohammed said he feels guilty and asked Christians for forgiveness. Reports put the toll at 21.",
+    "cta": "",
+    "source": "Source: Naija News",
+    "say": "Bauchi Governor Bala Mohammed has apologised to Christians after a crowd crush at a Christmas gathering. Reports say twenty-one people died."
+   },
+   {
+    "kicker": "Safety first",
+    "title": "Calls for safer aid events",
+    "when": "After three stampedes",
+    "body": "President Tinubu ordered probes into the first two crushes, and states are warning organisers to plan aid events safely.",
+    "cta": "",
+    "source": "Source: Al Jazeera",
+    "say": "President Tinubu has ordered investigations into the earlier stampedes, and several states are warning organisers to make charity events safe."
+   },
+   {
+    "kicker": "Holiday",
+    "title": "Today is a public holiday",
+    "when": "Monday 28 December",
+    "body": "The Federal Government declared today a public holiday for Boxing Day. Friday, New Year's Day, is also a holiday.",
+    "cta": "Enjoy, and stay safe",
+    "source": "Source: Legit.ng",
+    "say": "Today is a public holiday for Boxing Day, as declared by the Federal Government. Friday, New Year's Day, is a holiday too."
+   },
+   {
+    "kicker": "Christmas message",
+    "title": "CAN calls for peaceful 2027 polls",
+    "when": "Christmas message",
+    "body": "CAN President Daniel Okoh urged peace, unity and help for vulnerable people, and warned against violence and vote-buying.",
+    "cta": "",
+    "source": "Source: The Guardian Nigeria",
+    "say": "The Christian Association of Nigeria has called for peace and unity, and urged everyone to help vulnerable people this season."
+   },
+   {
+    "kicker": "Football",
+    "title": "Arsenal held 1-1 at Palace",
+    "when": "Sunday, Selhurst Park",
+    "body": "Kai Havertz scored, but Axel Disasi equalised ten minutes from time. Arsenal stay top, four points clear of City.",
+    "cta": "",
+    "source": "Source: Naija News, Ahram Online",
+    "say": "In the Premier League, Arsenal were held one all at Crystal Palace. They stay top, four points clear of Manchester City."
+   }
+  ]
+ },
+ "sports": {
+  "big": "PLAYMODE SPORTS",
+  "tag": "PLAYMODE SPORTS",
+  "header": "PLAYMODE SPORTS",
+  "sub": "Fixtures, results and the big sports stories",
+  "date": "Monday 28 December 2026",
+  "outro": "Sports Desk daily at 4pm, Sports Weekend from 2pm",
+  "say_intro": "Good morning, it's Monday the twenty-eighth of December. Here is your PlayMode Sports bulletin.",
+  "say_outro": "That's your PlayMode Sports. Catch Sports Desk at four p.m. Switch to your PlayMode.",
+  "cards": [
+   {
+    "kicker": "Result",
+    "title": "Disasi denies Arsenal at Palace",
+    "when": "Sunday, Palace 1-1 Arsenal",
+    "body": "Havertz put Arsenal ahead on 71 minutes before Disasi levelled on 80. The Gunners stay four points clear.",
+    "cta": "",
+    "source": "Source: Naija News, Ahram Online",
+    "say": "Kai Havertz put Arsenal ahead at Crystal Palace, but Axel Disasi levelled ten minutes from time. Arsenal stay four points clear at the top."
+   },
+   {
+    "kicker": "Hat-trick",
+    "title": "Joao Pedro fires Chelsea to 3-1 win",
+    "when": "Sunday, Coventry 1-3 Chelsea",
+    "body": "Joao Pedro scored all three goals at Coventry. Ephron Mason-Clark pulled one back for the home side.",
+    "cta": "",
+    "source": "Source: Fox Sports",
+    "say": "Joao Pedro scored a hat-trick as Chelsea won three one at Coventry."
+   },
+   {
+    "kicker": "Result",
+    "title": "Man United climb out of the drop",
+    "when": "Sunday, Man Utd 2-0 Forest",
+    "body": "Youri Tielemans and Marcus Rashford struck just after half-time to lift United out of the bottom three.",
+    "cta": "",
+    "source": "Source: Naija News",
+    "say": "Manchester United beat Nottingham Forest two nil, with goals from Tielemans and Rashford, to climb out of the relegation zone."
+   },
+   {
+    "kicker": "NPFL",
+    "title": "Kano Pillars host leaders Rivers",
+    "when": "Today, Kano",
+    "body": "Leaders Rivers United, level on 35 points with Rangers, visit third-placed Kano Pillars on 33 in Matchday 19.",
+    "cta": "",
+    "source": "Source: Soccernet.ng",
+    "say": "In the N P F L today, leaders Rivers United visit Kano Pillars, who are just two points behind them."
+   },
+   {
+    "kicker": "Tuesday",
+    "title": "Everton v Man City at 9:15pm",
+    "when": "Tue 29 Dec, WAT",
+    "body": "Spurs v Brighton and Hull v Leeds kick off at 8:30pm, then City visit Everton at 9:15pm.",
+    "cta": "",
+    "source": "Source: Sports Illustrated",
+    "say": "On Tuesday, Spurs host Brighton at half past eight p.m., and Manchester City visit Everton at a quarter past nine."
+   },
+   {
+    "kicker": "Wednesday",
+    "title": "Fulham v Arsenal, Villa v Liverpool",
+    "when": "Wed 30 Dec, WAT",
+    "body": "Fulham host Arsenal and Man United face Sunderland at 8:30pm. Villa v Liverpool kicks off at 9:15pm.",
+    "cta": "",
+    "source": "Source: Sports Illustrated",
+    "say": "On Wednesday, leaders Arsenal visit Fulham at half past eight p.m., and Aston Villa host Liverpool at a quarter past nine."
+   }
+  ]
+ },
+ "gospel_gist": {
+  "big": "GOSPEL GIST",
+  "tag": "PLAYMODE GOSPEL",
+  "header": "PLAYMODE GOSPEL GIST",
+  "sub": "Church news, events and gist from across Nigeria",
+  "date": "Monday 28 December 2026",
+  "outro": "PlayMode Gospel, daily on PlayMode 24",
+  "say_intro": "Good morning, it's Monday the twenty-eighth of December. Here is your PlayMode Gospel Gist.",
+  "say_outro": "That's your Gospel Gist. Have a blessed day. Switch to your PlayMode.",
+  "cards": [
+   {
+    "kicker": "Last day",
+    "title": "Deeper Life retreat ends today",
+    "when": "Mon 28 Dec",
+    "body": "The Deeper Life Global December Retreat closes today at the conference centre on the Lagos-Ibadan Expressway.",
+    "cta": "",
+    "source": "Source: WithinNigeria",
+    "say": "The Deeper Life Global December Retreat comes to a close today at the conference centre on the Lagos Ibadan Expressway."
+   },
+   {
+    "kicker": "Christ Embassy",
+    "title": "Three days of prayer and fasting",
+    "when": "Tue 29 to Thu 31 Dec",
+    "body": "Christ Embassy holds global prayer and fasting from Tuesday, leading into its New Year's Eve service.",
+    "cta": "",
+    "source": "Source: WithinNigeria",
+    "say": "Christ Embassy begins three days of global prayer and fasting on Tuesday, leading into its New Year's Eve service."
+   },
+   {
+    "kicker": "Crossover",
+    "title": "Churches set crossover nights",
+    "when": "Thu 31 Dec, evening",
+    "body": "RCCG gathers at Redemption City, Winners at Faith Tabernacle, Ota, and Dunamis at the Glory Dome, Abuja.",
+    "cta": "Check your church's notice",
+    "source": "Source: NaijaSabi",
+    "say": "On New Year's Eve, R C C G gathers at Redemption City, Winners at Faith Tabernacle in Ota, and Dunamis at the Glory Dome in Abuja."
+   },
+   {
+    "kicker": "Watchnight",
+    "title": "KICC and Daystar times out",
+    "when": "Thu 31 Dec, from 6pm",
+    "body": "KICC holds its watchnight at the Prayer Dome, Lagos. Daystar runs services at its Lagos centres from 6pm to 9pm.",
+    "cta": "",
+    "source": "Source: WithinNigeria",
+    "say": "K I C C holds its watchnight at the Prayer Dome in Lagos, while Daystar runs New Year's Eve services from six to nine p.m."
+   },
+   {
+    "kicker": "CAN",
+    "title": "Help the vulnerable, says CAN",
+    "when": "Christmas message",
+    "body": "CAN President Archbishop Daniel Okoh urged Christians and Muslims to show respect and care for people in need.",
+    "cta": "",
+    "source": "Source: The Guardian Nigeria",
+    "say": "Archbishop Daniel Okoh of the Christian Association of Nigeria urged Christians and Muslims to respect one another and care for people in need."
+   },
+   {
+    "kicker": "New music",
+    "title": "Susu and Banky W: On My Way",
+    "when": "New video",
+    "body": "The couple's lead single from their coming album Not Easily Broken is among the month's new gospel videos.",
+    "cta": "Listen now",
+    "source": "Source: BellaNaija",
+    "say": "Susu and Banky W have released On My Way, the lead single from their coming album, Not Easily Broken."
+   }
+  ]
+ },
+ "vibe_gist": {
+  "big": "THE VIBE HQ GIST",
+  "tag": "THE VIBE HQ",
+  "header": "THE VIBE HQ GIST",
+  "sub": "What Nigeria is talking about on X, Google and TikTok",
+  "date": "Monday 28 December 2026",
+  "outro": "The Vibe HQ, every day on PlayMode 24",
+  "say_intro": "Hey hey, it's Monday the twenty-eighth of December. Here's your Vibe H Q gist.",
+  "say_outro": "That's the gist for today. Stay vibing. Switch to your PlayMode.",
+  "cards": [
+   {
+    "kicker": "Trending on Google",
+    "title": "Palace v Arsenal tops searches",
+    "when": "Last 24 hours",
+    "body": "Palace v Arsenal, Man United v Forest and Coventry v Chelsea each drew over 200,000 Nigerian searches.",
+    "cta": "",
+    "source": "Source: Google Trends",
+    "say": "Football ruled Google in Nigeria, with Palace versus Arsenal, Manchester United versus Forest and Coventry versus Chelsea all trending."
+   },
+   {
+    "kicker": "Trending",
+    "title": "Joao Pedro hat-trick has fans talking",
+    "when": "Sunday",
+    "body": "Chelsea's Joao Pedro scored all three goals in a 3-1 win at Coventry and his name climbed Google searches.",
+    "cta": "",
+    "source": "Source: Fox Sports, Google Trends",
+    "say": "Joao Pedro is trending after his hat-trick for Chelsea at Coventry."
+   },
+   {
+    "kicker": "Concert",
+    "title": "Davido wraps National Theatre run",
+    "when": "Detty December",
+    "body": "Davido closed a three-day concert series at the National Theatre, one of dozens of shows across Lagos this season.",
+    "cta": "",
+    "source": "Source: NPR",
+    "say": "Davido has wrapped up a three-day concert run at the National Theatre, as Detty December keeps Lagos buzzing."
+   },
+   {
+    "kicker": "On TikTok",
+    "title": "Seyi Vibez and Burna's Korin climbs",
+    "when": "This week",
+    "body": "Korin by Seyi Vibez featuring Burna Boy grew almost 90 percent on TikTok Nigeria. EF Moon's Me Gan Gan still leads.",
+    "cta": "",
+    "source": "Source: Tokchart",
+    "say": "On TikTok, Korin by Seyi Vibez and Burna Boy is climbing fast, while Me Gan Gan by E F Moon still leads."
+   },
+   {
+    "kicker": "Coming up",
+    "title": "Swaguu Live and Lagos Countdown",
+    "when": "Tue 29 and Thu 31 Dec",
+    "body": "Seyi Vibez's Swaguu Live concert is on Tuesday, and the Greater Lagos Countdown is at Tafawa Balewa Square on Thursday.",
+    "cta": "",
+    "source": "Source: Nairametrics",
+    "say": "Seyi Vibez brings Swaguu Live on Tuesday, and the Greater Lagos Countdown holds at Tafawa Balewa Square on New Year's Eve."
+   }
+  ]
+ },
+ "news_jollof": {
+  "big": "NEWS JOLLOF",
+  "tag": "AT 12",
+  "header": "NEWS JOLLOF AT 12",
+  "sub": "The gist wey matter, for Pidgin",
+  "date": "Monday 28 December 2026",
+  "outro": "News Jollof, every day for 12 noon on PlayMode 24",
+  "say_intro": "Good afternoon o! Na News Jollof at twelve, the gist wey matter today. Make we enter am!",
+  "say_outro": "Na so we go do am today. Una stay safe this holiday. Switch to your PlayMode!",
+  "cards": [
+   {
+    "kicker": "Ebonyi",
+    "title": "Another stampede: 12 don die",
+    "when": "Saturday, Ohaukwu",
+    "body": "Police talk say at least 12 people die when crowd rush to welcome one big man for Ebonyi. 20 still dey hospital.",
+    "cta": "",
+    "source": "Source: Al Jazeera",
+    "say": "For Ebonyi, police talk say at least twelve people don die for crowd crush on Saturday. Twenty people still dey hospital."
+   },
+   {
+    "kicker": "Bauchi",
+    "title": "Governor beg Christians",
+    "when": "Bauchi",
+    "body": "Governor Bala Mohammed talk say e feel guilty after the crowd crush for Government House, and e beg for forgiveness.",
+    "cta": "",
+    "source": "Source: Naija News",
+    "say": "Bauchi governor Bala Mohammed don beg Christians after the crowd crush for Government House. E talk say e feel guilty well well."
+   },
+   {
+    "kicker": "Holiday",
+    "title": "Today na public holiday",
+    "when": "Monday 28 December",
+    "body": "Government don declare today holiday for Boxing Day. Friday, New Year Day, na holiday too.",
+    "cta": "",
+    "source": "Source: Legit.ng",
+    "say": "Today na public holiday o! And Friday, New Year Day, na another holiday."
+   },
+   {
+    "kicker": "Fuel",
+    "title": "NNPC price for Abuja don drop",
+    "when": "From 21 December",
+    "body": "NNPC cut petrol price by thirty-one naira to one thousand, one hundred and fifty-nine naira for some Abuja stations.",
+    "cta": "",
+    "source": "Source: Legit.ng",
+    "say": "NNPC don reduce petrol price for some Abuja stations to one thousand, one hundred and fifty-nine naira per litre."
+   },
+   {
+    "kicker": "Weather",
+    "title": "Rain fit fall for Lagos",
+    "when": "Today",
+    "body": "Lagos fit see rain today, around thirty-two degrees. Abuja go dry, Port Harcourt fit get thunderstorm.",
+    "cta": "Carry umbrella",
+    "source": "Source: Open-Meteo",
+    "say": "Rain fit fall for Lagos today, and Port Harcourt fit hear thunder. Abuja go dry. Carry your umbrella o!"
+   }
+  ]
+ },
+ "live_events": [],
+ "ticker": [
+  "Good morning from PlayMode TV, Monday 28 December",
+  "Ebonyi: police say at least 12 died in Saturday stampede in Ohaukwu",
+  "Bauchi governor apologises to Christians after Government House crowd crush",
+  "Today is a public holiday; Friday 1 January is also a holiday",
+  "Palace 1-1 Arsenal: Gunners stay four points clear of Man City",
+  "Joao Pedro hat-trick as Chelsea win 3-1 at Coventry; Man Utd beat Forest 2-0",
+  "NPFL today: Kano Pillars v leaders Rivers United",
+  "On PlayMode 24 today: Sports Desk at 4pm, PlayMode Prime 5 to 8pm, the 8pm movie"
+ ]
+}
