@@ -1,0 +1,480 @@
+{
+ "date": "2026-12-29",
+ "weather": {
+  "Lagos": [
+   [
+    51,
+    3
+   ],
+   [
+    31,
+    32
+   ],
+   [
+    27,
+    27
+   ],
+   [
+    73,
+    18
+   ]
+  ],
+  "Abuja": [
+   [
+    3,
+    3
+   ],
+   [
+    35,
+    35
+   ],
+   [
+    25,
+    25
+   ],
+   [
+    6,
+    0
+   ]
+  ],
+  "Onitsha": [
+   [
+    45,
+    3
+   ],
+   [
+    34,
+    34
+   ],
+   [
+    24,
+    24
+   ],
+   [
+    0,
+    0
+   ]
+  ],
+  "Port Harcourt": [
+   [
+    3,
+    3
+   ],
+   [
+    32,
+    33
+   ],
+   [
+    25,
+    25
+   ],
+   [
+    3,
+    2
+   ]
+  ],
+  "Enugu": [
+   [
+    3,
+    3
+   ],
+   [
+    34,
+    34
+   ],
+   [
+    21,
+    21
+   ],
+   [
+    0,
+    0
+   ]
+  ],
+  "Kano": [
+   [
+    3,
+    3
+   ],
+   [
+    31,
+    32
+   ],
+   [
+    18,
+    18
+   ],
+   [
+    6,
+    2
+   ]
+  ],
+  "Ibadan": [
+   [
+    3,
+    3
+   ],
+   [
+    35,
+    35
+   ],
+   [
+    25,
+    25
+   ],
+   [
+    3,
+    0
+   ]
+  ],
+  "Benin City": [
+   [
+    3,
+    51
+   ],
+   [
+    34,
+    34
+   ],
+   [
+    24,
+    26
+   ],
+   [
+    1,
+    0
+   ]
+  ]
+ },
+ "weather_say": [
+  "Good morning, it's Tuesday the twenty-ninth of December. Here is your PlayMode weather across Nigeria.",
+  "Today, Lagos may see drizzle and showers at thirty-one degrees. Abuja and Ibadan are hottest at thirty-five, and the rest of the country stays dry and sunny.",
+  "Tomorrow, the whole country dries out. Lagos reaches thirty-two degrees, Abuja and Ibadan thirty-five, and Kano stays cool at night, around eighteen degrees.",
+  "Keep an umbrella handy in Lagos this morning and stay cool everywhere else. Switch to your PlayMode."
+ ],
+ "news_clips": [],
+ "sports_clips": [],
+ "headlines": {
+  "big": "PLAYMODE HEADLINES",
+  "tag": "PLAYMODE NEWS",
+  "header": "PLAYMODE HEADLINES",
+  "sub": "The stories Nigeria is talking about today",
+  "date": "Tuesday 29 December 2026",
+  "outro": "News every day at 9am, noon and 6pm",
+  "say_intro": "Good morning, it's Tuesday the twenty-ninth of December. Here are your PlayMode headlines.",
+  "say_outro": "Those are your PlayMode headlines. Stay safe and look out for one another. Switch to your PlayMode.",
+  "cards": [
+   {
+    "kicker": "Imo",
+    "title": "Four dead in Owerri jet crash",
+    "when": "Monday night, near Owerri airport",
+    "body": "An XEJet Embraer flying from Abuja crashed near Sam Mbakwe Airport. Four of the five people on board died and one survivor is in hospital.",
+    "cta": "",
+    "source": "Source: Punch, The Rio Times",
+    "say": "An X E Jet plane flying from Abuja crashed near Owerri airport on Monday night. Four of the five people on board died, and one survivor is in hospital."
+   },
+   {
+    "kicker": "Investigation",
+    "title": "Safety bureau to probe crash",
+    "when": "Afiogu Village, Imo",
+    "body": "Aviation Minister Festus Keyamo confirmed the crash. The Nigerian Safety Investigation Bureau will look into the cause.",
+    "cta": "",
+    "source": "Source: The Rio Times, The Whistler",
+    "say": "Aviation Minister Festus Keyamo confirmed the crash, and the Nigerian Safety Investigation Bureau will investigate the cause."
+   },
+   {
+    "kicker": "Safe",
+    "title": "Okocha and Soneye were not on board",
+    "when": "Owerri airport",
+    "body": "The jet was due to fly Jay-Jay Okocha and Olufemi Soneye back to Lagos. Soneye said both were waiting at the airport.",
+    "cta": "",
+    "source": "Source: The Whistler",
+    "say": "Football legend Jay-Jay Okocha and Olufemi Soneye were waiting at the airport to board the jet for the return trip, and were not on it."
+   },
+   {
+    "kicker": "Crowd safety",
+    "title": "Over 50 died in Christmas crushes",
+    "when": "Calabar, Bauchi, Ebonyi",
+    "body": "Three crowd crushes at giveaways and gatherings killed over fifty people. President Tinubu ordered probes into the first two.",
+    "cta": "",
+    "source": "Source: Al Jazeera, Naija News",
+    "say": "More than fifty people died in three crowd crushes over Christmas, in Calabar, Bauchi and Ebonyi. President Tinubu has ordered investigations."
+   },
+   {
+    "kicker": "Fuel",
+    "title": "NNPC petrol down to N1,159",
+    "when": "Abuja stations",
+    "body": "NNPC has cut its Abuja pump price four times in a month, from N1,300 in late November to N1,159 per litre.",
+    "cta": "",
+    "source": "Source: Naija News",
+    "say": "N N P C has cut its petrol price in Abuja four times in a month, to one thousand, one hundred and fifty-nine naira per litre."
+   },
+   {
+    "kicker": "Markets",
+    "title": "Stock market back after Christmas rally",
+    "when": "Trading resumes today",
+    "body": "The NGX added N6.88 trillion on Christmas Eve, lifting the All-Share Index above 233,000, up over 50 percent this year.",
+    "cta": "",
+    "source": "Source: Daily Trust, Proshare",
+    "say": "The stock market reopens after a strong Christmas Eve rally that added six point eight eight trillion naira. Shares are up over fifty percent this year."
+   }
+  ]
+ },
+ "sports": {
+  "big": "PLAYMODE SPORTS",
+  "tag": "PLAYMODE SPORTS",
+  "header": "PLAYMODE SPORTS",
+  "sub": "Fixtures, results and the big sports stories",
+  "date": "Tuesday 29 December 2026",
+  "outro": "Sports Desk daily at 4pm, Sports Weekend from 2pm",
+  "say_intro": "Good morning, it's Tuesday the twenty-ninth of December. Here is your PlayMode Sports bulletin.",
+  "say_outro": "That's your PlayMode Sports. Catch Sports Desk at four p.m. Switch to your PlayMode.",
+  "cards": [
+   {
+    "kicker": "Tonight",
+    "title": "Everton v Man City at 9:15pm",
+    "when": "Tue 29 Dec, WAT",
+    "body": "Second-placed City, on 34 points, can cut Arsenal's lead to one. Spurs v Brighton and Hull v Leeds start at 8:30pm.",
+    "cta": "",
+    "source": "Source: Sport News Africa",
+    "say": "Tonight, Manchester City visit Everton at a quarter past nine p.m. A win would cut Arsenal's lead to one point. Spurs host Brighton at half past eight."
+   },
+   {
+    "kicker": "Wednesday",
+    "title": "Fulham v Arsenal, Villa v Liverpool",
+    "when": "Wed 30 Dec, WAT",
+    "body": "Leaders Arsenal visit Fulham at 8:30pm, with Man United v Sunderland. Villa v Liverpool and Ipswich v Chelsea are at 9:15pm.",
+    "cta": "",
+    "source": "Source: Sport News Africa",
+    "say": "On Wednesday, leaders Arsenal visit Fulham at half past eight p.m., and Aston Villa host Liverpool at a quarter past nine."
+   },
+   {
+    "kicker": "NPFL",
+    "title": "Kano Pillars top the table",
+    "when": "Sun, Pillars 2-1 Rivers Utd",
+    "body": "A stoppage-time penalty from Ibrahim Yahaya beat Rivers United. Pillars lead on 36 points, one ahead of Rivers and Rangers.",
+    "cta": "",
+    "source": "Source: Soccernet.ng",
+    "say": "Kano Pillars beat Rivers United two one with a late penalty, and go top of the N P F L at the halfway mark."
+   },
+   {
+    "kicker": "NPFL",
+    "title": "Plateau beat Rangers, Enyimba fall",
+    "when": "Matchday 19 results",
+    "body": "Plateau 2-0 Rangers, Nasarawa 4-0 Abia Warriors, Enyimba 0-1 Kwara United. The league returns on 14 February.",
+    "cta": "",
+    "source": "Source: Soccernet.ng",
+    "say": "Plateau United beat Enugu Rangers two nil, and Enyimba lost at home to Kwara United. The league returns on the fourteenth of February."
+   },
+   {
+    "kicker": "History",
+    "title": "Aluko first Nigerian to lead EPL side",
+    "when": "Ipswich 0-0 Brentford",
+    "body": "Sone Aluko took charge of Ipswich as caretaker on Boxing Day. Ipswich host Chelsea on Wednesday at 9:15pm.",
+    "cta": "",
+    "source": "Source: Daily Trust",
+    "say": "Former Super Eagle Sone Aluko made history as the first Nigerian to lead a Premier League team, in Ipswich's goalless draw with Brentford."
+   },
+   {
+    "kicker": "Awards",
+    "title": "Mbappe wins Globe Soccer award",
+    "when": "Dubai",
+    "body": "Kylian Mbappe was named best men's player. Morocco's Achraf Hakimi won best defender and Didier Drogba got the career award.",
+    "cta": "",
+    "source": "Source: Vanguard, Goal",
+    "say": "Kylian Mbappe won best player at the Globe Soccer Awards in Dubai. Achraf Hakimi was best defender, and Didier Drogba received the career award."
+   }
+  ]
+ },
+ "gospel_gist": {
+  "big": "GOSPEL GIST",
+  "tag": "PLAYMODE GOSPEL",
+  "header": "PLAYMODE GOSPEL GIST",
+  "sub": "Church news, events and gist from across Nigeria",
+  "date": "Tuesday 29 December 2026",
+  "outro": "PlayMode Gospel, daily on PlayMode 24",
+  "say_intro": "Good morning, it's Tuesday the twenty-ninth of December. Here is your PlayMode Gospel Gist.",
+  "say_outro": "That's your Gospel Gist. Have a blessed day. Switch to your PlayMode.",
+  "cards": [
+   {
+    "kicker": "Fasting",
+    "title": "Christ Embassy fast begins today",
+    "when": "Tue 29 to Thu 31 Dec",
+    "body": "Christ Embassy starts three days of global prayer and fasting today, leading into its New Year's Eve service.",
+    "cta": "",
+    "source": "Source: WithinNigeria",
+    "say": "Christ Embassy begins three days of global prayer and fasting today, leading into its New Year's Eve service."
+   },
+   {
+    "kicker": "Crossover",
+    "title": "RCCG and Winners set crossover",
+    "when": "Thu 31 Dec, evening",
+    "body": "RCCG gathers at Redemption City from about 7pm. Winners holds its service at Faith Tabernacle, Ota, from about 10pm.",
+    "cta": "Check your church's notice",
+    "source": "Source: NaijaSabi",
+    "say": "On New Year's Eve, R C C G gathers at Redemption City from about seven p.m., and Winners meets at Faith Tabernacle in Ota from about ten."
+   },
+   {
+    "kicker": "Crossover",
+    "title": "MFM, Deeper Life, Dunamis ready",
+    "when": "Thu 31 Dec",
+    "body": "MFM meets at Prayer City, Deeper Life at its Gbagada headquarters, and Dunamis at the Glory Dome in Abuja.",
+    "cta": "",
+    "source": "Source: NaijaSabi",
+    "say": "M F M meets at Prayer City, Deeper Life at its Gbagada headquarters, and Dunamis at the Glory Dome in Abuja."
+   },
+   {
+    "kicker": "Be alert",
+    "title": "Watch out for fake live streams",
+    "when": "Ahead of crossover",
+    "body": "Scammers set up fake church streams asking for crossover seed to personal accounts. Follow only verified church channels.",
+    "cta": "Use official channels",
+    "source": "Source: NaijaSabi",
+    "say": "A warning: fake church live streams are asking viewers to send crossover seed to personal accounts. Follow only your church's verified channels."
+   },
+   {
+    "kicker": "Tribute",
+    "title": "Borno CAN mourns Bishop Naga",
+    "when": "Died 25 December",
+    "body": "Bishop Mohammed Naga, founder of Believers Pentecostal Bible Church and former Borno CAN chairman, died in Jos.",
+    "cta": "",
+    "source": "Source: The Guardian Nigeria",
+    "say": "Christians in Borno are mourning Bishop Mohammed Naga, founder of Believers Pentecostal Bible Church, who died on Christmas Day."
+   },
+   {
+    "kicker": "New music",
+    "title": "EmmaOMG drops Awa Omo Jesu",
+    "when": "Out now",
+    "body": "EmmaOMG's new single Awa Omo Jesu, meaning We Are Children of Jesus, is out on digital platforms.",
+    "cta": "Have a listen",
+    "source": "Source: The Gospel Registry",
+    "say": "EmmaOMG's new single, Awa Omo Jesu, which means We Are Children of Jesus, is out now."
+   }
+  ]
+ },
+ "vibe_gist": {
+  "big": "THE VIBE HQ GIST",
+  "tag": "THE VIBE HQ",
+  "header": "THE VIBE HQ GIST",
+  "sub": "What Nigeria is talking about on X, Google and TikTok",
+  "date": "Tuesday 29 December 2026",
+  "outro": "The Vibe HQ, every day on PlayMode 24",
+  "say_intro": "Hey hey, it's Tuesday the twenty-ninth of December. Here's your Vibe H Q gist.",
+  "say_outro": "That's the gist for today. Stay vibing. Switch to your PlayMode.",
+  "cards": [
+   {
+    "kicker": "On TikTok",
+    "title": "Youngjonn's Glass in the Air leads",
+    "when": "This week",
+    "body": "Glass in the Air by Youngjonn tops TikTok Nigeria, adding about 17,000 new videos a day.",
+    "cta": "",
+    "source": "Source: Tokchart",
+    "say": "On TikTok, Glass in the Air by Youngjonn is the top sound in Nigeria right now."
+   },
+   {
+    "kicker": "Trending on X",
+    "title": "Drogba and Ronaldo light up Dubai",
+    "when": "Globe Soccer Awards",
+    "body": "Fans shared clips of Didier Drogba's career award and Cristiano Ronaldo presenting on stage in Dubai.",
+    "cta": "",
+    "source": "Source: Goal, trends24",
+    "say": "The Globe Soccer Awards are trending on X, with fans sharing Didier Drogba's career award and Cristiano Ronaldo on stage in Dubai."
+   },
+   {
+    "kicker": "On Google",
+    "title": "Joao Pedro still trending",
+    "when": "After his hat-trick",
+    "body": "Nigerians are searching for Joao Pedro's fitness after his hat-trick at Coventry. Chelsea visit Ipswich on Wednesday.",
+    "cta": "",
+    "source": "Source: Google Trends, Chelsea FC",
+    "say": "Joao Pedro is still trending on Google, as fans check his fitness after that hat-trick. Chelsea play Ipswich on Wednesday."
+   },
+   {
+    "kicker": "Trending on X",
+    "title": "Arsenal fans debate the title race",
+    "when": "Ahead of Fulham away",
+    "body": "Arteta, Havertz and Merino are trending after the draw at Palace. Arsenal lead by four ahead of Wednesday's trip to Fulham.",
+    "cta": "",
+    "source": "Source: trends24, Sport News Africa",
+    "say": "Arsenal fans are busy on X after the draw at Palace. The Gunners are four points clear before Wednesday's trip to Fulham."
+   },
+   {
+    "kicker": "Detty December",
+    "title": "Village Night and the Countdown",
+    "when": "Tue 29 and Thu 31 Dec",
+    "body": "Detty December Village hosts Village Night tonight at Ilubirin, and the Greater Lagos Countdown holds at Tafawa Balewa Square on Thursday.",
+    "cta": "",
+    "source": "Source: Lagos Arena Guide, Nairametrics",
+    "say": "Detty December Village hosts Village Night tonight, and the Greater Lagos Countdown holds at Tafawa Balewa Square on New Year's Eve."
+   }
+  ]
+ },
+ "news_jollof": {
+  "big": "NEWS JOLLOF",
+  "tag": "AT 12",
+  "header": "NEWS JOLLOF AT 12",
+  "sub": "The gist wey matter, for Pidgin",
+  "date": "Tuesday 29 December 2026",
+  "outro": "News Jollof, every day for 12 noon on PlayMode 24",
+  "say_intro": "Good afternoon o! Na News Jollof at twelve, the gist wey matter today. Make we enter am!",
+  "say_outro": "Na so we go do am today. Una stay safe. Switch to your PlayMode!",
+  "cards": [
+   {
+    "kicker": "Imo",
+    "title": "Plane crash for Owerri: four don die",
+    "when": "Monday night",
+    "body": "XEJet plane from Abuja crash near Owerri airport. Four people for inside die, one person survive and dey hospital.",
+    "cta": "",
+    "source": "Source: Punch, The Rio Times",
+    "say": "One plane wey comot from Abuja crash near Owerri airport on Monday night. Four people don die, but one person survive."
+   },
+   {
+    "kicker": "Okocha",
+    "title": "Okocha no dey inside the plane",
+    "when": "Owerri airport",
+    "body": "Jay-Jay Okocha and Olufemi Soneye suppose fly that plane go Lagos, but dem still dey airport when e crash.",
+    "cta": "",
+    "source": "Source: The Whistler",
+    "say": "Jay-Jay Okocha and Olufemi Soneye suppose enter that plane go Lagos, but dem still dey airport when e crash. Thank God."
+   },
+   {
+    "kicker": "Crowd",
+    "title": "Over 50 people die for crowd crush",
+    "when": "Christmas season",
+    "body": "Three crowd crush for Calabar, Bauchi and Ebonyi kill pass fifty people. Tinubu don order investigation.",
+    "cta": "Make una careful for crowd",
+    "source": "Source: Al Jazeera, Naija News",
+    "say": "Crowd crush for Calabar, Bauchi and Ebonyi don kill pass fifty people this Christmas. Abeg, make una careful for crowd."
+   },
+   {
+    "kicker": "Fuel",
+    "title": "NNPC fuel price don come down",
+    "when": "Abuja stations",
+    "body": "NNPC don reduce petrol price four times inside one month. For Abuja e don reach N1,159 per litre.",
+    "cta": "",
+    "source": "Source: Naija News",
+    "say": "N N P C don reduce petrol price four times inside one month. For Abuja, e don reach one thousand, one hundred and fifty-nine naira."
+   },
+   {
+    "kicker": "Weather",
+    "title": "Small rain for Lagos, sun for others",
+    "when": "Today",
+    "body": "Lagos fit see small rain, around thirty-one degrees. Abuja and Ibadan go hot reach thirty-five.",
+    "cta": "Drink water",
+    "source": "Source: Open-Meteo",
+    "say": "Small rain fit fall for Lagos today, but Abuja and Ibadan go hot well well, thirty-five degrees. Drink plenty water o!"
+   }
+  ]
+ },
+ "live_events": [],
+ "ticker": [
+  "Good morning from PlayMode TV, Tuesday 29 December",
+  "Owerri: four dead, one survivor as XEJet plane crashes near airport; NSIB to investigate",
+  "Jay-Jay Okocha and Olufemi Soneye were waiting at the airport and were not on board",
+  "NNPC cuts Abuja petrol price to N1,159 per litre",
+  "Tonight: Everton v Man City at 9:15pm WAT; Spurs v Brighton at 8:30pm",
+  "NPFL: Kano Pillars top the table at halfway after 2-1 win over Rivers United",
+  "Friday 1 January is a public holiday",
+  "On PlayMode 24 today: Sports Desk at 4pm, PlayMode Prime 5 to 8pm, the 8pm movie"
+ ]
+}
