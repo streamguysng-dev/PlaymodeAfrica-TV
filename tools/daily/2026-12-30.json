@@ -1,0 +1,480 @@
+{
+ "date": "2026-12-30",
+ "weather": {
+  "Lagos": [
+   [
+    51,
+    51
+   ],
+   [
+    31,
+    31
+   ],
+   [
+    27,
+    28
+   ],
+   [
+    29,
+    88
+   ]
+  ],
+  "Abuja": [
+   [
+    3,
+    3
+   ],
+   [
+    35,
+    34
+   ],
+   [
+    26,
+    25
+   ],
+   [
+    0,
+    0
+   ]
+  ],
+  "Onitsha": [
+   [
+    3,
+    51
+   ],
+   [
+    34,
+    34
+   ],
+   [
+    24,
+    25
+   ],
+   [
+    0,
+    2
+   ]
+  ],
+  "Port Harcourt": [
+   [
+    3,
+    53
+   ],
+   [
+    35,
+    35
+   ],
+   [
+    26,
+    26
+   ],
+   [
+    2,
+    67
+   ]
+  ],
+  "Enugu": [
+   [
+    3,
+    3
+   ],
+   [
+    34,
+    33
+   ],
+   [
+    20,
+    23
+   ],
+   [
+    0,
+    0
+   ]
+  ],
+  "Kano": [
+   [
+    3,
+    3
+   ],
+   [
+    32,
+    31
+   ],
+   [
+    19,
+    19
+   ],
+   [
+    0,
+    0
+   ]
+  ],
+  "Ibadan": [
+   [
+    3,
+    51
+   ],
+   [
+    34,
+    34
+   ],
+   [
+    24,
+    25
+   ],
+   [
+    0,
+    8
+   ]
+  ],
+  "Benin City": [
+   [
+    51,
+    51
+   ],
+   [
+    35,
+    35
+   ],
+   [
+    25,
+    26
+   ],
+   [
+    4,
+    10
+   ]
+  ]
+ },
+ "weather_say": [
+  "Good morning, it's Wednesday the thirtieth of December. Here is your PlayMode weather across Nigeria.",
+  "Today, Abuja, Port Harcourt and Benin City are hottest at thirty-five degrees. Lagos may see light drizzle at thirty-one, and the north stays dry.",
+  "Tomorrow, rain is likely in Lagos and showers are possible in Port Harcourt. Abuja reaches thirty-four degrees, and Kano stays cool at night, around nineteen.",
+  "Keep an umbrella close in Lagos for New Year's Eve, and drink plenty of water. Switch to your PlayMode."
+ ],
+ "news_clips": [],
+ "sports_clips": [],
+ "headlines": {
+  "big": "PLAYMODE HEADLINES",
+  "tag": "PLAYMODE NEWS",
+  "header": "PLAYMODE HEADLINES",
+  "sub": "The stories Nigeria is talking about today",
+  "date": "Wednesday 30 December 2026",
+  "outro": "News every day at 9am, noon and 6pm",
+  "say_intro": "Good morning, it's Wednesday the thirtieth of December. Here are your PlayMode headlines.",
+  "say_outro": "Those are your PlayMode headlines. Stay safe as we close the year. Switch to your PlayMode.",
+  "cards": [
+   {
+    "kicker": "Budget",
+    "title": "Tinubu presents N69.38trn 2027 budget",
+    "when": "Tuesday, National Assembly, Abuja",
+    "body": "President Tinubu presented a N69.38 trillion budget for 2027, with revenue projected at N41.03 trillion.",
+    "cta": "",
+    "source": "Source: Naija News",
+    "say": "President Tinubu has presented a sixty-nine point three eight trillion naira budget for twenty twenty-seven to the National Assembly."
+   },
+   {
+    "kicker": "Spending",
+    "title": "Capital spending tops the 2027 plan",
+    "when": "2027 budget breakdown",
+    "body": "N26.83trn is for capital projects, N21.33trn for recurrent costs and N19.50trn for debt service. The deficit is N28.35trn.",
+    "cta": "",
+    "source": "Source: Naija News",
+    "say": "Capital projects take almost twenty-seven trillion naira, debt service nineteen and a half trillion, and the deficit is put at twenty-eight trillion naira."
+   },
+   {
+    "kicker": "Courts",
+    "title": "Appeal court rules on Ogun PDP ticket",
+    "when": "Tuesday, Court of Appeal, Abuja",
+    "body": "The court set aside a ruling that had ordered INEC to recognise Oladipupo Adebutu as the PDP's Ogun governorship candidate.",
+    "cta": "",
+    "source": "Source: Naija News",
+    "say": "The Court of Appeal in Abuja has set aside a ruling that ordered INEC to recognise Oladipupo Adebutu as the P D P candidate for Ogun governor."
+   },
+   {
+    "kicker": "Aviation",
+    "title": "Owerri crash: safety probe under way",
+    "when": "Near Sam Mbakwe Airport, Imo",
+    "body": "The Nigerian Safety Investigation Bureau is investigating Monday's XEJet crash, in which four of the five people on board died.",
+    "cta": "",
+    "source": "Source: The Rio Times, The Whistler",
+    "say": "Safety investigators are looking into Monday's plane crash near Owerri airport, in which four of the five people on board died."
+   },
+   {
+    "kicker": "Education",
+    "title": "JAMB 2027 pre-registration is open",
+    "when": "prereg.jamb.gov.ng",
+    "body": "Candidates upload O'level results online. They must be at least 16 by 30 September 2027 to be admitted.",
+    "cta": "Register early",
+    "source": "Source: Legit.ng, Google Trends",
+    "say": "J A M B pre-registration for the twenty twenty-seven exam is open. Candidates must be at least sixteen by the end of September twenty twenty-seven."
+   },
+   {
+    "kicker": "Football",
+    "title": "NFF confirms Ikpeme as General Secretary",
+    "when": "Contract extended by one year",
+    "body": "The NFF Normalisation Committee confirmed Dr Emmanuel Ikpeme, who had been acting, as substantive General Secretary.",
+    "cta": "",
+    "source": "Source: Naija News",
+    "say": "The Nigeria Football Federation has confirmed Doctor Emmanuel Ikpeme as its substantive General Secretary, and extended his contract by one year."
+   }
+  ]
+ },
+ "sports": {
+  "big": "PLAYMODE SPORTS",
+  "tag": "PLAYMODE SPORTS",
+  "header": "PLAYMODE SPORTS",
+  "sub": "Fixtures, results and the big sports stories",
+  "date": "Wednesday 30 December 2026",
+  "outro": "Sports Desk daily at 4pm, Sports Weekend from 2pm",
+  "say_intro": "Good morning, it's Wednesday the thirtieth of December. Here is your PlayMode Sports bulletin.",
+  "say_outro": "That's your PlayMode Sports. Catch Sports Desk at four p.m. Switch to your PlayMode.",
+  "cards": [
+   {
+    "kicker": "Result",
+    "title": "Man City held 0-0 at Everton",
+    "when": "Tuesday, Premier League",
+    "body": "City dropped points again and sit three behind leaders Arsenal. Everton snapped a losing run.",
+    "cta": "",
+    "source": "Source: Al Jazeera",
+    "say": "Manchester City were held to a goalless draw at Everton last night, and stay three points behind leaders Arsenal."
+   },
+   {
+    "kicker": "Results",
+    "title": "Leeds hit Hull for five, Spurs draw",
+    "when": "Tuesday, Premier League",
+    "body": "Leeds won 5-0 at Hull to move into the top four. Spurs and Brighton drew 1-1.",
+    "cta": "",
+    "source": "Source: Al Jazeera",
+    "say": "Leeds thrashed Hull five nil to climb into the top four, while Tottenham and Brighton drew one all."
+   },
+   {
+    "kicker": "Tonight",
+    "title": "Fulham v Arsenal at 8:30pm",
+    "when": "Wed 30 Dec, WAT",
+    "body": "A win would put Arsenal six points clear at the top. Man United host Sunderland at the same time.",
+    "cta": "",
+    "source": "Source: Sport News Africa, Al Jazeera",
+    "say": "Tonight, leaders Arsenal visit Fulham at half past eight p.m. A win would take them six points clear. Manchester United host Sunderland."
+   },
+   {
+    "kicker": "Tonight",
+    "title": "Villa v Liverpool at 9:15pm",
+    "when": "Wed 30 Dec, WAT",
+    "body": "Aston Villa host Liverpool and Ipswich welcome Chelsea, both at 9:15pm.",
+    "cta": "",
+    "source": "Source: Sport News Africa",
+    "say": "Also tonight, Aston Villa host Liverpool and Ipswich take on Chelsea, both at a quarter past nine p.m."
+   },
+   {
+    "kicker": "Weekend",
+    "title": "Man City v Spurs on Sunday",
+    "when": "Sat 2 & Sun 3 Jan, WAT",
+    "body": "Arsenal v Ipswich Sat 4pm. Chelsea v Newcastle Sun 3pm, Man City v Spurs Sun 5:30pm.",
+    "cta": "",
+    "source": "Source: Football Web Pages",
+    "say": "This weekend, Arsenal host Ipswich on Saturday at four p.m. On Sunday, Chelsea face Newcastle at three, and City host Spurs at half past five."
+   },
+   {
+    "kicker": "NPFL",
+    "title": "NPFL break extended to February",
+    "when": "Resumes Sunday 14 February",
+    "body": "The second half moves back so players can vote in the January and February elections. The transfer window opens on 1 January.",
+    "cta": "",
+    "source": "Source: Soccernet.ng",
+    "say": "The N P F L mid-season break has been extended. The league resumes on the fourteenth of February, after the elections."
+   }
+  ]
+ },
+ "gospel_gist": {
+  "big": "GOSPEL GIST",
+  "tag": "PLAYMODE GOSPEL",
+  "header": "PLAYMODE GOSPEL GIST",
+  "sub": "Church news, events and gist from across Nigeria",
+  "date": "Wednesday 30 December 2026",
+  "outro": "PlayMode Gospel, daily on PlayMode 24",
+  "say_intro": "Good morning, it's Wednesday the thirtieth of December. Here is your PlayMode Gospel Gist.",
+  "say_outro": "That's your Gospel Gist. Have a blessed crossover. Switch to your PlayMode.",
+  "cards": [
+   {
+    "kicker": "Crossover",
+    "title": "KICC Watchnight Service",
+    "when": "Thu 31 Dec, 6pm, Prayer Dome, Lagos",
+    "body": "Kingsway International Christian Centre holds its Watchnight Service to cross into 2027.",
+    "cta": "",
+    "source": "Source: WithinNigeria",
+    "say": "Kingsway International Christian Centre holds its Watchnight Service tomorrow from six p.m. at the Prayer Dome in Lagos."
+   },
+   {
+    "kicker": "Crossover",
+    "title": "Daystar New Year's Eve Service",
+    "when": "Thu 31 Dec, 6pm to 9pm",
+    "body": "Daystar Christian Centre holds its New Year's Eve service at its centres and online.",
+    "cta": "",
+    "source": "Source: WithinNigeria",
+    "say": "Daystar Christian Centre holds its New Year's Eve service tomorrow, from six to nine p.m., in its centres and online."
+   },
+   {
+    "kicker": "Prayer",
+    "title": "Christ Embassy fast ends tomorrow",
+    "when": "29 to 31 December",
+    "body": "Christ Embassy's global prayer and fasting runs to New Year's Eve, ahead of its year-end service.",
+    "cta": "",
+    "source": "Source: WithinNigeria, LoveWorld calendar",
+    "say": "Christ Embassy's global prayer and fasting season ends tomorrow, on New Year's Eve."
+   },
+   {
+    "kicker": "New music",
+    "title": "Susu and Banky W: On My Way",
+    "when": "Lead single, 2027 album",
+    "body": "The couple's new song leads their forthcoming gospel album, Not Easily Broken.",
+    "cta": "Listen now",
+    "source": "Source: BellaNaija",
+    "say": "Susu and Banky W have released On My Way, the first song from their new gospel album, Not Easily Broken, coming next year."
+   },
+   {
+    "kicker": "New music",
+    "title": "Sinach thanks God with Dis One",
+    "when": "Official video out",
+    "body": "Sinach blends Afrobeats and gospel in her thanksgiving song Dis One.",
+    "cta": "",
+    "source": "Source: ThisDay, BellaNaija",
+    "say": "Sinach mixes Afrobeats and gospel in her thanksgiving song, Dis One. The official video is out now."
+   },
+   {
+    "kicker": "Worship",
+    "title": "Theophilus Sunday and Dunsin: Jesus",
+    "when": "Live recording",
+    "body": "A 23-minute worship recording, Jesus, from Theophilus Sunday featuring Dunsin Oyekan.",
+    "cta": "",
+    "source": "Source: BellaNaija",
+    "say": "Theophilus Sunday and Dunsin Oyekan have shared Jesus, a twenty-three minute worship recording."
+   }
+  ]
+ },
+ "vibe_gist": {
+  "big": "THE VIBE HQ GIST",
+  "tag": "THE VIBE HQ",
+  "header": "THE VIBE HQ GIST",
+  "sub": "What Nigeria is talking about on X, Google and TikTok",
+  "date": "Wednesday 30 December 2026",
+  "outro": "The Vibe HQ, every day on PlayMode 24",
+  "say_intro": "Hey hey, it's Wednesday the thirtieth of December. Welcome to The Vibe HQ Gist.",
+  "say_outro": "That's the gist for today. Stay vibing. Switch to your PlayMode.",
+  "cards": [
+   {
+    "kicker": "Detty December",
+    "title": "Davido and Burna Boy back on stage",
+    "when": "Flytime Fest, Lagos, 22 Dec",
+    "body": "Davido brought Burna Boy out at Eko Convention Centre, and they performed Last Last. Fans are still talking.",
+    "cta": "",
+    "source": "Source: Yahoo, The Guardian",
+    "say": "Davido brought Burna Boy on stage at Flytime Fest in Lagos, and fans are still talking about the reunion."
+   },
+   {
+    "kicker": "Reunion",
+    "title": "Wizkid and Tiwa Savage reunite",
+    "when": "Christmas Day, Delta State",
+    "body": "The pair shared a stage at the Benikrukru Christmas Carnival in Gbaramatu Kingdom.",
+    "cta": "",
+    "source": "Source: The Guardian",
+    "say": "Wizkid and Tiwa Savage shared a stage on Christmas Day at the Benikrukru Carnival in Delta State."
+   },
+   {
+    "kicker": "Trending on Google",
+    "title": "Everton v Man City tops searches",
+    "when": "Past 24 hours",
+    "body": "Nigeria's top Google search was the goalless draw at Everton, ahead of Spurs v Brighton.",
+    "cta": "",
+    "source": "Source: Google Trends, Al Jazeera",
+    "say": "Nigeria's top Google search was Everton against Manchester City, which ended goalless."
+   },
+   {
+    "kicker": "Trending",
+    "title": "Ahmed Musa heads to Nepal",
+    "when": "Leaving Kano Pillars",
+    "body": "The former Super Eagles captain is joining Birgunj All Stars for the new Nepal league season.",
+    "cta": "",
+    "source": "Source: Soccernet.ng",
+    "say": "Former Super Eagles captain Ahmed Musa is trending. He is leaving Kano Pillars to join Birgunj All Stars in Nepal."
+   },
+   {
+    "kicker": "Trending on Google",
+    "title": "Fofana says sorry to Chelsea fans",
+    "when": "Chelsea",
+    "body": "Wesley Fofana apologised for a video interview fans found disrespectful. Xabi Alonso said the matter is closed.",
+    "cta": "",
+    "source": "Source: Naija News, Google Trends",
+    "say": "Chelsea's Wesley Fofana is trending after apologising to fans for a video interview. His manager says the matter is closed."
+   }
+  ]
+ },
+ "news_jollof": {
+  "big": "NEWS JOLLOF",
+  "tag": "AT 12",
+  "header": "NEWS JOLLOF AT 12",
+  "sub": "The gist wey matter, for Pidgin",
+  "date": "Wednesday 30 December 2026",
+  "outro": "News Jollof, every day for 12 noon on PlayMode 24",
+  "say_intro": "Good afternoon o! Na News Jollof at twelve, the gist wey matter today. Make we enter am!",
+  "say_outro": "Na so we go do am today. Happy New Year in advance. Switch to your PlayMode!",
+  "cards": [
+   {
+    "kicker": "Budget",
+    "title": "Tinubu don bring 2027 budget",
+    "when": "Tuesday, Abuja",
+    "body": "President Tinubu present N69.38 trillion budget for 2027 give National Assembly.",
+    "cta": "",
+    "source": "Source: Naija News",
+    "say": "President Tinubu don present the twenty twenty-seven budget, sixty-nine trillion naira, give National Assembly."
+   },
+   {
+    "kicker": "Fuel",
+    "title": "Petrol price: N1,159 for Abuja",
+    "when": "NNPC stations",
+    "body": "NNPC petrol price for Abuja na N1,159 per litre after dem reduce am. Dangote gantry price na N1,100.",
+    "cta": "",
+    "source": "Source: Legit.ng",
+    "say": "N N P C petrol for Abuja na one thousand, one hundred and fifty-nine naira per litre. Make una check price before una buy."
+   },
+   {
+    "kicker": "JAMB",
+    "title": "JAMB 2027 registration don open",
+    "when": "Pre-registration",
+    "body": "Make your pikin wey wan write JAMB start register. Dem must reach sixteen by September 2027.",
+    "cta": "Register early",
+    "source": "Source: Legit.ng",
+    "say": "J A M B pre-registration don open. Anybody wey wan enter university must reach sixteen years by September twenty twenty-seven."
+   },
+   {
+    "kicker": "Football",
+    "title": "Arsenal go play Fulham tonight",
+    "when": "8:30pm WAT",
+    "body": "If Arsenal win tonight, dem go dey six points front for Premier League. City draw Everton yesterday.",
+    "cta": "",
+    "source": "Source: Al Jazeera",
+    "say": "Arsenal go face Fulham tonight by half past eight. If dem win, dem go dey six points front. City draw Everton yesterday."
+   },
+   {
+    "kicker": "Weather",
+    "title": "Rain fit fall for Lagos tomorrow",
+    "when": "Today and tomorrow",
+    "body": "Abuja and Port Harcourt go hot reach thirty-five today. Tomorrow, rain fit fall for Lagos.",
+    "cta": "Carry umbrella",
+    "source": "Source: Open-Meteo",
+    "say": "E go hot for Abuja and Port Harcourt today, thirty-five degrees. Tomorrow, rain fit fall for Lagos, so carry umbrella o!"
+   }
+  ]
+ },
+ "live_events": [],
+ "ticker": [
+  "Good morning from PlayMode TV, Wednesday 30 December",
+  "Tinubu presents N69.38 trillion 2027 budget to the National Assembly",
+  "JAMB 2027 UTME pre-registration is open: candidates must be 16 by 30 September 2027",
+  "Tonight: Fulham v Arsenal and Man United v Sunderland at 8:30pm; Villa v Liverpool at 9:15pm WAT",
+  "Last night: Everton 0-0 Man City, Spurs 1-1 Brighton, Hull 0-5 Leeds",
+  "NPFL second half now resumes Sunday 14 February",
+  "Rain likely in Lagos tomorrow, New Year's Eve; Friday 1 January is a public holiday",
+  "On PlayMode 24 today: Sports Desk at 4pm, PlayMode Prime 5 to 8pm, the 8pm movie"
+ ]
+}
