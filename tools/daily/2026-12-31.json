@@ -1,0 +1,480 @@
+{
+ "date": "2026-12-31",
+ "weather": {
+  "Lagos": [
+   [
+    51,
+    55
+   ],
+   [
+    30,
+    29
+   ],
+   [
+    28,
+    25
+   ],
+   [
+    98,
+    80
+   ]
+  ],
+  "Abuja": [
+   [
+    3,
+    0
+   ],
+   [
+    34,
+    34
+   ],
+   [
+    25,
+    23
+   ],
+   [
+    0,
+    0
+   ]
+  ],
+  "Onitsha": [
+   [
+    51,
+    3
+   ],
+   [
+    34,
+    34
+   ],
+   [
+    25,
+    25
+   ],
+   [
+    2,
+    1
+   ]
+  ],
+  "Port Harcourt": [
+   [
+    51,
+    3
+   ],
+   [
+    34,
+    35
+   ],
+   [
+    26,
+    26
+   ],
+   [
+    82,
+    20
+   ]
+  ],
+  "Enugu": [
+   [
+    3,
+    3
+   ],
+   [
+    33,
+    34
+   ],
+   [
+    23,
+    23
+   ],
+   [
+    2,
+    0
+   ]
+  ],
+  "Kano": [
+   [
+    3,
+    3
+   ],
+   [
+    30,
+    31
+   ],
+   [
+    19,
+    17
+   ],
+   [
+    0,
+    0
+   ]
+  ],
+  "Ibadan": [
+   [
+    51,
+    53
+   ],
+   [
+    34,
+    34
+   ],
+   [
+    25,
+    25
+   ],
+   [
+    45,
+    20
+   ]
+  ],
+  "Benin City": [
+   [
+    51,
+    3
+   ],
+   [
+    35,
+    35
+   ],
+   [
+    26,
+    25
+   ],
+   [
+    12,
+    6
+   ]
+  ]
+ },
+ "weather_say": [
+  "Good morning, it's Thursday the thirty-first of December, New Year's Eve. Here is your PlayMode weather across Nigeria.",
+  "Today, Benin City is hottest at thirty-five degrees. Rain is very likely in Lagos, at thirty, and showers may reach Port Harcourt. Abuja stays dry at thirty-four.",
+  "Tomorrow, New Year's Day, rain is still likely in Lagos. Port Harcourt and Benin City reach thirty-five, Abuja stays dry, and Kano cools to seventeen at night.",
+  "Carry an umbrella in Lagos for the crossover tonight. Happy New Year. Switch to your PlayMode."
+ ],
+ "news_clips": [],
+ "sports_clips": [],
+ "headlines": {
+  "big": "PLAYMODE HEADLINES",
+  "tag": "PLAYMODE NEWS",
+  "header": "PLAYMODE HEADLINES",
+  "sub": "The stories Nigeria is talking about today",
+  "date": "Thursday 31 December 2026",
+  "outro": "News every day at 9am, noon and 6pm",
+  "say_intro": "Good morning, it's Thursday the thirty-first of December, New Year's Eve. Here are your PlayMode headlines.",
+  "say_outro": "Those are your PlayMode headlines. Travel safely and enjoy the crossover. Switch to your PlayMode.",
+  "cards": [
+   {
+    "kicker": "Elections",
+    "title": "INEC extends PVC collection to 7 January",
+    "when": "Was due to end today, 31 December",
+    "body": "Voters can still collect their PVCs at INEC local government and FCT Area Council offices, except on public holidays.",
+    "cta": "Collect your PVC",
+    "source": "Source: Naija News",
+    "say": "INEC has extended the collection of Permanent Voter Cards to the seventh of January. Cards are available at INEC local government offices."
+   },
+   {
+    "kicker": "Elections",
+    "title": "Polls open 8:30am on 16 January",
+    "when": "Presidential election",
+    "body": "INEC says voters must cast their ballots at the polling unit where they registered.",
+    "cta": "",
+    "source": "Source: The Nigeria Brief, Naija News",
+    "say": "The presidential election holds on the sixteenth of January. INEC says voting starts at half past eight, at the unit where you registered."
+   },
+   {
+    "kicker": "Aviation",
+    "title": "Owerri crash: first officer dies",
+    "when": "Federal Medical Centre, Owerri",
+    "body": "Aviation Minister Festus Keyamo said Benita Ndoms, the only survivor of Monday's crash, died early on Wednesday.",
+    "cta": "",
+    "source": "Source: Naija News",
+    "say": "Aviation Minister Festus Keyamo says Benita Ndoms, the first officer and only survivor of Monday's plane crash near Owerri, died early on Wednesday."
+   },
+   {
+    "kicker": "Road safety",
+    "title": "41 die in Niger State truck crash",
+    "when": "FRSC report",
+    "body": "The FRSC says an overloaded goods truck crashed, killing 41 people and injuring 71. It blamed speeding.",
+    "cta": "Drive safely",
+    "source": "Source: The Gazette Nigeria",
+    "say": "The Federal Road Safety Corps says forty-one people died and seventy-one were injured when an overloaded truck crashed in Niger State."
+   },
+   {
+    "kicker": "Travel",
+    "title": "FRSC on festive routes till 15 Jan",
+    "when": "Emergency line: 122",
+    "body": "Road safety officers are patrolling 76 festive routes. Call the toll-free line 122 in an emergency.",
+    "cta": "Call 122",
+    "source": "Source: The Nigeria Brief",
+    "say": "Road safety officers are on seventy-six festive routes until the fifteenth of January. In an emergency, call one two two."
+   },
+   {
+    "kicker": "Fuel",
+    "title": "NNPC petrol now N1,159 a litre",
+    "when": "After four cuts in 30 days",
+    "body": "NNPC cut its pump price from N1,300 in late November. E10 blended petrol sells for N1,080 at four pilot stations.",
+    "cta": "",
+    "source": "Source: Legit.ng",
+    "say": "N N P C petrol now sells for one thousand, one hundred and fifty-nine naira a litre, after four price cuts in thirty days."
+   }
+  ]
+ },
+ "sports": {
+  "big": "PLAYMODE SPORTS",
+  "tag": "PLAYMODE SPORTS",
+  "header": "PLAYMODE SPORTS",
+  "sub": "Fixtures, results and the big sports stories",
+  "date": "Thursday 31 December 2026",
+  "outro": "Sports Desk daily at 4pm, Sports Weekend from 2pm",
+  "say_intro": "Good morning, it's Thursday the thirty-first of December, New Year's Eve. Here is your PlayMode Sports bulletin.",
+  "say_outro": "That's your PlayMode Sports. Catch Sports Desk at four p.m. Switch to your PlayMode.",
+  "cards": [
+   {
+    "kicker": "Result",
+    "title": "Villa 2-5 Liverpool",
+    "when": "Wednesday, Premier League",
+    "body": "Liverpool came from behind to hit five at Villa Park after Tyrone Mings was sent off. Florian Wirtz scored the fifth.",
+    "cta": "",
+    "source": "Source: ESPN, TNT Sports",
+    "say": "Liverpool came from behind to beat Aston Villa five goals to two last night, after Villa's Tyrone Mings was sent off."
+   },
+   {
+    "kicker": "Result",
+    "title": "Arsenal win 2-1 at Fulham",
+    "when": "Wednesday, Premier League",
+    "body": "Arsenal stay top, six points clear. Super Eagles defender Calvin Bassey scored Fulham's goal.",
+    "cta": "",
+    "source": "Source: ESPN, Dave Sport",
+    "say": "Leaders Arsenal won two one at Fulham to go six points clear. Super Eagles defender Calvin Bassey scored for Fulham."
+   },
+   {
+    "kicker": "Results",
+    "title": "Wins for Man United and Chelsea",
+    "when": "Wednesday, Premier League",
+    "body": "Man United beat Sunderland 2-0. Chelsea won at Ipswich, with Moises Caicedo scoring twice.",
+    "cta": "",
+    "source": "Source: Dave Sport, The Brief",
+    "say": "Manchester United beat Sunderland two nil, and Chelsea won at Ipswich, with Moises Caicedo scoring twice."
+   },
+   {
+    "kicker": "Fixtures",
+    "title": "Leeds v Everton on New Year's Day",
+    "when": "Fri 1 Jan 9pm; Sat 2 Jan, WAT",
+    "body": "Saturday: Brighton v Man United 1:30pm, Arsenal v Ipswich and Liverpool v Coventry 4pm.",
+    "cta": "",
+    "source": "Source: Football Web Pages",
+    "say": "On New Year's Day, Leeds host Everton at nine p.m. On Saturday, Arsenal and Liverpool both play at four p.m."
+   },
+   {
+    "kicker": "Weekend",
+    "title": "Man City v Spurs on Sunday",
+    "when": "Sat 2 & Sun 3 Jan, WAT",
+    "body": "City host Spurs Sun 5:30pm. LaLiga returns: Espanyol v Barcelona Sat 9pm, Real Madrid v Getafe Sun 4:15pm.",
+    "cta": "",
+    "source": "Source: Football Web Pages, Journal Arta",
+    "say": "On Sunday, Manchester City host Spurs at half past five. LaLiga is back, with Barcelona at Espanyol on Saturday at nine p.m."
+   },
+   {
+    "kicker": "NPFL",
+    "title": "Rangers players hurt in road crash",
+    "when": "Isuochi, returning from Jos",
+    "body": "Rangers International players and staff were injured on the way back to Enugu. No deaths were reported.",
+    "cta": "",
+    "source": "Source: Naija News",
+    "say": "Rangers International players and staff were injured in a road crash on their way back to Enugu. Thankfully, no deaths were reported."
+   }
+  ]
+ },
+ "gospel_gist": {
+  "big": "GOSPEL GIST",
+  "tag": "PLAYMODE GOSPEL",
+  "header": "PLAYMODE GOSPEL GIST",
+  "sub": "Church news, events and gist from across Nigeria",
+  "date": "Thursday 31 December 2026",
+  "outro": "PlayMode Gospel, daily on PlayMode 24",
+  "say_intro": "Good morning, it's Thursday the thirty-first of December, New Year's Eve. Here is your PlayMode Gospel Gist.",
+  "say_outro": "That's your Gospel Gist. Have a blessed crossover into the new year. Switch to your PlayMode.",
+  "cards": [
+   {
+    "kicker": "Tonight",
+    "title": "KICC Watchnight Service",
+    "when": "Thu 31 Dec, 6pm, Prayer Dome, Lagos",
+    "body": "Kingsway International Christian Centre crosses into 2027 at its Prayer Dome.",
+    "cta": "",
+    "source": "Source: WithinNigeria",
+    "say": "Kingsway International Christian Centre holds its Watchnight Service tonight from six p.m. at the Prayer Dome in Lagos."
+   },
+   {
+    "kicker": "Tonight",
+    "title": "Daystar New Year's Eve Service",
+    "when": "Thu 31 Dec, 6pm to 9pm",
+    "body": "Daystar Christian Centre holds services at Oregun, Lekki, Ikorodu, Alimosho and Badagry, and online.",
+    "cta": "",
+    "source": "Source: WithinNigeria",
+    "say": "Daystar Christian Centre holds its New Year's Eve service tonight from six to nine p.m., at its centres and online."
+   },
+   {
+    "kicker": "Tonight",
+    "title": "Christ Embassy fast ends tonight",
+    "when": "New Year's Eve service, 31 Dec",
+    "body": "Christ Embassy's global prayer and fasting ends today, ahead of its New Year's Eve service.",
+    "cta": "",
+    "source": "Source: WithinNigeria",
+    "say": "Christ Embassy's global prayer and fasting ends today, ahead of its New Year's Eve service tonight."
+   },
+   {
+    "kicker": "Crossover",
+    "title": "Big churches cross over tonight",
+    "when": "Times vary, check your church",
+    "body": "RCCG at Redemption City, Winners at Canaanland, MFM at Prayer City and Dunamis at Glory Dome hold crossover services.",
+    "cta": "Confirm local times",
+    "source": "Source: NaijaSabi",
+    "say": "R C C G, Winners, M F M and Dunamis all hold crossover services tonight. Please check the time with your local church."
+   },
+   {
+    "kicker": "Year in search",
+    "title": "Top worship searches of 2026",
+    "when": "Google Year in Search",
+    "body": "Chinyere Udoma's Ihe Di Gi Mma and Lawrence Oyor's 7 Eyes, 7 Wings, 7 Scrolls led Nigeria's worship lyric searches.",
+    "cta": "",
+    "source": "Source: TechEconomy",
+    "say": "Chinyere Udoma's Ihe Di Gi Mma and Lawrence Oyor's Seven Eyes, Seven Wings, Seven Scrolls were among Nigeria's top searched worship songs this year."
+   }
+  ]
+ },
+ "vibe_gist": {
+  "big": "THE VIBE HQ GIST",
+  "tag": "THE VIBE HQ",
+  "header": "THE VIBE HQ GIST",
+  "sub": "What Nigeria is talking about on X, Google and TikTok",
+  "date": "Thursday 31 December 2026",
+  "outro": "The Vibe HQ, every day on PlayMode 24",
+  "say_intro": "Hey hey, it's Thursday the thirty-first of December, New Year's Eve. Welcome to The Vibe HQ Gist.",
+  "say_outro": "That's the gist for today. Enjoy the crossover and stay vibing. Switch to your PlayMode.",
+  "cards": [
+   {
+    "kicker": "Box office",
+    "title": "The Four crosses N1.2 billion",
+    "when": "In cinemas since 11 December",
+    "body": "Funke Akindele's film hit N1.23bn in 18 days, the fastest Nollywood title to pass N1bn, says FilmOne.",
+    "cta": "Catch it in cinemas",
+    "source": "Source: The Guardian Nigeria",
+    "say": "Funke Akindele's The Four has crossed one point two billion naira in eighteen days, the fastest Nollywood film to pass a billion."
+   },
+   {
+    "kicker": "Record week",
+    "title": "Cinemas sell a record 265,448 tickets",
+    "when": "18 to 24 December",
+    "body": "Nigerian cinemas took more than N2bn in one week, beating the record set in December 2018.",
+    "cta": "",
+    "source": "Source: The Guardian Nigeria",
+    "say": "Nigerian cinemas sold a record two hundred and sixty-five thousand tickets in Christmas week, taking more than two billion naira."
+   },
+   {
+    "kicker": "Trending",
+    "title": "Davido and Burna Boy, one stage",
+    "when": "Flytime Fest, Lagos",
+    "body": "Davido brought Burna Boy out at Flytime Fest, and fans are still talking about a possible end to their feud.",
+    "cta": "",
+    "source": "Source: The Guardian Nigeria, Galaxy TV",
+    "say": "Fans are still buzzing after Davido brought Burna Boy on stage at Flytime Fest in Lagos. Neither has announced a reconciliation."
+   },
+   {
+    "kicker": "Google 2026",
+    "title": "Lagos Life Game tops Nigeria's searches",
+    "when": "Google Year in Search",
+    "body": "The game beat global headlines to top Nigeria's 2026 trending list. Koleoso Part 10 led series searches.",
+    "cta": "",
+    "source": "Source: TechEconomy",
+    "say": "Lagos Life Game was Nigeria's top trending search of twenty twenty-six on Google, and Koleoso Part Ten led the series list."
+   },
+   {
+    "kicker": "Google 2026",
+    "title": "Portable vs Carter Efe: who won?",
+    "when": "Top viral question of 2026",
+    "body": "It was one of the year's most searched questions, alongside the ages of Peller and Jarvis.",
+    "cta": "",
+    "source": "Source: TechEconomy",
+    "say": "Who won between Portable and Carter Efe was one of Nigeria's most searched questions this year, alongside the ages of Peller and Jarvis."
+   },
+   {
+    "kicker": "Trending on X",
+    "title": "Liverpool's five-star comeback",
+    "when": "Villa 2-5 Liverpool",
+    "body": "Football fans lit up timelines after Liverpool scored five at Villa Park to end 2026.",
+    "cta": "",
+    "source": "Source: ESPN",
+    "say": "Football timelines lit up last night as Liverpool scored five at Villa Park to end the year in style."
+   }
+  ]
+ },
+ "news_jollof": {
+  "big": "NEWS JOLLOF",
+  "tag": "AT 12",
+  "header": "NEWS JOLLOF AT 12",
+  "sub": "The gist wey matter, for Pidgin",
+  "date": "Thursday 31 December 2026",
+  "outro": "News Jollof, every day for 12 noon on PlayMode 24",
+  "say_intro": "Good afternoon o! Na News Jollof at twelve, the gist wey matter today. Make we enter am!",
+  "say_outro": "Na so we go do am today. Happy New Year o! Switch to your PlayMode!",
+  "cards": [
+   {
+    "kicker": "PVC",
+    "title": "INEC add time for PVC collection",
+    "when": "Till 7 January",
+    "body": "If you never collect your PVC, no worry. INEC don extend am reach seventh of January.",
+    "cta": "Go collect am",
+    "source": "Source: Naija News",
+    "say": "If you never collect your P V C, INEC don add time. Collection go continue till seventh of January."
+   },
+   {
+    "kicker": "Fuel",
+    "title": "NNPC petrol don come down",
+    "when": "N1,159 per litre",
+    "body": "NNPC don cut petrol price four times inside thirty days. E don comot from N1,300 reach N1,159.",
+    "cta": "",
+    "source": "Source: Legit.ng",
+    "say": "N N P C don reduce petrol price four times. Now na one thousand, one hundred and fifty-nine naira per litre."
+   },
+   {
+    "kicker": "Road",
+    "title": "Drive slow this festive period",
+    "when": "FRSC emergency line: 122",
+    "body": "Truck crash for Niger State kill 41 people. FRSC dey 76 routes till fifteenth of January.",
+    "cta": "Call 122",
+    "source": "Source: The Gazette Nigeria",
+    "say": "Truck crash for Niger State kill forty-one people. Abeg drive slow, and if wahala happen, call one two two."
+   },
+   {
+    "kicker": "Football",
+    "title": "Arsenal win, Liverpool score five",
+    "when": "Premier League, Wednesday",
+    "body": "Arsenal beat Fulham 2-1 and dey six points front. Liverpool beat Villa 5-2.",
+    "cta": "",
+    "source": "Source: ESPN",
+    "say": "Arsenal beat Fulham two one, dem dey six points front now. Liverpool scatter Villa five two!"
+   },
+   {
+    "kicker": "Weather",
+    "title": "Rain fit fall for Lagos tonight",
+    "when": "Today and tomorrow",
+    "body": "Rain dey likely for Lagos today and tomorrow. Benin City go hot reach thirty-five.",
+    "cta": "Carry umbrella",
+    "source": "Source: Open-Meteo",
+    "say": "Rain fit fall for Lagos today and tomorrow, so carry umbrella go crossover o! Benin City go hot reach thirty-five."
+   }
+  ]
+ },
+ "live_events": [],
+ "ticker": [
+  "Happy New Year's Eve from PlayMode TV, Thursday 31 December",
+  "INEC extends PVC collection to Thursday 7 January; presidential election on 16 January",
+  "Last night: Villa 2-5 Liverpool, Fulham 1-2 Arsenal, Man United 2-0 Sunderland",
+  "Arsenal six points clear at the top of the Premier League",
+  "New Year's Day: Leeds v Everton at 9pm WAT",
+  "NNPC petrol now N1,159 a litre; FRSC emergency line is 122",
+  "Rain likely in Lagos today and tomorrow; Friday 1 January is a public holiday",
+  "On PlayMode 24 today: Sports Desk at 4pm, PlayMode Prime 5 to 8pm, the 8pm movie"
+ ]
+}
