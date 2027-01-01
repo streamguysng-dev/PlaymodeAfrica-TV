@@ -165,7 +165,7 @@
   "say_outro": "Those are your PlayMode headlines for New Year's Day. Stay safe and enjoy the holiday. Switch to your PlayMode.",
   "cards": [
    {
-    "kicker": "New Year message",
+    "kicker": "New Year",
     "title": "Tax-free income limit rises to N1.2m",
     "when": "President's New Year message",
     "body": "Tinubu said the tax-free income threshold rises from N800,000 to N1.2 million, and tax on listed companies drops to 25 percent.",
@@ -174,7 +174,7 @@
     "say": "In his New Year message, President Tinubu said the tax-free income threshold rises from eight hundred thousand to one point two million naira."
    },
    {
-    "kicker": "New Year message",
+    "kicker": "New Year",
     "title": "Tinubu promises cheaper food, refineries",
     "when": "Plans for 2027",
     "body": "He pledged customs duty exemptions on food, medicines and school materials, and a revival of the Warri and Port Harcourt refineries.",
@@ -258,7 +258,7 @@
     "say": "On Sunday, Chelsea face Newcastle at three p.m., and Manchester City host Tottenham at half past five."
    },
    {
-    "kicker": "Across Europe",
+    "kicker": "Europe",
     "title": "Espanyol v Barcelona on Saturday",
     "when": "Sat 2 & Sun 3 Jan, WAT",
     "body": "Espanyol v Barca Sat 9pm, Monza v Milan 8:45pm. Sunday: Real Madrid v Getafe 4:15pm, Bologna v Juventus 8:45pm.",
@@ -267,7 +267,7 @@
     "say": "In Spain, Barcelona visit Espanyol on Saturday at nine p.m. Real Madrid host Getafe on Sunday, and Juventus go to Bologna on Sunday night."
    },
    {
-    "kicker": "Nigerians abroad",
+    "kicker": "Abroad",
     "title": "Arsenal top as Bassey scores",
     "when": "Premier League, Wednesday",
     "body": "Arsenal end 2026 six points clear after a 2-1 win at Fulham. Super Eagles defender Calvin Bassey scored for Fulham.",
@@ -315,7 +315,7 @@
     "say": "At Prayer City, Doctor Daniel Olukoya said this year will bring revival among young people, and urged believers to pray more."
    },
    {
-    "kicker": "Crossover night",
+    "kicker": "Crossover",
     "title": "Churches pack venues to enter 2027",
     "when": "Thursday night across Nigeria",
     "body": "Dunamis, RCCG, MFM, NSPPD at the Abuja national stadium and many more churches crossed over in prayer and praise.",
@@ -345,7 +345,7 @@
   "say_outro": "That's the gist for now. New year, new vibes. Switch to your PlayMode.",
   "cards": [
    {
-    "kicker": "Crossover party",
+    "kicker": "Countdown",
     "title": "Lagos Countdown turns ten",
     "when": "Thu 31 Dec, Tafawa Balewa Square",
     "body": "Burna Boy, Olamide, 2Baba, Kizz Daniel and Teni were billed for the tenth Greater Lagos Countdown, in all five divisions.",
@@ -354,7 +354,7 @@
     "say": "The Greater Lagos Countdown turned ten last night, with Burna Boy, Olamide, Two Baba and Kizz Daniel on the bill at Tafawa Balewa Square."
    },
    {
-    "kicker": "Throwback jam",
+    "kicker": "Throwback",
     "title": "Jaywon's This Year is back",
     "when": "New video out",
     "body": "Jaywon dropped a fresh video for his 2012 hit This Year, Odun Yi, and fans are calling it evergreen.",
@@ -363,7 +363,7 @@
     "say": "Jaywon has dropped a fresh video for his old hit, This Year, and fans are calling it the new year anthem once again."
    },
    {
-    "kicker": "Trending worldwide",
+    "kicker": "Trending",
     "title": "Fireworks flood the timelines",
     "when": "Sydney to New York",
     "body": "Sydney's 12-minute show, Taipei 101 and the Times Square ball drop filled feeds as the world entered 2027.",
@@ -372,7 +372,7 @@
     "say": "Timelines are full of fireworks, from Sydney Harbour to Taipei and the Times Square ball drop."
    },
    {
-    "kicker": "Football gist",
+    "kicker": "Football",
     "title": "Arsenal lock down Max Dowman",
     "when": "Contract to 2029",
     "body": "The 17-year-old midfielder signed his first professional deal, with the option of two more years.",
