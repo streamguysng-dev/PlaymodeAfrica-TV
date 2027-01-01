@@ -1,0 +1,453 @@
+{
+ "date": "2027-01-01",
+ "weather": {
+  "Lagos": [
+   [
+    51,
+    51
+   ],
+   [
+    31,
+    32
+   ],
+   [
+    27,
+    27
+   ],
+   [
+    96,
+    67
+   ]
+  ],
+  "Abuja": [
+   [
+    2,
+    3
+   ],
+   [
+    34,
+    35
+   ],
+   [
+    25,
+    25
+   ],
+   [
+    0,
+    0
+   ]
+  ],
+  "Onitsha": [
+   [
+    3,
+    3
+   ],
+   [
+    35,
+    35
+   ],
+   [
+    25,
+    25
+   ],
+   [
+    8,
+    0
+   ]
+  ],
+  "Port Harcourt": [
+   [
+    80,
+    3
+   ],
+   [
+    34,
+    35
+   ],
+   [
+    24,
+    25
+   ],
+   [
+    53,
+    12
+   ]
+  ],
+  "Enugu": [
+   [
+    3,
+    3
+   ],
+   [
+    34,
+    35
+   ],
+   [
+    24,
+    23
+   ],
+   [
+    0,
+    0
+   ]
+  ],
+  "Kano": [
+   [
+    1,
+    2
+   ],
+   [
+    31,
+    31
+   ],
+   [
+    17,
+    18
+   ],
+   [
+    0,
+    0
+   ]
+  ],
+  "Ibadan": [
+   [
+    51,
+    3
+   ],
+   [
+    34,
+    34
+   ],
+   [
+    25,
+    24
+   ],
+   [
+    25,
+    1
+   ]
+  ],
+  "Benin City": [
+   [
+    51,
+    51
+   ],
+   [
+    35,
+    35
+   ],
+   [
+    26,
+    26
+   ],
+   [
+    25,
+    35
+   ]
+  ]
+ },
+ "weather_say": [
+  "Good morning and Happy New Year! It's Friday the first of January. Here is your PlayMode weather across Nigeria.",
+  "Today, rain is very likely in Lagos, at thirty-one degrees, with showers possible in Port Harcourt. Onitsha and Benin City are hottest at thirty-five, and Abuja stays dry at thirty-four.",
+  "Tomorrow, Lagos may still see some rain, at thirty-two. Abuja, Port Harcourt and Benin City reach thirty-five, and Kano stays cool at night, around eighteen degrees.",
+  "Keep an umbrella close in Lagos today, and enjoy the holiday. Switch to your PlayMode."
+ ],
+ "news_clips": [],
+ "sports_clips": [],
+ "headlines": {
+  "big": "PLAYMODE HEADLINES",
+  "tag": "PLAYMODE NEWS",
+  "header": "PLAYMODE HEADLINES",
+  "sub": "The stories Nigeria is talking about today",
+  "date": "Friday 1 January 2027",
+  "outro": "News every day at 9am, noon and 6pm",
+  "say_intro": "Good morning and Happy New Year! It's Friday the first of January, twenty twenty-seven. Here are your PlayMode headlines.",
+  "say_outro": "Those are your PlayMode headlines for New Year's Day. Stay safe and enjoy the holiday. Switch to your PlayMode.",
+  "cards": [
+   {
+    "kicker": "New Year message",
+    "title": "Tax-free income limit rises to N1.2m",
+    "when": "President's New Year message",
+    "body": "Tinubu said the tax-free income threshold rises from N800,000 to N1.2 million, and tax on listed companies drops to 25 percent.",
+    "cta": "",
+    "source": "Source: Naija News",
+    "say": "In his New Year message, President Tinubu said the tax-free income threshold rises from eight hundred thousand to one point two million naira."
+   },
+   {
+    "kicker": "New Year message",
+    "title": "Tinubu promises cheaper food, refineries",
+    "when": "Plans for 2027",
+    "body": "He pledged customs duty exemptions on food, medicines and school materials, and a revival of the Warri and Port Harcourt refineries.",
+    "cta": "",
+    "source": "Source: Naija News",
+    "say": "The President also promised duty exemptions on food, medicines and school materials, and a revival of the Warri and Port Harcourt refineries."
+   },
+   {
+    "kicker": "Diplomacy",
+    "title": "Nigeria recalls its UN envoy",
+    "when": "Announced Thursday 31 December",
+    "body": "The government recalled Ambassador Jimoh Ibrahim, saying his remarks on the United States and Cuba did not reflect Nigeria's position.",
+    "cta": "",
+    "source": "Source: P.M. News",
+    "say": "The Federal Government has recalled its United Nations envoy, Jimoh Ibrahim. It said his remarks on the United States and Cuba were not authorised."
+   },
+   {
+    "kicker": "Labour",
+    "title": "NLC presses for minimum wage talks",
+    "when": "New Year statement",
+    "body": "The Nigeria Labour Congress warned the government over delays in setting up the tripartite council on a new minimum wage.",
+    "cta": "",
+    "source": "Source: Naija News",
+    "say": "The Nigeria Labour Congress has warned the government over delays in setting up the council that will negotiate a new minimum wage."
+   },
+   {
+    "kicker": "Elections",
+    "title": "PVC collection runs to 7 January",
+    "when": "Offices closed on public holidays",
+    "body": "Voters can still collect PVCs at INEC local government and FCT Area Council offices. Today's holiday means offices are shut.",
+    "cta": "Collect your PVC",
+    "source": "Source: Naija News",
+    "say": "Remember, INEC's collection of Permanent Voter Cards runs until the seventh of January. Offices are closed today for the public holiday."
+   },
+   {
+    "kicker": "World",
+    "title": "World welcomes 2027 with fireworks",
+    "when": "Kiritimati first, then Auckland and Sydney",
+    "body": "Sydney lit nine tonnes of fireworks, and cities from Seoul to London and New York marked midnight under tight security.",
+    "cta": "",
+    "source": "Source: CBS News, AP",
+    "say": "Around the world, cities welcomed twenty twenty-seven with fireworks, from Sydney and Seoul to London and New York."
+   }
+  ]
+ },
+ "sports": {
+  "big": "PLAYMODE SPORTS",
+  "tag": "PLAYMODE SPORTS",
+  "header": "PLAYMODE SPORTS",
+  "sub": "Fixtures, results and the big sports stories",
+  "date": "Friday 1 January 2027",
+  "outro": "Sports Desk daily at 4pm, Sports Weekend from 2pm",
+  "say_intro": "Happy New Year, sports fans! It's Friday the first of January. Here is your PlayMode Sports bulletin.",
+  "say_outro": "That's your PlayMode Sports for New Year's Day. Enjoy the football this weekend. Switch to your PlayMode.",
+  "cards": [
+   {
+    "kicker": "Tonight",
+    "title": "Leeds v Everton on New Year's Day",
+    "when": "Fri 1 Jan, 9pm WAT",
+    "body": "The Premier League starts 2027 at Elland Road, the only top-flight match in England tonight.",
+    "cta": "Watch the build-up on Sports Desk",
+    "source": "Source: Sky Sports",
+    "say": "The Premier League starts the year tonight. Leeds host Everton, with kick-off at nine p.m."
+   },
+   {
+    "kicker": "Saturday",
+    "title": "Brighton v Man United opens Saturday",
+    "when": "Sat 2 Jan, WAT",
+    "body": "Brighton v Man United 1:30pm. Arsenal v Ipswich and Liverpool v Coventry 4pm. Bournemouth v Villa 6:30pm.",
+    "cta": "",
+    "source": "Source: Sky Sports",
+    "say": "On Saturday, Brighton host Manchester United at half past one. Arsenal and Liverpool kick off at four, and Bournemouth play Aston Villa at half past six."
+   },
+   {
+    "kicker": "Sunday",
+    "title": "Man City host Spurs on Sunday",
+    "when": "Sun 3 Jan, WAT",
+    "body": "Chelsea welcome Newcastle at 3pm, then Manchester City take on Tottenham at 5:30pm.",
+    "cta": "",
+    "source": "Source: Sky Sports",
+    "say": "On Sunday, Chelsea face Newcastle at three p.m., and Manchester City host Tottenham at half past five."
+   },
+   {
+    "kicker": "Across Europe",
+    "title": "Espanyol v Barcelona on Saturday",
+    "when": "Sat 2 & Sun 3 Jan, WAT",
+    "body": "Espanyol v Barca Sat 9pm, Monza v Milan 8:45pm. Sunday: Real Madrid v Getafe 4:15pm, Bologna v Juventus 8:45pm.",
+    "cta": "",
+    "source": "Source: Sport News Africa",
+    "say": "In Spain, Barcelona visit Espanyol on Saturday at nine p.m. Real Madrid host Getafe on Sunday, and Juventus go to Bologna on Sunday night."
+   },
+   {
+    "kicker": "Nigerians abroad",
+    "title": "Arsenal top as Bassey scores",
+    "when": "Premier League, Wednesday",
+    "body": "Arsenal end 2026 six points clear after a 2-1 win at Fulham. Super Eagles defender Calvin Bassey scored for Fulham.",
+    "cta": "",
+    "source": "Source: ESPN",
+    "say": "Arsenal end the year six points clear at the top after winning two-one at Fulham. Super Eagles defender Calvin Bassey scored for Fulham."
+   },
+   {
+    "kicker": "NPFL",
+    "title": "Doma United fined one million naira",
+    "when": "NPFL disciplinary ruling",
+    "body": "The league fined Doma United after its chairman and others entered the pitch during their match with Shooting Stars.",
+    "cta": "",
+    "source": "Source: Naija News",
+    "say": "In the NPFL, Doma United have been fined one million naira after officials entered the pitch during their match against Shooting Stars."
+   }
+  ]
+ },
+ "gospel_gist": {
+  "big": "GOSPEL GIST",
+  "tag": "PLAYMODE GOSPEL",
+  "header": "PLAYMODE GOSPEL GIST",
+  "sub": "Church news, events and gist from across Nigeria",
+  "date": "Friday 1 January 2027",
+  "outro": "PlayMode Gospel, daily on PlayMode 24",
+  "say_intro": "Happy New Year! It's Friday the first of January. Welcome to your PlayMode Gospel Gist.",
+  "say_outro": "That's your Gospel Gist. May this new year bring you peace and joy. Switch to your PlayMode.",
+  "cards": [
+   {
+    "kicker": "RCCG",
+    "title": "Adeboye: do not be afraid in 2027",
+    "when": "Crossover service, Redemption City",
+    "body": "Pastor Enoch Adeboye told worshippers that whatever happens this year, they should not fear, because God will be in charge.",
+    "cta": "",
+    "source": "Source: Tribune Online, Church Times Nigeria",
+    "say": "At the Redeemed Church crossover service, Pastor Adeboye told worshippers not to be afraid this year, because God will be in charge."
+   },
+   {
+    "kicker": "MFM",
+    "title": "Olukoya calls 2027 a year of revival",
+    "when": "Crossover service, Prayer City",
+    "body": "Dr Daniel Olukoya predicted spiritual hunger and revival among young people, and urged more prayer and holiness.",
+    "cta": "",
+    "source": "Source: Tribune Online",
+    "say": "At Prayer City, Doctor Daniel Olukoya said this year will bring revival among young people, and urged believers to pray more."
+   },
+   {
+    "kicker": "Crossover night",
+    "title": "Churches pack venues to enter 2027",
+    "when": "Thursday night across Nigeria",
+    "body": "Dunamis, RCCG, MFM, NSPPD at the Abuja national stadium and many more churches crossed over in prayer and praise.",
+    "cta": "",
+    "source": "Source: WithinNigeria",
+    "say": "Across the country, churches like Dunamis, the Redeemed Church, M F M and N S P P D crossed into the new year in prayer and praise."
+   },
+   {
+    "kicker": "Dunamis",
+    "title": "Don't just cross over, command your year",
+    "when": "Dunamis crossover theme",
+    "body": "Pastor Paul Enenche's Glory Dome service in Abuja ran all night under the theme Command Your Year.",
+    "cta": "",
+    "source": "Source: WithinNigeria",
+    "say": "At the Glory Dome in Abuja, Dunamis crossed over under the theme, don't just cross over, command your year."
+   }
+  ]
+ },
+ "vibe_gist": {
+  "big": "THE VIBE HQ GIST",
+  "tag": "THE VIBE HQ",
+  "header": "THE VIBE HQ GIST",
+  "sub": "What Nigeria is talking about on X, Google and TikTok",
+  "date": "Friday 1 January 2027",
+  "outro": "The Vibe HQ, every day on PlayMode 24",
+  "say_intro": "Happy New Year, fam! It's Friday the first of January. Here's The Vibe HQ Gist, what Nigeria is talking about today.",
+  "say_outro": "That's the gist for now. New year, new vibes. Switch to your PlayMode.",
+  "cards": [
+   {
+    "kicker": "Crossover party",
+    "title": "Lagos Countdown turns ten",
+    "when": "Thu 31 Dec, Tafawa Balewa Square",
+    "body": "Burna Boy, Olamide, 2Baba, Kizz Daniel and Teni were billed for the tenth Greater Lagos Countdown, in all five divisions.",
+    "cta": "",
+    "source": "Source: The Guardian Nigeria",
+    "say": "The Greater Lagos Countdown turned ten last night, with Burna Boy, Olamide, Two Baba and Kizz Daniel on the bill at Tafawa Balewa Square."
+   },
+   {
+    "kicker": "Throwback jam",
+    "title": "Jaywon's This Year is back",
+    "when": "New video out",
+    "body": "Jaywon dropped a fresh video for his 2012 hit This Year, Odun Yi, and fans are calling it evergreen.",
+    "cta": "Play it loud",
+    "source": "Source: Leadership",
+    "say": "Jaywon has dropped a fresh video for his old hit, This Year, and fans are calling it the new year anthem once again."
+   },
+   {
+    "kicker": "Trending worldwide",
+    "title": "Fireworks flood the timelines",
+    "when": "Sydney to New York",
+    "body": "Sydney's 12-minute show, Taipei 101 and the Times Square ball drop filled feeds as the world entered 2027.",
+    "cta": "",
+    "source": "Source: CBS News, AP",
+    "say": "Timelines are full of fireworks, from Sydney Harbour to Taipei and the Times Square ball drop."
+   },
+   {
+    "kicker": "Football gist",
+    "title": "Arsenal lock down Max Dowman",
+    "when": "Contract to 2029",
+    "body": "The 17-year-old midfielder signed his first professional deal, with the option of two more years.",
+    "cta": "",
+    "source": "Source: Naija News",
+    "say": "Arsenal have handed teenage star Max Dowman his first professional contract, keeping him at the club until twenty twenty-nine."
+   }
+  ]
+ },
+ "news_jollof": {
+  "big": "NEWS JOLLOF",
+  "tag": "AT 12",
+  "header": "NEWS JOLLOF AT 12",
+  "sub": "The gist wey matter, for Pidgin",
+  "date": "Friday 1 January 2027",
+  "outro": "News Jollof, every day for 12 noon on PlayMode 24",
+  "say_intro": "Good afternoon o, and Happy New Year! Na News Jollof at twelve, the gist wey matter today. Make we enter am!",
+  "say_outro": "Na so the gist be for today. Enjoy your holiday. Switch to your PlayMode.",
+  "cards": [
+   {
+    "kicker": "Tax matter",
+    "title": "Tax-free money don rise to N1.2m",
+    "when": "President New Year message",
+    "body": "Tinubu talk say if your income no pass N1.2 million, you no go pay income tax. E bin be N800,000 before.",
+    "cta": "",
+    "source": "Source: Naija News",
+    "say": "President Tinubu talk say the money wey no go carry income tax don rise reach one point two million naira."
+   },
+   {
+    "kicker": "Food matter",
+    "title": "Government promise make food cheap",
+    "when": "Plans for 2027",
+    "body": "Tinubu promise say food, medicine and school materials no go pay customs duty, and refineries go work again.",
+    "cta": "",
+    "source": "Source: Naija News",
+    "say": "Government promise say food, medicine and school materials no go pay customs duty this year."
+   },
+   {
+    "kicker": "PVC",
+    "title": "PVC collection never close o",
+    "when": "Till 7 January",
+    "body": "If you never collect your PVC, INEC office dey open reach seventh of January. Today na holiday, so offices close.",
+    "cta": "Go collect am",
+    "source": "Source: Naija News",
+    "say": "If you never collect your P V C, you still get time reach seventh of January. But today na holiday, offices close."
+   },
+   {
+    "kicker": "Football",
+    "title": "Leeds and Everton go play tonight",
+    "when": "Today, 9pm",
+    "body": "Premier League go start 2027 with Leeds versus Everton. Arsenal still dey top, six points front.",
+    "cta": "",
+    "source": "Source: Sky Sports",
+    "say": "Tonight for nine o'clock, Leeds go play Everton. Arsenal still dey top of the table."
+   },
+   {
+    "kicker": "Weather",
+    "title": "Rain fit fall for Lagos today",
+    "when": "Today",
+    "body": "Rain dey very likely for Lagos today. Onitsha and Benin City go hot reach thirty-five degrees.",
+    "cta": "Carry umbrella",
+    "source": "Source: Open-Meteo",
+    "say": "Rain fit fall for Lagos today, so carry umbrella. Onitsha and Benin go hot reach thirty-five degrees."
+   }
+  ]
+ },
+ "live_events": [],
+ "ticker": [
+  "Happy New Year 2027 from PlayMode TV, Friday 1 January",
+  "Tinubu: tax-free income threshold rises to N1.2 million",
+  "Nigeria recalls UN envoy Jimoh Ibrahim over Cuba remarks",
+  "INEC PVC collection runs to Thursday 7 January; presidential election on 16 January",
+  "Tonight: Leeds v Everton, 9pm WAT",
+  "Saturday: Brighton v Man United 1:30pm, Arsenal v Ipswich 4pm, Espanyol v Barcelona 9pm",
+  "Rain likely in Lagos today; Onitsha and Benin City hit 35 degrees",
+  "On PlayMode 24 today: Sports Desk at 4pm, PlayMode Prime 5 to 8pm, the 8pm movie"
+ ]
+}
