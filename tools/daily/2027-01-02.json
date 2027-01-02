@@ -193,7 +193,7 @@
    },
    {
     "kicker": "Economy",
-    "title": "Finance Bill proposes N1.2m tax-free band",
+    "title": "N1.2m tax-free band proposed",
     "when": "Proposal, not yet law",
     "body": "The 2027 Finance Bill would lift the tax-free income band from N800,000 to N1.2 million and cut tax on some listed firms to 25 percent.",
     "cta": "",
@@ -202,7 +202,7 @@
    },
    {
     "kicker": "Diplomacy",
-    "title": "Nigeria recalls UN envoy over Cuba remarks",
+    "title": "Nigeria recalls its UN envoy",
     "when": "",
     "body": "Nigeria has recalled its ambassador to the United Nations, Jimoh Ibrahim, after remarks he made about Cuba.",
     "cta": "",
@@ -211,7 +211,7 @@
    },
    {
     "kicker": "World",
-    "title": "Sudan war fears spread to Ethiopia border",
+    "title": "Sudan war fears reach Ethiopia",
     "when": "",
     "body": "Sudan says drone attacks by the RSF were launched from Ethiopia, raising fears of a wider regional conflict.",
     "cta": "",
@@ -240,7 +240,7 @@
     "say": "Leeds started the year in style, beating Everton three goals to one, with Noah Okafor scoring the opener."
    },
    {
-    "kicker": "Early kick-off",
+    "kicker": "Lunchtime",
     "title": "Brighton v Manchester United",
     "when": "Today, 1:30pm WAT",
     "body": "Third-placed Brighton host United at the Amex. Bournemouth v Aston Villa closes the day at 6:30pm.",
@@ -249,7 +249,7 @@
     "say": "Brighton host Manchester United at half past one p.m. Later, Bournemouth take on Aston Villa at half past six."
    },
    {
-    "kicker": "Premier League",
+    "kicker": "Top spot",
     "title": "Leaders Arsenal host Ipswich",
     "when": "Today, 4pm WAT",
     "body": "Arsenal sit top on 41 points. Liverpool v Coventry and Brentford v Crystal Palace also kick off at 4pm.",
@@ -258,7 +258,7 @@
     "say": "League leaders Arsenal host Ipswich at four p.m., while Liverpool welcome Coventry at the same time."
    },
    {
-    "kicker": "Tonight in Europe",
+    "kicker": "Tonight",
     "title": "Espanyol v Barcelona derby",
     "when": "Today, 9pm WAT",
     "body": "The Barcelona derby kicks off at 9pm. In Serie A, Monza host AC Milan at 8:45pm.",
@@ -390,7 +390,7 @@
     "say": "Funke Akindele's The Four hit one billion naira in just eighteen days, the fastest Nigerian film ever to get there."
    },
    {
-    "kicker": "Trending on Google",
+    "kicker": "On Google",
     "title": "Galaxy S27 Ultra price searches",
     "when": "",
     "body": "Nigerians are searching for the Galaxy S27 Ultra price as dummy units show off Samsung's new design.",
