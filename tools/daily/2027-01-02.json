@@ -1,0 +1,471 @@
+{
+ "date": "2027-01-02",
+ "weather": {
+  "Lagos": [
+   [
+    53,
+    51
+   ],
+   [
+    30,
+    31
+   ],
+   [
+    27,
+    27
+   ],
+   [
+    96,
+    53
+   ]
+  ],
+  "Abuja": [
+   [
+    3,
+    0
+   ],
+   [
+    35,
+    34
+   ],
+   [
+    25,
+    25
+   ],
+   [
+    0,
+    0
+   ]
+  ],
+  "Onitsha": [
+   [
+    3,
+    3
+   ],
+   [
+    35,
+    35
+   ],
+   [
+    26,
+    26
+   ],
+   [
+    0,
+    0
+   ]
+  ],
+  "Port Harcourt": [
+   [
+    3,
+    51
+   ],
+   [
+    35,
+    36
+   ],
+   [
+    26,
+    26
+   ],
+   [
+    17,
+    22
+   ]
+  ],
+  "Enugu": [
+   [
+    3,
+    3
+   ],
+   [
+    35,
+    34
+   ],
+   [
+    24,
+    24
+   ],
+   [
+    0,
+    0
+   ]
+  ],
+  "Kano": [
+   [
+    2,
+    3
+   ],
+   [
+    31,
+    30
+   ],
+   [
+    17,
+    17
+   ],
+   [
+    0,
+    0
+   ]
+  ],
+  "Ibadan": [
+   [
+    51,
+    3
+   ],
+   [
+    35,
+    35
+   ],
+   [
+    26,
+    25
+   ],
+   [
+    10,
+    0
+   ]
+  ],
+  "Benin City": [
+   [
+    80,
+    51
+   ],
+   [
+    35,
+    33
+   ],
+   [
+    26,
+    26
+   ],
+   [
+    53,
+    45
+   ]
+  ]
+ },
+ "weather_say": [
+  "Good morning, it's Saturday the second of January. Here is your PlayMode weather across Nigeria.",
+  "Today, rain is very likely in Lagos, at thirty degrees, with showers possible in Benin City. Abuja, Onitsha, Enugu and Port Harcourt stay hot and dry at thirty-five.",
+  "Tomorrow, Port Harcourt is hottest at thirty-six. Lagos may see more showers at thirty-one, Abuja stays dry at thirty-four, and Kano cools to seventeen degrees at night.",
+  "Keep an umbrella handy in Lagos and Benin City today. Switch to your PlayMode."
+ ],
+ "news_clips": [],
+ "sports_clips": [],
+ "headlines": {
+  "big": "PLAYMODE HEADLINES",
+  "tag": "PLAYMODE NEWS",
+  "header": "PLAYMODE HEADLINES",
+  "sub": "The stories Nigeria is talking about today",
+  "date": "Saturday 2 January 2027",
+  "outro": "News every day at 9am, noon and 6pm",
+  "say_intro": "Good morning, it's Saturday the second of January. Here are your PlayMode headlines.",
+  "say_outro": "Those are your PlayMode headlines for this Saturday. Have a lovely weekend. Switch to your PlayMode.",
+  "cards": [
+   {
+    "kicker": "Election 2027",
+    "title": "INEC says it is ready for January 16",
+    "when": "Presidential poll: Sat 16 Jan",
+    "body": "INEC says 99 percent of non-sensitive materials are in the states, with 100.7 million registered voters.",
+    "cta": "",
+    "source": "Source: Channels Television",
+    "say": "INEC says it is ready for the January sixteen elections, with almost all non-sensitive materials already delivered to the states."
+   },
+   {
+    "kicker": "Voters",
+    "title": "PVC collection extended to 7 January",
+    "when": "Deadline: Thu 7 Jan",
+    "body": "INEC extended the deadline for collecting voter cards from 31 December to 7 January. Governorship polls follow on 6 February.",
+    "cta": "Collect your PVC this week",
+    "source": "Source: Channels Television",
+    "say": "If you have not collected your voter card, there is still time. INEC has extended collection to Thursday the seventh of January."
+   },
+   {
+    "kicker": "Observers",
+    "title": "ECOWAS sends 150 election observers",
+    "when": "10 to 18 Jan",
+    "body": "The ECOWAS mission will be led by former Ghanaian President Nana Akufo-Addo during the election period.",
+    "cta": "",
+    "source": "Source: Channels Television",
+    "say": "ECOWAS is sending one hundred and fifty observers for the elections, led by former Ghanaian President Nana Akufo-Addo."
+   },
+   {
+    "kicker": "Economy",
+    "title": "Finance Bill proposes N1.2m tax-free band",
+    "when": "Proposal, not yet law",
+    "body": "The 2027 Finance Bill would lift the tax-free income band from N800,000 to N1.2 million and cut tax on some listed firms to 25 percent.",
+    "cta": "",
+    "source": "Source: Nairametrics",
+    "say": "A new Finance Bill proposes raising the tax-free income band to one point two million naira. Lawmakers still have to pass it."
+   },
+   {
+    "kicker": "Diplomacy",
+    "title": "Nigeria recalls UN envoy over Cuba remarks",
+    "when": "",
+    "body": "Nigeria has recalled its ambassador to the United Nations, Jimoh Ibrahim, after remarks he made about Cuba.",
+    "cta": "",
+    "source": "Source: Al Jazeera",
+    "say": "Nigeria has recalled its ambassador to the United Nations, Jimoh Ibrahim, over remarks he made about Cuba."
+   },
+   {
+    "kicker": "World",
+    "title": "Sudan war fears spread to Ethiopia border",
+    "when": "",
+    "body": "Sudan says drone attacks by the RSF were launched from Ethiopia, raising fears of a wider regional conflict.",
+    "cta": "",
+    "source": "Source: Al Jazeera",
+    "say": "In Sudan, fears of a wider war are growing, as the army says drone attacks by the Rapid Support Forces came from across the Ethiopian border."
+   }
+  ]
+ },
+ "sports": {
+  "big": "PLAYMODE SPORTS",
+  "tag": "PLAYMODE SPORTS",
+  "header": "PLAYMODE SPORTS",
+  "sub": "Fixtures, results and the big sports stories",
+  "date": "Saturday 2 January 2027",
+  "outro": "Sports Desk daily at 4pm, Sports Weekend from 2pm",
+  "say_intro": "Good morning, it's Saturday the second of January, and it's a big football weekend. Here is PlayMode Sports.",
+  "say_outro": "That's PlayMode Sports. Catch all the action on Sports Weekend from two p.m. Switch to your PlayMode.",
+  "cards": [
+   {
+    "kicker": "Result",
+    "title": "Leeds 3-1 Everton",
+    "when": "Fri 1 Jan, Elland Road",
+    "body": "Noah Okafor, Sean Longstaff and Dominic Calvert-Lewin scored in a strong first half. Everton replied late.",
+    "cta": "",
+    "source": "Source: Leeds United",
+    "say": "Leeds started the year in style, beating Everton three goals to one, with Noah Okafor scoring the opener."
+   },
+   {
+    "kicker": "Early kick-off",
+    "title": "Brighton v Manchester United",
+    "when": "Today, 1:30pm WAT",
+    "body": "Third-placed Brighton host United at the Amex. Bournemouth v Aston Villa closes the day at 6:30pm.",
+    "cta": "Watch Sports Weekend from 2pm",
+    "source": "Source: Sky Sports",
+    "say": "Brighton host Manchester United at half past one p.m. Later, Bournemouth take on Aston Villa at half past six."
+   },
+   {
+    "kicker": "Premier League",
+    "title": "Leaders Arsenal host Ipswich",
+    "when": "Today, 4pm WAT",
+    "body": "Arsenal sit top on 41 points. Liverpool v Coventry and Brentford v Crystal Palace also kick off at 4pm.",
+    "cta": "",
+    "source": "Source: Sky Sports and NBC Sports",
+    "say": "League leaders Arsenal host Ipswich at four p.m., while Liverpool welcome Coventry at the same time."
+   },
+   {
+    "kicker": "Tonight in Europe",
+    "title": "Espanyol v Barcelona derby",
+    "when": "Today, 9pm WAT",
+    "body": "The Barcelona derby kicks off at 9pm. In Serie A, Monza host AC Milan at 8:45pm.",
+    "cta": "",
+    "source": "Source: Sky Sports",
+    "say": "Tonight, Barcelona visit Espanyol in the city derby at nine p.m., and AC Milan play at Monza at quarter to nine."
+   },
+   {
+    "kicker": "Sunday",
+    "title": "Man City v Spurs, Chelsea v Newcastle",
+    "when": "Sun 3 Jan, 3pm and 5:30pm WAT",
+    "body": "Chelsea host Newcastle at 3pm, then second-placed Manchester City face Tottenham at 5:30pm.",
+    "cta": "",
+    "source": "Source: Sport News Africa",
+    "say": "On Sunday, Chelsea host Newcastle at three p.m., then Manchester City face Tottenham at half past five."
+   },
+   {
+    "kicker": "NPFL",
+    "title": "NPFL returns on 20 January",
+    "when": "Next matchday: Wed 20 Jan",
+    "body": "Kano Pillars lead the table with 36 points from 19 games after the last round on 28 December.",
+    "cta": "",
+    "source": "Source: Afrik-Foot",
+    "say": "The Nigeria Premier Football League returns on the twentieth of January, with Kano Pillars top of the table on thirty-six points."
+   }
+  ]
+ },
+ "gospel_gist": {
+  "big": "GOSPEL GIST",
+  "tag": "PLAYMODE GOSPEL",
+  "header": "PLAYMODE GOSPEL GIST",
+  "sub": "Church news, events and gist from across Nigeria",
+  "date": "Saturday 2 January 2027",
+  "outro": "PlayMode Gospel, daily on PlayMode 24",
+  "say_intro": "Good morning, it's Saturday the second of January. Here is your PlayMode Gospel Gist.",
+  "say_outro": "That's your Gospel Gist. Have a blessed weekend. Switch to your PlayMode.",
+  "cards": [
+   {
+    "kicker": "Crossover",
+    "title": "Adeboye shares his word for 2027",
+    "when": "Redemption Camp, Ogun State",
+    "body": "RCCG General Overseer Enoch Adeboye released his prophecies for the year at the church's Crossover service.",
+    "cta": "",
+    "source": "Source: Naija News",
+    "say": "Pastor Enoch Adeboye shared his word for the new year at the Redeemed Christian Church of God crossover service at Redemption Camp."
+   },
+   {
+    "kicker": "Crusade",
+    "title": "Lord's Chosen heads to Mgbidi",
+    "when": "Thu 7 to Sun 10 Jan",
+    "body": "The Lord's Chosen Charismatic Revival Ministries holds its Mgbidi 2027 Crusade in Imo State.",
+    "cta": "",
+    "source": "Source: The Guardian Nigeria",
+    "say": "The Lord's Chosen holds its Mgbidi crusade in Imo State from the seventh to the tenth of January."
+   },
+   {
+    "kicker": "Message",
+    "title": "Muoka: Don't isolate God",
+    "when": "December Retreat, Lagos",
+    "body": "At the church's December retreat in Ijesha, Pastor Lazarus Muoka urged believers to keep God close whatever their condition.",
+    "cta": "",
+    "source": "Source: The Guardian Nigeria",
+    "say": "At the Lord's Chosen December retreat, Pastor Lazarus Muoka told believers never to isolate God, whatever they are going through."
+   },
+   {
+    "kicker": "Convocation",
+    "title": "Glory Reign 2027 in Port Harcourt",
+    "when": "Mon 18 to Fri 22 Jan, 5pm daily",
+    "body": "Salvation Ministries' global convocation with Pastor David Ibiyeomie, at the Hand of God Cathedral, Igwuruta.",
+    "cta": "",
+    "source": "Source: Glory Reign 2027",
+    "say": "Salvation Ministries holds Glory Reign twenty twenty-seven in Port Harcourt from the eighteenth to the twenty-second of January."
+   },
+   {
+    "kicker": "CAN",
+    "title": "CAN calls for peaceful polls",
+    "when": "",
+    "body": "CAN President Archbishop Daniel Okoh urged free, fair and peaceful elections and warned against hate speech.",
+    "cta": "",
+    "source": "Source: The Guardian Nigeria",
+    "say": "The Christian Association of Nigeria has called for peaceful and credible elections, and urged politicians to avoid hate speech."
+   }
+  ]
+ },
+ "vibe_gist": {
+  "big": "THE VIBE HQ GIST",
+  "tag": "THE VIBE HQ",
+  "header": "THE VIBE HQ GIST",
+  "sub": "What Nigeria is talking about on X, Google and TikTok",
+  "date": "Saturday 2 January 2027",
+  "outro": "The Vibe HQ, every day on PlayMode 24",
+  "say_intro": "Hey fam! It's Saturday the second of January. Here's The Vibe HQ Gist, what Nigeria is talking about today.",
+  "say_outro": "That's the gist for now. Enjoy your weekend. Switch to your PlayMode.",
+  "cards": [
+   {
+    "kicker": "Trending on X",
+    "title": "Noah Okafor trends after Leeds win",
+    "when": "",
+    "body": "Okafor opened the scoring as Leeds beat Everton 3-1 on New Year's Day, and his name is trending in Lagos.",
+    "cta": "",
+    "source": "Source: Leeds United",
+    "say": "Noah Okafor is trending after he opened the scoring in Leeds' three-one win over Everton."
+   },
+   {
+    "kicker": "Trending on X",
+    "title": "Asake still owns the timeline",
+    "when": "",
+    "body": "Asake was Nigeria's most-streamed act on Spotify Wrapped 2026, with four albums in the top ten at once.",
+    "cta": "",
+    "source": "Source: Tribune Online",
+    "say": "Asake is trending again. He was Nigeria's most-streamed artist on Spotify last year, with four albums in the top ten at once."
+   },
+   {
+    "kicker": "Grammys",
+    "title": "Tems leads Nigeria's Grammy hopes",
+    "when": "Ceremony: Sun 7 Feb (US)",
+    "body": "Tems has four nominations for the 2027 Grammys. Burna Boy and Asake are also nominated.",
+    "cta": "",
+    "source": "Source: Tribune Online and ABC",
+    "say": "Tems heads into the Grammys with four nominations, alongside Burna Boy and Asake. The show is on the seventh of February."
+   },
+   {
+    "kicker": "Box office",
+    "title": "The Four races past N1 billion",
+    "when": "",
+    "body": "Funke Akindele's The Four made a record opening weekend and hit one billion naira in 18 days, the fastest Nigerian film yet.",
+    "cta": "",
+    "source": "Source: Tribune Online",
+    "say": "Funke Akindele's The Four hit one billion naira in just eighteen days, the fastest Nigerian film ever to get there."
+   },
+   {
+    "kicker": "Trending on Google",
+    "title": "Galaxy S27 Ultra price searches",
+    "when": "",
+    "body": "Nigerians are searching for the Galaxy S27 Ultra price as dummy units show off Samsung's new design.",
+    "cta": "",
+    "source": "Source: Google Trends and GSMArena",
+    "say": "On Google, Nigerians are searching for the Samsung Galaxy S twenty-seven Ultra price, as early models show off a new design."
+   }
+  ]
+ },
+ "news_jollof": {
+  "big": "NEWS JOLLOF",
+  "tag": "AT 12",
+  "header": "NEWS JOLLOF AT 12",
+  "sub": "The gist wey matter, for Pidgin",
+  "date": "Saturday 2 January 2027",
+  "outro": "News Jollof, every day for 12 noon on PlayMode 24",
+  "say_intro": "Good afternoon o! Na News Jollof at twelve, the gist wey matter today. Make we enter am!",
+  "say_outro": "Na so the gist be for today. Enjoy your weekend. Switch to your PlayMode.",
+  "cards": [
+   {
+    "kicker": "Election",
+    "title": "INEC say dem ready for January 16",
+    "when": "Sat 16 Jan",
+    "body": "INEC talk say almost all the election materials don reach the states. Over 100 million people don register.",
+    "cta": "",
+    "source": "Source: Channels Television",
+    "say": "INEC talk say dem ready for the January sixteen election. Almost all the materials don reach the states."
+   },
+   {
+    "kicker": "Your PVC",
+    "title": "PVC collection don extend to Jan 7",
+    "when": "Last day: Thu 7 Jan",
+    "body": "If you never collect your voter card, INEC don add time. Go your collection centre before Thursday.",
+    "cta": "Go collect am sharp sharp",
+    "source": "Source: Channels Television",
+    "say": "If you never collect your PVC, no worry. INEC don extend am reach Thursday, seventh of January. Go collect am sharp sharp."
+   },
+   {
+    "kicker": "Tax matter",
+    "title": "Tax-free pay fit rise to N1.2m",
+    "when": "Na proposal for now",
+    "body": "New Finance Bill wan make income wey no pass N1.2 million free from tax. National Assembly never pass am.",
+    "cta": "",
+    "source": "Source: Nairametrics",
+    "say": "New Finance Bill wan raise the tax-free income reach one point two million naira. But National Assembly never pass am yet."
+   },
+   {
+    "kicker": "Ball today",
+    "title": "Arsenal, Man U and Barca dey play",
+    "when": "Today, from 1:30pm",
+    "body": "Brighton v Man United na 1:30pm, Arsenal v Ipswich na 4pm, and Espanyol v Barcelona na 9pm.",
+    "cta": "",
+    "source": "Source: Sky Sports",
+    "say": "Ball dey today! Brighton and Man United by half past one, Arsenal and Ipswich by four, and Barcelona go play Espanyol by nine for night."
+   },
+   {
+    "kicker": "Weather",
+    "title": "Rain fit fall for Lagos today",
+    "when": "",
+    "body": "Carry umbrella if you dey Lagos or Benin. Abuja, Onitsha and Enugu go hot reach 35 degrees.",
+    "cta": "",
+    "source": "Source: Open-Meteo",
+    "say": "Rain fit fall for Lagos today, so carry your umbrella. Abuja, Onitsha and Enugu go hot well well, reach thirty-five degrees."
+   }
+  ]
+ },
+ "live_events": [],
+ "ticker": [
+  "Saturday 2 January: INEC says it is ready for the 16 January elections",
+  "PVC collection extended to Thursday 7 January",
+  "Finance Bill proposes N1.2 million tax-free income band",
+  "Leeds 3-1 Everton: Noah Okafor on target",
+  "Today: Brighton v Man United 1:30pm, Arsenal v Ipswich 4pm, Espanyol v Barcelona 9pm WAT",
+  "Sunday: Chelsea v Newcastle 3pm, Man City v Spurs 5:30pm WAT",
+  "Tobi Amusan and Kayinsola Ajayi enter 2027 among the world's best",
+  "On PlayMode 24 today: Sports Weekend from 2pm, PlayMode Prime 5 to 8pm, the 8pm movie"
+ ]
+}
